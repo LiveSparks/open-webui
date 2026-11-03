@@ -173,7 +173,7 @@ jobs:
             4) GROUP='e2e/models e2e/workspace e2e/tools e2e/auth e2e/config e2e/audio e2e/channels e2e/security e2e/retrieval e2e/knowledge e2e/frontend e2e/imports e2e/images' ;;
           esac
           "$KIT/.venv/bin/python" -m pytest ${GROUP} -q \
-              -n 2 --dist loadfile -x --junitxml="$RUNNER_TEMP/parity-report.xml" 2>&1 \
+              -n 2 --dist loadfile --junitxml="$RUNNER_TEMP/parity-report.xml" 2>&1 \
               | tee "$RUNNER_TEMP/parity-console.log"
 
       - name: Upload the parity artifact
