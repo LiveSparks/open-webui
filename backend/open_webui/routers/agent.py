@@ -814,6 +814,35 @@ async def generate_agent_chat_completion(request: Request, form_data: dict, user
                 if session_info.get('running'):
                     disposition = await steer_session(client, chat_id, prompt_text)
                     steered = True
+                else:
+                    # The run ended between the running check and the steer
+                    # post, so this steer becomes an ordinary turn — and the
+                    # mid-turn path skipped the record reservation, so the
+                    # turn's rows are built here: the steer row under its
+                    # anchor turn and a fresh assistant node to stream into.
+                    fresh_assistant_id = str(uuid.uuid4())
+                    steer_row = {
+                        'id': str(uuid.uuid4()),
+                        'parentId': metadata.get('message_id') or None,
+                        'childrenIds': [],
+                        'role': 'user',
+                        'content': prompt_text,
+                        'user': {'id': user.id, 'name': user.name},
+                        'timestamp': int(time.time()),
+                    }
+                    try:
+                        await Chats.insert_chat_turn(
+                            chat_id,
+                            user,
+                            steer_row,
+                            [{'model_id': form_data.get('model') or '', 'message_id': fresh_assistant_id}],
+                        )
+                        metadata['message_id'] = fresh_assistant_id
+                        metadata['user_message_id'] = steer_row['id']
+                        metadata['user_message'] = steer_row
+                        await drop_queued_steer(request.app.state.redis, chat_id, prompt_text)
+                    except Exception:
+                        log.exception('agent bridge: steer fall-through turn reservation failed')
             if steered:
                 log.info('agent bridge: steered chat %s (%s)', chat_id, disposition)
                 return StreamingResponse(
