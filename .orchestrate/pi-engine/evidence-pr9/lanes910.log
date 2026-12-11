@@ -1,0 +1,12 @@
+sidecar: http://127.0.0.1:8956 (fake on 18956)
+sessions: /tmp/pr9-lane-verify/head/agent_sessions  logs: /tmp/pr9-lane-verify/head/{sidecar,fake}.log
+[lane] head fixture booted
+[lane] lane10 PASS: the returned copy truncates at the budget while the child record keeps the full text
+[lane] shot /tmp/swarm-pr9/verify/child-truncated.png
+[lane] killed the sidecar (pid 405704) while the child ran
+sidecar: http://127.0.0.1:8956 (fake on 18956)
+sessions: /tmp/pr9-lane-verify/head/agent_sessions  logs: /tmp/pr9-lane-verify/head/{sidecar,fake}.log
+[lane] lane9 PASS: the sidecar kill errored the turn with nothing orphaned, and the real restart answers healthy with running 0
+[lane] shot /tmp/swarm-pr9/verify/crash-children.png
+[lane] HEAD LANES DONE clean
+[lane] HEAD LANES DONE clean

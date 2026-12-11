@@ -1,0 +1,122 @@
+[
+ {
+  "chat_id": "002dc79c-2552-401b-a35d-7de7d1bd2831",
+  "message_id": "59dfd6a8-6022-4078-8cd7-e3748b4501cc",
+  "data": {
+   "type": "chat:list",
+   "data": {
+    "chat_id": "002dc79c-2552-401b-a35d-7de7d1bd2831",
+    "folder_id": null
+   }
+  }
+ },
+ {
+  "chat_id": "002dc79c-2552-401b-a35d-7de7d1bd2831",
+  "message_id": "9fca932a-6916-4eec-8fbf-e8a171ca9c7d",
+  "data": {
+   "type": "chat:active",
+   "data": {
+    "active": true,
+    "folder_id": null
+   }
+  }
+ },
+ {
+  "chat_id": "002dc79c-2552-401b-a35d-7de7d1bd2831",
+  "message_id": "9fca932a-6916-4eec-8fbf-e8a171ca9c7d",
+  "data": {
+   "type": "chat:completion",
+   "data": {
+    "output": [
+     {
+      "type": "message",
+      "status": "in_progress",
+      "role": "assistant",
+      "content": [
+       {
+        "type": "text",
+        "text": "echoed: <lesson_hints source=\"agent-lessons\" count=\"1\">\n- [14562a1e\u00b7confidence 0.55] WHEN deploying"
+       }
+      ],
+      "id": "msg-0"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "chat_id": "002dc79c-2552-401b-a35d-7de7d1bd2831",
+  "message_id": "9fca932a-6916-4eec-8fbf-e8a171ca9c7d",
+  "data": {
+   "type": "chat:completion",
+   "data": {
+    "output": [
+     {
+      "type": "message",
+      "status": "in_progress",
+      "role": "assistant",
+      "content": [
+       {
+        "type": "text",
+        "text": "echoed: <lesson_hints source=\"agent-lessons\" count=\"1\">\n- [14562a1e\u00b7confidence 0.55] WHEN deploying the wrong way for lesson-topic-main THEN put the retry flag after the deploy flag when shipping lesson-topic-main\n</lesson_hints>\n\nthe correct flag order is: build, then push, then deploy docs site"
+       }
+      ],
+      "id": "msg-0"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "chat_id": "002dc79c-2552-401b-a35d-7de7d1bd2831",
+  "message_id": "9fca932a-6916-4eec-8fbf-e8a171ca9c7d",
+  "data": {
+   "type": "chat:list",
+   "data": {
+    "chat_id": "002dc79c-2552-401b-a35d-7de7d1bd2831",
+    "folder_id": null
+   }
+  }
+ },
+ {
+  "chat_id": "002dc79c-2552-401b-a35d-7de7d1bd2831",
+  "message_id": "9fca932a-6916-4eec-8fbf-e8a171ca9c7d",
+  "data": {
+   "type": "chat:completion",
+   "data": {
+    "done": true,
+    "output": [
+     {
+      "type": "message",
+      "status": "completed",
+      "role": "assistant",
+      "content": [
+       {
+        "type": "text",
+        "text": "echoed: <lesson_hints source=\"agent-lessons\" count=\"1\">\n- [14562a1e\u00b7confidence 0.55] WHEN deploying the wrong way for lesson-topic-main THEN put the retry flag after the deploy flag when shipping lesson-topic-main\n</lesson_hints>\n\nthe correct flag order is: build, then push, then deploy docs site"
+       }
+      ],
+      "id": "msg-0"
+     }
+    ],
+    "title": "wrong flag order when deploying, topic lesson-topic-main, bearer sk-faketest12345678",
+    "usage": {
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "total_tokens": 0
+    }
+   }
+  }
+ },
+ {
+  "chat_id": "002dc79c-2552-401b-a35d-7de7d1bd2831",
+  "message_id": "9fca932a-6916-4eec-8fbf-e8a171ca9c7d",
+  "data": {
+   "type": "chat:active",
+   "data": {
+    "active": false,
+    "folder_id": null
+   }
+  }
+ }
+]

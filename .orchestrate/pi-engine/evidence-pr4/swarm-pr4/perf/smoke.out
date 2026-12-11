@@ -1,0 +1,149 @@
+registry: ['fake-model', 'tool-loop.test']
+registry: ['fake-model', 'tool-loop.test']
+STORED MESSAGE SAMPLE: {"id": "b54033c1-9cb3-41a4-814f-69cbf4f6ec2e", "parentId": "a6f3c161-023d-4452-98a0-111792cce26a", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176153, "meta": {"task_id": "1456affb-e96e-4567-9701-c28a089c04e1"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "e7644bc7-0f46-4fb0-8ad5-1b10ec1f1454", "parentId": "f900f0fa-0ba7-40c2-b705-18d8fc9691ae", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176153, "meta": {"task_id": "6ec488c7-abf6-44d4-8a55-84c5b0c1b19f"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "ecfa1d13-7dc5-4c59-8a97-c00495aee206", "parentId": "80eedc31-23c5-4121-bf2c-51f9e1562136", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176153, "meta": {"task_id": "ec34659a-89e0-49eb-ae2f-6d9c3a7f25b8"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "6e812bb7-0974-405d-a4e8-0f0e44a4ca76", "parentId": "67df440a-7d60-4816-8487-b0212a56de55", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176153, "meta": {"task_id": "92cce4c6-3c18-4550-b222-52aeb88cdd9f"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "79da0ce8-c2f0-4277-9012-4ed54b926165", "parentId": "f73b90a4-87c5-4e56-a58e-bb5dd601c947", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176153, "meta": {"task_id": "eb52d695-5295-4468-9834-9e649bb5f928"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "1ecbd0a2-4857-4d21-82a0-9b4680aa6849", "parentId": "741e7f83-5350-48b6-8282-bbe71588ecd2", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176153, "meta": {"task_id": "682e0c55-bdde-4b76-9885-eb4c8b7262a9"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "f0224d80-dcf0-4e82-a55b-c3c93d2961f6", "parentId": "05c10540-a83f-4a32-b8dd-f1f99c7c1c0d", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176154, "meta": {"task_id": "08425ef5-7ba2-4606-85b0-2059340b09e2"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "ce3d8fe7-c2c1-46ec-a98a-33581ec7a70e", "parentId": "93bc656d-f0e5-45a6-bcdd-e265e3f53a85", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176154, "meta": {"task_id": "07c371eb-45d4-415f-a705-1825e652d086"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "9d96c7eb-04b6-4664-95dc-c8195cec5e08", "parentId": "49894bbc-751e-43c5-9e8b-1e623b5c2389", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176154, "meta": {"task_id": "05d1ba17-bb17-4a59-818d-1717bdf76ae4"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+TRUNK BASELINE (first 10): {"turns": 10, "ok": 1, "failed": ["{\"id\": \"b54033c1-9cb3-41a4-814f-69cbf4f6ec2e\", \"parentId\": \"a6f3c161-023d-4452-98a0-111792cce26a\", \"childrenIds\": [], \"role\": \"assistant\", \"content\": \"\", \"done\": true, \"model\": \"tool-loop.test\", \"time", "{\"id\": \"e7644bc7-0f46-4fb0-8ad5-1b10ec1f1454\", \"parentId\": \"f900f0fa-0ba7-40c2-b705-18d8fc9691ae\", \"childrenIds\": [], \"role\": \"assistant\", \"content\": \"\", \"done\": true, \"model\": \"tool-loop.test\", \"time", "{\"id\": \"ecfa1d13-7dc5-4c59-8a97-c00495aee206\", \"parentId\": \"80eedc31-23c5-4121-bf2c-51f9e1562136\", \"childrenIds\": [], \"role\": \"assistant\", \"content\": \"\", \"done\": true, \"model\": \"tool-loop.test\", \"time"], "median_ms": 16904.2, "p10_ms": null, "p90_ms": null, "min_ms": 16904.2, "max_ms": 16904.2}
+STORED MESSAGE SAMPLE: {"id": "4a337209-8475-4704-8d81-9a762f02a9f3", "parentId": "3d587fa1-e7b9-49a7-853e-c538b7e59f37", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176154, "meta": {"task_id": "7d1e2947-beac-4e6c-b5bd-0faa34402dd3"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "721f9b2e-1bd5-4c31-b064-74c33725b826", "parentId": "b090306b-ec25-4e1c-8292-88d9d2a00a14", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176154, "meta": {"task_id": "354737c4-7f82-4255-8208-a8e721ff3de0"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "d6a93699-d23f-448c-9b21-b3b75d83ca3b", "parentId": "47921110-347e-4b51-bc29-7f3863a73c96", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176154, "meta": {"task_id": "ab18cb07-cf22-4bb1-a691-3c90653c9c41"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "bd66ecd7-52b1-45b4-873c-26d78b26b4e5", "parentId": "ad248569-e048-4199-be3c-df87baae5c5a", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176154, "meta": {"task_id": "345a58a7-cd05-4d3f-98f2-1eabf36820eb"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "270030b0-8ce7-40b2-8c98-74e179dace34", "parentId": "1d7b2c65-be5a-4be0-94bb-96ae7298ed5b", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176154, "meta": {"task_id": "c7e8f27f-6f8c-460e-ac00-9aa0e6a9fa8e"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "55d5f7a8-93c2-4353-bf36-5a47ae78461b", "parentId": "8ac3a8ee-8d8f-411e-a921-0773d3c2c02f", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176154, "meta": {"task_id": "586db874-ea80-43ca-9616-c44f1f8b46ec"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "fc90761f-97ac-4fa4-8caf-906080fc5f16", "parentId": "2c997498-8e53-4d1d-bbc1-c925f1de50bd", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176154, "meta": {"task_id": "11f74ac7-227c-4548-8da2-c465855894f7"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "9475fece-aa39-45db-94f9-23174e75d330", "parentId": "482846c6-a43a-4b69-9b38-ccbe4be42eba", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176154, "meta": {"task_id": "a45d270c-65a4-4430-9c57-34a15cc73eb8"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "5eddb8b1-53d4-4212-82ff-882057610de0", "parentId": "dfb814ec-a2a7-4ec2-8838-98ff33468808", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176154, "meta": {"task_id": "f083ef10-bd2b-4dc0-af85-cf793900648a"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "f17638da-020b-41d1-809a-51b5f536c3af", "parentId": "4ed8f9c7-7cda-47b5-9259-eb1f54729e3e", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176154, "meta": {"task_id": "6b0f3820-8ae2-4277-a296-5ce10688f4b0"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "eb900041-f7ec-49dc-8382-35286296f25d", "parentId": "236c1aa1-bf66-4079-a0f2-579994baafe4", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176154, "meta": {"task_id": "361ab011-18e9-4ccb-b9c2-1a5d90ebbcf7"}, "error": {"content": "agent sidecar unreachable: All connection attempts failed"}}
+STORED MESSAGE SAMPLE: {"id": "7c50cbed-6913-493b-916c-f23fa567ac0c", "parentId": "b805babc-9de6-4551-9b75-96eb9a0054a2", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176155, "meta": {"task_id": "b1ebcb9a-6365-43f8-8f3e-a2c76e3eb759"}, "error": {"content": "agent sidecar unreachable: All connection attempts failed"}}
+STORED MESSAGE SAMPLE: {"id": "592a373e-31a4-4f5e-b3a2-d64d5af4e649", "parentId": "8ed9d6d0-f5ba-4cbf-9a3a-c80ac9eba27b", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176155, "meta": {"task_id": "ffced699-053d-4641-a7b6-e880cb17b931"}, "error": {"content": "agent sidecar unreachable: All connection attempts failed"}}
+STORED MESSAGE SAMPLE: {"id": "9a6e97a2-a916-4c27-bd8a-420003eddb89", "parentId": "12bc742b-fa51-4d68-9687-2ef4fadba928", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176155, "meta": {"task_id": "156dfa49-5431-4780-8e89-c9b94153f7e2"}, "error": {"content": "agent sidecar unreachable: All connection attempts failed"}}
+STORED MESSAGE SAMPLE: {"id": "2ec216b6-0a7c-4e2d-a256-6668e06bc45d", "parentId": "61ee4fee-6343-449b-bac2-8683c158d619", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176155, "meta": {"task_id": "8803bf9d-e048-4f63-bf9d-32b620b29478"}, "error": {"content": "agent sidecar unreachable: All connection attempts failed"}}
+STORED MESSAGE SAMPLE: {"id": "033ce702-12e3-4b82-b34e-efbd9a7cc225", "parentId": "af1ef453-bb42-410d-bb88-d346970ab91d", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176155, "meta": {"task_id": "01d62b40-eb71-4e17-b91b-8569a7f9d5e4"}, "error": {"content": "agent sidecar unreachable: All connection attempts failed"}}
+STORED MESSAGE SAMPLE: {"id": "1aed3185-1844-4c9d-b227-f66ae2b07279", "parentId": "a19f670c-9a3c-485a-b5c7-60b7015cfd5c", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176155, "meta": {"task_id": "98ede57c-e868-44fa-a898-da3129ff7caf"}, "error": {"content": "agent sidecar unreachable: All connection attempts failed"}}
+STORED MESSAGE SAMPLE: {"id": "1aba0dd5-dbe8-4866-8195-6600cdca2b80", "parentId": "d3820e87-bb44-493a-a5e7-1682a2b82759", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176155, "meta": {"task_id": "dabdad76-8736-4432-8eab-eaf1e6df3214"}, "error": {"content": "agent sidecar unreachable: All connection attempts failed"}}
+STORED MESSAGE SAMPLE: {"id": "b5a5ec00-7ef4-4393-8e48-b5b776a49f85", "parentId": "da0e96da-abef-45fa-b3be-4e8844679172", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176155, "meta": {"task_id": "81bba7c0-8e52-409b-8cee-765f92a3a77d"}, "error": {"content": "agent sidecar unreachable: All connection attempts failed"}}
+STORED MESSAGE SAMPLE: {"id": "25d1e917-a955-48ae-83fa-cc4ace6f3134", "parentId": "f9b93fd0-d653-47f3-84ce-0b381355550c", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176155, "meta": {"task_id": "4915b7eb-b285-4452-9d23-7e500ac6a62b"}, "error": {"content": "agent sidecar unreachable: All connection attempts failed"}}
+round 0: trunk=16904.2ms head=Nonems (median per call)
+STORED MESSAGE SAMPLE: {"id": "8ea15364-0c19-4eb4-9526-b74f568dc28c", "parentId": "b75762ac-78f8-49bf-a8fb-fb6869c76544", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176155, "meta": {"task_id": "7ff1f25e-0029-4b96-bc85-69e9e03f9146"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "2aa0ffe6-f507-45fe-99cc-57f4551abc31", "parentId": "403986d7-8741-4d91-afe8-ff0d76457590", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176155, "meta": {"task_id": "056aa394-4ddf-4b82-83cf-7bd0ab9daa99"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "30b7563a-b0f5-4440-8f6a-39b8676caf69", "parentId": "d45053fa-ffc0-4f69-a1e5-a067ee588634", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176155, "meta": {"task_id": "037e54c0-f77f-496d-ba70-cf2029d7a785"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "8b6c8919-0c1b-4ade-bd57-d4aa3b758f30", "parentId": "c47a44a8-e16b-4696-a0a0-e69f6ee3a6ea", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176155, "meta": {"task_id": "6c7092fc-2e0d-4025-bc54-8db76fe17c07"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "80f9d4d0-87ef-450e-95d4-6928b76e60ff", "parentId": "4518c9ed-a259-4827-9bdf-84c2a10bf128", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176155, "meta": {"task_id": "8e5a1fe2-7405-4931-a8ca-d449e6196b24"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "25a292d3-15be-413c-924a-caf140824b4a", "parentId": "9b62909a-86c9-4b79-ac7b-01a40bdf4d88", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176155, "meta": {"task_id": "ef521bf2-0f13-4c38-968f-6b78c5964b8c"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "c5d4a50e-193e-496b-b9c0-e09f28eca73e", "parentId": "31dc8ef4-aede-43c8-b893-8783358b1c87", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176155, "meta": {"task_id": "fe83eeec-ab46-4195-9088-20ed9c3bd366"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "7b899cd8-7e78-41de-aa71-5885b543c9cd", "parentId": "187a5412-0cec-448c-b987-aeaa7baaeaf6", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176156, "meta": {"task_id": "5af5cc82-1e49-46aa-9350-19617b2857bc"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "8d937425-ac23-49e0-b606-c2b5a9040a6c", "parentId": "9147a0b0-9b74-4b9a-88aa-b6c4da22fed9", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176156, "meta": {"task_id": "6a01a4c4-b90c-4861-815d-c4f3c442491b"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "73cc9c5e-ad3e-4e4a-99c7-746571610a04", "parentId": "c9446f26-2dba-4e80-a92b-cf400596941d", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176156, "meta": {"task_id": "ed117d79-3b90-4990-b7ba-8dcdaec7e59a"}, "error": {"content": "Open WebUI: Server Connection Error"}}
+STORED MESSAGE SAMPLE: {"id": "f589326f-f178-4d3d-9f19-27e1bf389533", "parentId": "10f87c8f-271f-45bc-abbc-8a44c16a73d5", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176156, "meta": {"task_id": "934aa762-ce47-48b2-8b79-751499fbb161"}, "error": {"content": "agent sidecar unreachable: All connection attempts failed"}}
+STORED MESSAGE SAMPLE: {"id": "f4ff83ae-f449-4aaf-8892-8756ae800283", "parentId": "05d5032a-a9c7-447d-9aad-2db973c5a92c", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176156, "meta": {"task_id": "a6e72b6c-fcb1-4a61-8d23-5b8cc82d756c"}, "error": {"content": "agent sidecar unreachable: All connection attempts failed"}}
+STORED MESSAGE SAMPLE: {"id": "4be83876-6bb7-4f1d-8c83-1e2361179a19", "parentId": "d41ce499-5364-4765-ab1a-c62d8b2ad4f6", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176156, "meta": {"task_id": "cc81b805-d452-4c8a-ac73-4c0aa173c978"}, "error": {"content": "agent sidecar unreachable: All connection attempts failed"}}
+STORED MESSAGE SAMPLE: {"id": "1fd22be5-53bc-4ae8-b347-a5b31e5fb30f", "parentId": "72e7815a-8eba-4e47-aba4-2794817ef653", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176156, "meta": {"task_id": "f0e7c30d-428a-4cbf-8999-89d5f01159b5"}, "error": {"content": "agent sidecar unreachable: All connection attempts failed"}}
+STORED MESSAGE SAMPLE: {"id": "fb54691f-1deb-44bc-9ed1-ed971ae20c7f", "parentId": "5d7cb52d-2180-46d4-94a7-cd7ab1f934fd", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176156, "meta": {"task_id": "719524c2-2e2c-4751-856f-f4ba119b0191"}, "error": {"content": "agent sidecar unreachable: All connection attempts failed"}}
+STORED MESSAGE SAMPLE: {"id": "c47560d7-37aa-4cdb-a915-9ac305a7b5db", "parentId": "69cf0644-cd6d-4b0a-a83b-d5dfca4b4182", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176156, "meta": {"task_id": "4de3f11a-6227-4a1c-9595-2c7ad3173f33"}, "error": {"content": "agent sidecar unreachable: All connection attempts failed"}}
+STORED MESSAGE SAMPLE: {"id": "19646048-aec5-4cb6-8336-2d4091ac5672", "parentId": "056c06b1-a9b4-4e6e-8986-64c585949e21", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176156, "meta": {"task_id": "6b7b1256-7397-4d38-a170-7736f06c85ca"}, "error": {"content": "agent sidecar unreachable: All connection attempts failed"}}
+STORED MESSAGE SAMPLE: {"id": "67e750bc-6c7e-4528-b0bb-911d252cfb8f", "parentId": "7b6b3f44-96b9-4085-a594-9e283a184c49", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176156, "meta": {"task_id": "0b9690e0-d9d9-4e8b-8d48-9780bc2f4e3d"}, "error": {"content": "agent sidecar unreachable: All connection attempts failed"}}
+STORED MESSAGE SAMPLE: {"id": "6931280c-d9cf-46e4-a9ea-66c06fa2cad2", "parentId": "92711667-1c6a-4bef-b2e4-3c401c157cbc", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176156, "meta": {"task_id": "33cd6f1f-7fd0-4dfb-b2aa-cf7d1d6b4667"}, "error": {"content": "agent sidecar unreachable: All connection attempts failed"}}
+STORED MESSAGE SAMPLE: {"id": "9e93e862-1192-43ea-9148-4e3cf26ccfd8", "parentId": "de74b2cd-709a-4b21-9c64-9c4bfdfada9c", "childrenIds": [], "role": "assistant", "content": "", "done": true, "model": "tool-loop.test", "timestamp": 1793176156, "meta": {"task_id": "30860b39-2c5f-425e-876e-5f73de9df365"}, "error": {"content": "agent sidecar unreachable: All connection attempts failed"}}
+round 1: trunk=16904.2ms head=Nonems (median per call)
+PERF REPORT:
+{
+  "trunk": {
+    "turns": 20,
+    "ok": 0,
+    "failed": [
+      "{\"id\": \"4a337209-8475-4704-8d81-9a762f02a9f3\", \"parentId\": \"3d587fa1-e7b9-49a7-853e-c538b7e59f37\", \"childrenIds\": [], \"role\": \"assistant\", \"content\": \"\", \"done\": true, \"model\": \"tool-loop.test\", \"time",
+      "{\"id\": \"721f9b2e-1bd5-4c31-b064-74c33725b826\", \"parentId\": \"b090306b-ec25-4e1c-8292-88d9d2a00a14\", \"childrenIds\": [], \"role\": \"assistant\", \"content\": \"\", \"done\": true, \"model\": \"tool-loop.test\", \"time",
+      "{\"id\": \"d6a93699-d23f-448c-9b21-b3b75d83ca3b\", \"parentId\": \"47921110-347e-4b51-bc29-7f3863a73c96\", \"childrenIds\": [], \"role\": \"assistant\", \"content\": \"\", \"done\": true, \"model\": \"tool-loop.test\", \"time"
+    ],
+    "median_ms": null,
+    "p10_ms": null,
+    "p90_ms": null,
+    "min_ms": null,
+    "max_ms": null
+  },
+  "head": {
+    "turns": 20,
+    "ok": 0,
+    "failed": [
+      "{\"id\": \"eb900041-f7ec-49dc-8382-35286296f25d\", \"parentId\": \"236c1aa1-bf66-4079-a0f2-579994baafe4\", \"childrenIds\": [], \"role\": \"assistant\", \"content\": \"\", \"done\": true, \"model\": \"tool-loop.test\", \"time",
+      "{\"id\": \"7c50cbed-6913-493b-916c-f23fa567ac0c\", \"parentId\": \"b805babc-9de6-4551-9b75-96eb9a0054a2\", \"childrenIds\": [], \"role\": \"assistant\", \"content\": \"\", \"done\": true, \"model\": \"tool-loop.test\", \"time",
+      "{\"id\": \"592a373e-31a4-4f5e-b3a2-d64d5af4e649\", \"parentId\": \"8ed9d6d0-f5ba-4cbf-9a3a-c80ac9eba27b\", \"childrenIds\": [], \"role\": \"assistant\", \"content\": \"\", \"done\": true, \"model\": \"tool-loop.test\", \"time"
+    ],
+    "median_ms": null,
+    "p10_ms": null,
+    "p90_ms": null,
+    "min_ms": null,
+    "max_ms": null
+  },
+  "trunk_baseline_first10": {
+    "turns": 10,
+    "ok": 1,
+    "failed": [
+      "{\"id\": \"b54033c1-9cb3-41a4-814f-69cbf4f6ec2e\", \"parentId\": \"a6f3c161-023d-4452-98a0-111792cce26a\", \"childrenIds\": [], \"role\": \"assistant\", \"content\": \"\", \"done\": true, \"model\": \"tool-loop.test\", \"time",
+      "{\"id\": \"e7644bc7-0f46-4fb0-8ad5-1b10ec1f1454\", \"parentId\": \"f900f0fa-0ba7-40c2-b705-18d8fc9691ae\", \"childrenIds\": [], \"role\": \"assistant\", \"content\": \"\", \"done\": true, \"model\": \"tool-loop.test\", \"time",
+      "{\"id\": \"ecfa1d13-7dc5-4c59-8a97-c00495aee206\", \"parentId\": \"80eedc31-23c5-4121-bf2c-51f9e1562136\", \"childrenIds\": [], \"role\": \"assistant\", \"content\": \"\", \"done\": true, \"model\": \"tool-loop.test\", \"time"
+    ],
+    "median_ms": 16904.2,
+    "p10_ms": null,
+    "p90_ms": null,
+    "min_ms": 16904.2,
+    "max_ms": 16904.2
+  },
+  "trunk_all_rounds_ms": [
+    51.3,
+    48.9,
+    49.8,
+    49.3,
+    50.6,
+    49.7,
+    52.3,
+    50.2,
+    49.4,
+    51.1,
+    51.7,
+    50.7,
+    51.6,
+    62.7,
+    112.7,
+    90.6,
+    73.8,
+    64.6,
+    57.7,
+    57.5
+  ],
+  "head_all_rounds_ms": [
+    339.7,
+    61.8,
+    67.5,
+    51.9,
+    58.8,
+    63.7,
+    57.0,
+    52.3,
+    69.4,
+    49.1,
+    58.9,
+    52.4,
+    52.3,
+    51.8,
+    52.4,
+    54.1,
+    51.9,
+    51.3,
+    50.9,
+    51.5
+  ],
+  "verdict": {
+    "trunk_median_ms": null,
+    "head_median_ms": null,
+    "delta_ms": null,
+    "rule_head_may_not_exceed_trunk_by_more_than_100ms": false
+  }
+}

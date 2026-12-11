@@ -1,0 +1,10 @@
+sidecar: http://127.0.0.1:8948 (fake on 18948)
+sessions: /tmp/swarm-pr4/perf/lane/agent_sessions  logs: /tmp/swarm-pr4/perf/lane/{sidecar,fake}.log
+Traceback (most recent call last):
+  File "/tmp/swarm-pr4/perf/probe.py", line 305, in <module>
+    main()
+  File "/tmp/swarm-pr4/perf/probe.py", line 222, in main
+    boot_stack()
+  File "/tmp/swarm-pr4/perf/probe.py", line 114, in boot_stack
+    raise AssertionError("the pr4 scripted fake never took the port")
+AssertionError: the pr4 scripted fake never took the port

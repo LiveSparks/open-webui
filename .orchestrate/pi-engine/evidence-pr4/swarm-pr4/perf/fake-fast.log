@@ -1,0 +1,23 @@
+scripted provider on http://127.0.0.1:18948/v1
+scripted provider on http://127.0.0.1:18948/v1
+scripted provider on http://127.0.0.1:18948/v1
+scripted provider on http://127.0.0.1:18948/v1
+scripted provider on http://127.0.0.1:18948/v1
+scripted provider on http://127.0.0.1:18948/v1
+scripted provider on http://127.0.0.1:18948/v1
+Traceback (most recent call last):
+  File "/tmp/swarm-pr4/perf/pr4_scripted_fake.py", line 203, in <module>
+    main()
+  File "/tmp/swarm-pr4/perf/pr4_scripted_fake.py", line 197, in main
+    server = ThreadingHTTPServer(("127.0.0.1", args.port), _Handler)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/socketserver.py", line 457, in __init__
+    self.server_bind()
+  File "/root/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/http/server.py", line 140, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/root/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/socketserver.py", line 478, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+scripted provider on http://127.0.0.1:18948/v1
+scripted provider on http://127.0.0.1:18948/v1
+scripted provider on http://127.0.0.1:18948/v1

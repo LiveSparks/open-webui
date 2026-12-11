@@ -1,0 +1,24 @@
+[lane] trunk sidecar booted on the catalog provider
+[lane] lane1 trunk record: {'path': '/v1/chat/completions', 'model': 'mock-model', 'auth': 'Bearer lane-dummy'}
+[lane] head sidecar booted on the catalog provider
+[lane] lane1 PASS: path, model, and auth placement agree with trunk's record
+[lane] shot /tmp/swarm-pr6/verify/regression-provider.png
+[lane] lane2 PASS: the next request carries the rotated key; the sidecar never saw it
+[lane] shot /tmp/swarm-pr6/verify/key-rotation.png
+[lane] lane3 PASS: the synthesized entry registered and kept its own key
+[lane] shot /tmp/swarm-pr6/verify/custom-provider.png
+[lane] lane4 PASS: custom template headers and user-info arrive resolved
+[lane] shot /tmp/swarm-pr6/verify/attribution-headers.png
+[lane] lane5 PASS: each connection holds its own key and headers
+[lane] shot /tmp/swarm-pr6/verify/two-connections.png
+[lane] lane6 PASS: the chosen level rides the request; the ladder comes from the catalog
+[lane] shot /tmp/swarm-pr6/verify/effort.png
+[lane] lane7 PASS: a non-thinking model carries no level
+[lane] shot /tmp/swarm-pr6/verify/effort-hidden.png
+[lane] lane8 PASS: the next turn rides the new provider; the session carried
+[lane] shot /tmp/swarm-pr6/verify/model-switch.png
+[lane] lane9 PASS: the chat control param crossed
+[lane] shot /tmp/swarm-pr6/verify/chat-controls.png
+[lane] lane10 PASS: response_format rides the body and the reply rendered
+[lane] shot /tmp/swarm-pr6/verify/structured-output.png
+[lane] HEAD LANES DONE clean

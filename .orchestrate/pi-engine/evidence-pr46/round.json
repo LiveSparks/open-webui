@@ -1,0 +1,91 @@
+{
+ "lanes": [
+  "lane1: PASS trunk native arm and head relay both finished the direct call with the tab's 200 (trunk done=True status=200; head done=True status=200)",
+  "lane2: PASS lane 2 (call flow from a browser tab): spec-fetch browser-held key=True menu-picked=True bubble-marker=True browser dial seen with the browser-held key (browser GET dials=1) stored-done=True marker-in-turn=True",
+  "lane3: PASS lane 3 (key boundary at the wire): every GET dial the tool fake saw carried the browser-held key (35 keyed dials, browser-origin marked); planted-key strip True; 1 CORS preflights (keyless by design); faults=none",
+  "lane4: PASS lane 4 (built-ins refuse): the bridge lists the builtin's own schema once (schema_clean=True); the call runs the builtin, never the relay (impostor dials 0); the live turn finished with no relayed answer (True); refusal log lines=4",
+  "lane6: PASS lane 6 (ownership per-user): the outsider's tool_servers body was dropped at the entry gate, their bridge surface is empty, their call refused, and the fake saw no extra dial (clean)",
+  "lane7: PASS lane 7 (context per-chat): the no-selection binding carries nothing, the unscoped turn refused without a dial, and a fresh chat's menu starts unselected (aria-pressed=false); faults=none",
+  "lane9: PASS lane 9 (many tools): the 120-op inventory listed in 11.3 ms (True); the turn answered in 361.8 ms with the relayed marker (True), done=True",
+  "lane10: PASS lane 10 (mixed surfaces): machine=True, direct=True, bridged=True, done=True",
+  "lane5: PASS lane 5 (relay failure): the tab was killed mid-call; mid-call=True chat=e5808108-69fc-4b27-bbfc-e094f7b078bc done=True failure-text='tool said: MCP request timed out after 60000ms'",
+  "lane8: PASS lane 8 (streaming relay, browser python runner): bubble order ok=True; execute:python console lines=0; stored item={'present': True, 'in_order': True}; turn text='tool said: {\"status\":\"success\",\"stdout\":\"tideline-1\\\\ntideline-2\\\\n\",\"stderr\":null,\"result\":null}'",
+  "lane5: PASS lane 5 support (failure translation): the two native strings agree byte-for-byte (no-session equal=True, dead-session passthrough=True); drifted key stripped=True"
+ ],
+ "perf": {
+  "metric": "roundtrip per direct tool call including browser relay (tab handler: execute:tool received -> ack returned)",
+  "trunk_boundary": "backend/open_webui/utils/middleware.py::execute_tool_call (native direct arm; event_caller -> execute:tool)",
+  "head_boundary": "backend/open_webui/routers/agent_direct.py::make_browser_relay.execute (loopback bridge _call_tool -> browser relay)",
+  "probe": "30 scripted calls interleaved (15 per leg), trunk baseline FIRST on the fresh trunk boot at 4980b4eaf (3-call pre-baseline before the head boot existed)",
+  "trunk_raw": [
+   7.2,
+   6.6,
+   7.0,
+   7.9,
+   9.0,
+   6.4,
+   6.0,
+   6.3,
+   6.4,
+   6.1,
+   6.2,
+   6.0,
+   7.5,
+   6.0,
+   6.2,
+   6.4,
+   6.1,
+   6.0
+  ],
+  "head_raw": [
+   6.7,
+   6.3,
+   6.0,
+   8.0,
+   6.3,
+   6.4,
+   6.0,
+   6.5,
+   6.1,
+   6.6,
+   6.3,
+   6.2,
+   6.0,
+   6.2,
+   6.3
+  ],
+  "rule": "fails when head exceeds trunk by more than 150 ms per call on the median",
+  "trunk_median_ms": 6.3,
+  "head_median_ms": 6.3,
+  "median_delta_ms": 0.0,
+  "verdict": "PASS"
+ },
+ "summary": {
+  "lane2": {
+   "chat_id": "ff9cc373-5b88-4dd2-996a-5046120505c6",
+   "dial_authorization": "Bearer sk-browser-tab-7216025a",
+   "stored_done": true,
+   "stored_blob": "{\"id\": \"dc733329-83d0-4694-93ef-d0021cce2267\", \"parentId\": \"465fae08-4bce-40dd-aa28-333c5a2fb6ee\", \"childrenIds\": [], \"role\": \"assistant\", \"content\": \"tool said: [{\\\"result\\\":\\\"the ferry leaves at noon 5ce4cf\\\"},{\\\"content-length\\\":\\\"45\\\",\\\"content-type\\\":\\\"application/json\\\"}]\", \"done\": true, \"model\": \"agent-direct.test\", \"timestamp\": 1793496878, \"modelIdx\": 0, \"meta\": {\"task_id\": \"ced874b1-e866-4acc-81e8-f0afc5288448\"}, \"statusHistory\": [{\"action\": \"mcp__owui__harbour_report\", \"description\": \"Running tool mcp__owui__harbour_report\", \"done\": false}, {\"action\": \"mcp__owui__harbour_report\", \"description\": \"Tool mcp__owui__harbour_report done\", \"done\": true}], \"output\": [{\"type\": \"function_call\", \"id\": \"call_mcp__owui__harbour_report\", \"call_id\": \"call_mcp__owui__harbour_report\", \"name\": \"mcp__owui__harbour_report\", \"arguments\": \"{\\\"harbour\\\": \\\"ferry\\\"}\", \"status\": \"completed\"}, {\"type\": \"function_call_output\", \"id\": \"fco-call_mcp__owui__harbour_report\", \"call_id\": \"call_mcp__owui__harbour_report\", \"output\": [{\"type\": \"input_text\", \"text\": \"[{\\\"result\\\":\\\"the ferry leaves at noon 5ce4cf\\\"},{\\\"content-length\\\":\\\"45\\\",\\\"content-type\\\":\\\"application/json\\\"}]\"}], \"status\": \"completed\"}, {\"type\": \"message\", \"status\": \"completed\", \"role\": \"assistant\", \"content\": [{\"type\": \"text\", \"text\": \"tool said: [{\\\"result\\\":\\\"the ferry leaves at noon 5ce4cf\\\"},{\\\"content-length\\\":\\\"45\\\",\\\"content-type\\\":\\\"application/json\\\"}]\"}], \"id\": \"msg-0\"}], \"usage\": {\"input_tokens\": 0, \"output_tokens\": 0, \"total_tokens\": 0}}",
+   "console": []
+  },
+  "lane5": {
+   "mid_call": true,
+   "done": true,
+   "failure_text": "tool said: MCP request timed out after 60000ms"
+  },
+  "lane8": {
+   "console_lines": 0,
+   "stored": {
+    "present": true,
+    "in_order": true
+   }
+  },
+  "native_arm_literals": {
+   "no_session_literal_equal": true,
+   "native_no_session_result": "Error: Browser session is not connected for this direct tool.",
+   "dead_session_passthrough": true,
+   "drifted_key_stripped": true,
+   "builtin_collision_refused": true
+  }
+ }
+}

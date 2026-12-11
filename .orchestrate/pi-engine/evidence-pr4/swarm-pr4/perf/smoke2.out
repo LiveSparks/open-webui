@@ -1,0 +1,90 @@
+sidecar: http://127.0.0.1:8948 (fake on 18948)
+sessions: /tmp/swarm-pr4/perf/lane/agent_sessions  logs: /tmp/swarm-pr4/perf/lane/{sidecar,fake}.log
+registry: ['fake-model', 'tool-loop.test']
+registry: ['fake-model', 'tool-loop.test']
+TRUNK BASELINE (first 10): {"turns": 10, "ok": 10, "failed": [], "median_ms": 56.0, "p10_ms": 52.5, "p90_ms": 316.1, "min_ms": 52.3, "max_ms": 316.1}
+round 0: trunk=55.1ms head=109.8ms (median per call)
+round 1: trunk=54.2ms head=110.0ms (median per call)
+PERF REPORT:
+{
+  "trunk": {
+    "turns": 20,
+    "ok": 20,
+    "failed": [],
+    "median_ms": 53.9,
+    "p10_ms": 50.8,
+    "p90_ms": 58.7,
+    "min_ms": 50.5,
+    "max_ms": 79.0
+  },
+  "head": {
+    "turns": 20,
+    "ok": 20,
+    "failed": [],
+    "median_ms": 110.0,
+    "p10_ms": 88.7,
+    "p90_ms": 113.2,
+    "min_ms": 84.0,
+    "max_ms": 457.7
+  },
+  "trunk_baseline_first10": {
+    "turns": 10,
+    "ok": 10,
+    "failed": [],
+    "median_ms": 56.0,
+    "p10_ms": 52.5,
+    "p90_ms": 316.1,
+    "min_ms": 52.3,
+    "max_ms": 316.1
+  },
+  "trunk_all_rounds_ms": [
+    55.8,
+    54.2,
+    51.7,
+    50.5,
+    54.9,
+    54.1,
+    53.6,
+    58.7,
+    56.1,
+    79.0,
+    55.7,
+    50.8,
+    51.8,
+    50.8,
+    51.0,
+    52.6,
+    55.5,
+    52.6,
+    56.7,
+    51.9
+  ],
+  "head_all_rounds_ms": [
+    457.7,
+    112.0,
+    110.0,
+    109.0,
+    106.9,
+    110.7,
+    89.1,
+    112.0,
+    97.2,
+    109.5,
+    112.7,
+    110.9,
+    112.4,
+    113.2,
+    84.0,
+    110.0,
+    84.5,
+    99.7,
+    111.2,
+    88.7
+  ],
+  "verdict": {
+    "trunk_median_ms": 53.9,
+    "head_median_ms": 110.0,
+    "delta_ms": 56.1,
+    "rule_head_may_not_exceed_trunk_by_more_than_100ms": true
+  }
+}

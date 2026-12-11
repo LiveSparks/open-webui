@@ -1,0 +1,12 @@
+{
+ "carried_from": "ad25a8bc817814b1ac72d6eeb6d5b32ce14d5132 standalone probe (ledger rows: off 325.2 / on 325.5 = +0.3 ms vs the 80 ms rule)",
+ "delta_files_vs_probed_head": [
+  "backend/open_webui/routers/agent_lessons.py",
+  "docs/plan/reviews/pr11-review.mp4",
+  "src/lib/components/chat/LessonSavedCue.svelte",
+  "src/lib/i18n/locales/en-US/translation.json",
+  "src/routes/(app)/+layout.svelte"
+ ],
+ "scheduling_paths_touched": [],
+ "basis": "unchanged scheduling code paths; delta is post-write event emission + UI surface"
+}

@@ -1,0 +1,3 @@
+lane1: PASS lane 1 head leg fresh at b957a668eaf6b00697f0f07ae4db6a935a641685: mid-stream stop closes the turn, the redo turn is clean, regenerate echoes clean (regression-ui-head.png); trunk leg CARRIED per brief from the prior b10d33263 round record (evidence-pr45/regression-ui.png; the delta touches only the Chat.svelte card wrappers)
+lane3: PASS stop-and-redo fresh at b957a668eaf6b00697f0f07ae4db6a935a641685: aborted turn closed, new turn clean, regenerate clean (ui-stop-redo.png)
+lane10: PASS edit-resend fresh at b957a668eaf6b00697f0f07ae4db6a935a641685: the edited turn re-sent over the PR3 fork path; the aborted-turn interrupt rebuild is absent

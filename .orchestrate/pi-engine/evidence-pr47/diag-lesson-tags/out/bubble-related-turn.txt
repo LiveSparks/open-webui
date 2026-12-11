@@ -1,0 +1,5 @@
+echoed: <lesson_hints source="agent-lessons" count="1">
+- [14562a1e·confidence 0.55] WHEN deploying the wrong way for lesson-topic-main THEN put the retry flag after the deploy flag when shipping lesson-topic-main
+</lesson_hints>
+
+deploy the docs site today

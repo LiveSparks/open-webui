@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "internal": true,
+  "type": "subagent",
+  "parent_chat_id": "426903ba-7b71-449f-9a20-b06ce59ef4c9",
+  "parent_message_id": "31e15088-e904-40dc-9c22-4e46dfe45caf",
+  "delegation_id": "deleg_e25e711e",
+  "mode": "foreground"
+ },
+ "child_final_has_summary": true,
+ "parent_reply_has_summary": true,
+ "loaded_before": 0,
+ "loaded_after": 2
+}

@@ -1,0 +1,44 @@
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+npm warn deprecated eslint@9.39.2: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+
+added 262 packages, and audited 263 packages in 4s
+
+58 packages are looking for funding
+  run `npm fund` for details
+
+15 vulnerabilities (13 moderate, 1 high, 1 critical)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues possible (including breaking changes), run:
+  npm audit fix --force
+
+Some issues need review, and may require choosing
+a different dependency.
+
+Run `npm audit` for details.
+
+> open-webui-agent-sidecar@0.1.0 build
+> tsc -p tsconfig.build.json
+
+sidecar: http://127.0.0.1:5043 (fake on 15043)
+sessions: /tmp/pr43-lane/agent_sessions  logs: /tmp/pr43-lane/{sidecar,fake}.log
+[pr43] sidecar+fake fresh on 5043/19043
+[pr43] marked=True unmarked=None extra=None
+[pr43] agent router surface trunk==head on route+fence lines: True (2 lines)
+[pr43] {
+ "pr": 43,
+ "head": "5c5cc8a50e219a2b21c5adf04d0bba614cfd779e",
+ "checks": [
+  {
+   "name": "models-flag",
+   "verdict": "PASS"
+  },
+  {
+   "name": "steer-endpoints",
+   "verdict": "PASS"
+  }
+ ],
+ "verdict": "PASS"
+}

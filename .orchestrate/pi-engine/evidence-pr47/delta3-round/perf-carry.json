@@ -1,0 +1,12 @@
+{
+ "carried_from": "PR11-FIX3 ledger probe at 799ce2b32 (off/on +0.1 ms vs the 80 ms rule; standalone basis ad25a8bc8 probe off 325.2 / on 325.5)",
+ "delta_files_vs_probed_head": [
+  "backend/open_webui/events.py",
+  "backend/open_webui/routers/agent_lessons.py",
+  "docs/plan/reviews/pr11-review-lesson-row-reloaded.png",
+  "docs/plan/reviews/pr11-review-lesson-row-written.png",
+  "docs/plan/reviews/pr11-review.mp4"
+ ],
+ "scheduling_paths_touched": [],
+ "basis": "unchanged scheduling code paths; delta is post-write event publish + statusHistory row + retired-cue deletion"
+}

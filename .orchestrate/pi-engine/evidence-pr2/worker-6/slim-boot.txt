@@ -1,0 +1,6 @@
+--- slim boot /health:
+{"status":true}
+--- slim sidecar health in-container:
+{"ok":true,"version":"0.1.0","pi":"1.0.4","model":"scripted/test","sessions":0}
+--- slim USE_SLIM set at runtime?
+USE_SLIM_DOCKER=true

@@ -1,0 +1,3 @@
+=== head boot (owui-pr2:head), sidecar line:
+agent sidecar healthy on port 8090
+{"status":true}

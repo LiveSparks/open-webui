@@ -1,0 +1,18 @@
+{
+ "lane1": true,
+ "lane2": true,
+ "lane3": true,
+ "lane4": true,
+ "lane5": true,
+ "lane6": true,
+ "lane8": true,
+ "lane7": true,
+ "lane9": true,
+ "lane10": true,
+ "video": "/root/open-webui/docs/plan/reviews/pr11-review.mp4",
+ "video_seconds": 36.0,
+ "passes": 10,
+ "review_gate": {
+  "video": "/root/open-webui/docs/plan/reviews/pr11-review.mp4"
+ }
+}

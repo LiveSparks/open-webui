@@ -1,0 +1,6 @@
+2026-11-03T06:08:03Z setup: branch fix/lesson-credit-floorgate created at f03dda3e2 (trunk unmoved)
+2026-11-03T06:27:49Z floor gate done: overlap gate in reflector drain loop, IMPLICATION_FLOOR=0.45 min-normalized keyword gate fail-closed; clean confirm untouched; duplicate exemption intact (43/43 vitest, tsc, eslint clean)
+2026-11-03T06:27:49Z content path done: revision at CONTRADICTION_REVISION_THRESHOLD=3 composes a retraction reflect call over the frozen loopback surface, adopts the written replacement, marks superseded lesson retracted in the sidecar ledger state
+2026-11-03T06:31:51Z kit cases: both banked parity cases green on clone branch parity-gate9-floor-gate (629ca78) vs OPEN_WEBUI_CHECKOUT=/var/tmp/gate9-work, exit 0, 2 passed 15 deselected
+2026-11-03T06:52:19Z kit cases done: full agent_self_learning module 17 passed twice consecutively on clone branch parity-gate9-floor-gate; bystander keep + threshold revision banked cases green; pushed to fork
+2026-11-03T06:57:30Z PR open: https://github.com/LiveSparks/open-webui/pull/54 READY vs dev, head 27b6f2ba7 on fix/lesson-credit-floorgate (rebased to origin/dev e76b6caa3); stopping per brief

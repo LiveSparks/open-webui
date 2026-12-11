@@ -1,0 +1,93 @@
+[pr47] setup verified: head 799ce2b320f68 clean; kit 151dd24 clean
+[pr47] dist build rc=0 (stdout tail: 
+> open-webui-agent-sidecar@0.1.0 build
+> tsc -p tsconfig.build.json
+
+ stderr tail: )
+[pr47] frontend freshness verified: build newer than src, zero retired-cue strings in 827 bundles; opened from /var/tmp/pr11-work/build
+[pr47] perf carried from the ledger fix-3 probe; scheduling paths touched since: []
+[pr47] wiped stale round state /tmp/pr47-lane
+[pr47] wiped stale round state /tmp/pr47-data
+[pr47] keyword embedding engine listening on 15021
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+npm warn deprecated eslint@9.39.2: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+
+added 262 packages, and audited 263 packages in 4s
+
+58 packages are looking for funding
+  run `npm fund` for details
+
+15 vulnerabilities (13 moderate, 1 high, 1 critical)
+
+To address all issues possible (including breaking changes), run:
+  npm audit fix --force
+
+Some issues need review, and may require choosing
+a different dependency.
+
+Run `npm audit` for details.
+
+> open-webui-agent-sidecar@0.1.0 build
+> tsc -p tsconfig.build.json
+
+sidecar: http://127.0.0.1:5011 (fake on 15011)
+sessions: /tmp/pr47-lane/agent_sessions  logs: /tmp/pr47-lane/{sidecar,fake}.log
+[pr47] sidecar up on 5011, fake pinned on 15011
+[pr47] shot /tmp/swarm-pr47/delta3/regression-learning-off.png
+[pr47] shield1: PASS (bubble+frames+stored chat tag-free; retired cue absent): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 retired_cue_frames=clean row_tag_in_row_surface=clean stored_chat=clean
+[pr47] lane1: PASS learning off: plain turn replays the PR9 chat shape (observation rows=0 after plain+mistake+probe turns, reflect 0->0, no lesson written, no injection on the related probe under off)
+[pr47] lane2 row detail: {'stored_rows': 1, 'row_done': True, 'row_hidden': None, 'row_lessonId': 'f97ecdf4f1204381ad3585ea1ac3ce76', 'row_description': 'Lesson saved: Deploy flag ordering on lesson-topic-main', 'lesson_title_in_row': True, 'dom_row_at_save': 1, 'lesson_saved_publishes': 0, 'retired_cue_publishes': 0, 'written_events': 1, 'dom_row_after_reload': 1, 'stored_rows_after_reload': 1, 'stored_equal_after_reload': True, 'stored_rows_after_correction': 1, 'row_survived_correction': True, 'correction_message_rows': 0, 'store_rows_for_trigger': 1}
+[pr47] shot /tmp/swarm-pr47/delta3/lesson-written.png
+[pr47] shield2: PASS (bubble+frames+stored chat tag-free; retired cue absent): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 retired_cue_frames=clean row_tag_in_row_surface=clean stored_chat=clean
+[pr47] shot /tmp/swarm-pr47/delta3/lesson-written-rows.png
+[pr47] lane2: PASS the mistake turn wrote lesson f97ecdf4f1204381ad3585ea1ac3ce76 for user f3348bd8-edbe-4026-946a-d91665c460eb (action+source present, secret scrubbed, base confidence 0.55, confirmations 0, active; correction turn followed); row at save + after reload: {'stored_rows': 1, 'row_done': True, 'row_hidden': None, 'row_lessonId': 'f97ecdf4f1204381ad3585ea1ac3ce76', 'row_description': 'Lesson saved: Deploy flag ordering on lesson-topic-main', 'lesson_title_in_row': True, 'dom_row_at_save': 1, 'lesson_saved_publishes': 0, 'retired_cue_publishes': 0, 'written_events': 1, 'dom_row_after_reload': 1, 'stored_rows_after_reload': 1, 'stored_equal_after_reload': True, 'stored_rows_after_correction': 1, 'row_survived_correction': True, 'correction_message_rows': 0, 'store_rows_for_trigger': 1}
+[pr47] shot /tmp/swarm-pr47/delta3/lesson-injected.png
+[pr47] shield3: PASS (bubble+frames+stored chat tag-free; retired cue absent): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 retired_cue_frames=clean row_tag_in_row_surface=clean stored_chat=clean
+[pr47] lane3: PASS the new related chat's provider request rode the lesson block on the HEAD channel (last_system carries WHEN/THEN + trigger; last_user tag-free), no rendered surface carries the tag, the related turn laid no row (rel_rows=0); chat=39f7da1d-1058-45cd-a81e-ee2aa58e64e5
+[pr47] shot /tmp/swarm-pr47/delta3/maturity-gates.png
+[pr47] shield4: PASS (bubble+frames+stored chat tag-free; retired cue absent): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 retired_cue_frames=clean row_tag_in_row_surface=clean stored_chat=clean
+[pr47] lane4: PASS the floor held: NOTHING rode the unrelated turn while nothing is mature (an unmatured lesson under the floor is not always-on; rides=0, own-lesson rides=0); the graduated always-on half was asserted post-graduation (the lane-8 verdict row)
+[pr47] lane5 row-wire detail: {'lesson_saved_publishes_during_confirms': 0, 'lesson_rows_after_confirms': 1}
+[pr47] shot /tmp/swarm-pr47/delta3/ledger-confirm.png
+[pr47] shield5: PASS (bubble+frames+stored chat tag-free; retired cue absent): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 retired_cue_frames=clean row_tag_in_row_surface=clean stored_chat=clean
+[pr47] shot /tmp/swarm-pr47/delta3/ledger-confirm-rows.png
+[pr47] lane5: PASS confirmations 1->2 raised confidence 0.63->0.71, events carry written+confide with EXACTLY ONE written (kinds=['written', 'confide', 'confide', 'confide']), the confirms published no second lesson.saved row event and the row count held at 1
+[pr47] shot /tmp/swarm-pr47/delta3/dedup.png
+[pr47] shield6: PASS (bubble+frames+stored chat tag-free; retired cue absent): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 retired_cue_frames=clean row_tag_in_row_surface=clean stored_chat=clean
+[pr47] shot /tmp/swarm-pr47/delta3/dedup-rows.png
+[pr47] lane6: PASS the repeat mistake wrote no duplicate (store holds 1 rows, dupes=0, original still present) and the dedup turn laid NO second row (0 status rows on the dup message)
+[pr47] shot /tmp/swarm-pr47/delta3/graduation-draft.png
+[pr47] shot /tmp/swarm-pr47/delta3/graduation-rows.png
+[pr47] lane4: lane4: PASS the floor held: NOTHING rode the unrelated turn while nothing is mature (an unmatured lesson under the floor is not always-on; rides=0, own-lesson rides=0); the graduated always-on half was asserted post-graduation (the lane-8 verdict row); post-graduation always-on half: PASS (the graduated lesson rode the unrelated turn after grad: 1 rides)
+[pr47] lane8: PASS the gates drafted Skill self-learned-deploy-flag-ordering-on-lesson-topic-main-f97ecdf4: user-owned (f3348bd8-edbe-4026-946a-d91665c460eb), is_active=False (private draft), source lesson f97ecdf4f1204381ad3585ea1ac3ce76 inside the content; the write message's row count held at 1 through graduation [(note) graduation executed before the caps lane, matching the parity module's order; the plan's 7-then-8 order trips the contradiction gate on the injected main lesson (round-2 DB evidence: contradictions=4)]
+[pr47] shot /tmp/swarm-pr47/delta3/maturity-alwayson.png
+[pr47] shield8: PASS (bubble+frames+stored chat tag-free; retired cue absent): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 retired_cue_frames=clean row_tag_in_row_surface=clean stored_chat=clean
+[pr47] shot /tmp/swarm-pr47/delta3/caps.png
+[pr47] shield7: PASS (bubble+frames+stored chat tag-free; retired cue absent): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 retired_cue_frames=clean row_tag_in_row_surface=clean stored_chat=clean
+[pr47] shot /tmp/swarm-pr47/delta3/caps-rows.png
+[pr47] lane7: PASS cap 2 held: active=2, dropped=['be12b7a3f45c41f48ebfde8ab0f52f45'] carry rot_drop evidence, the graduated main lesson survived; per-write row receipts: {'cap-a-dom-row': 1, 'cap-0-dom-row-shown': True, 'cap-1-dom-row-shown': True, 'cap-2-dom-row-shown': True, 'publishes_in_caps_window': 0, 'published_lesson_ids': [], 'written_per_lesson': {'be12b7a3f45c41f48ebfde8ab0f52f45': 1, '2510829170ff4bc9b674f40bdb82fbba': 1, 'd29e94cec6414c8a8e1f0f7218c570ea': 1}, 'rows_per_write': {'lesson-topic-cap-a': 1, 'lesson-topic-cap-b': 1, 'lesson-topic-cap-c': 1}}
+[pr47] shot /tmp/swarm-pr47/delta3/user-scope.png
+[pr47] shield9: PASS (bubble+frames+stored chat tag-free; retired cue absent): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 retired_cue_frames=clean row_tag_in_row_surface=clean stored_chat=clean
+[pr47] shot /tmp/swarm-pr47/delta3/user-scope-rows.png
+[pr47] lane9: PASS the outsider's own quiet turn wrote no lesson, laid no row and no injection crossed (outsider store=0 rows, status rows=0, rides=0; driver still holds 3)
+[pr47] shot /tmp/swarm-pr47/delta3/switches-off.png
+[pr47] shield10: PASS (bubble+frames+stored chat tag-free; retired cue absent): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 retired_cue_frames=clean row_tag_in_row_surface=clean stored_chat=clean
+[pr47] shot /tmp/swarm-pr47/delta3/switches-off-rows.png
+[pr47] lane10: PASS admin off stopped observe/reflect/inject for everyone (counts flat, replies arrived), the per-user off user wrote nothing, AND the row stopped with learning entirely: no publish, no stored status row under either switch ({'admin-off lesson.saved publishes': 0, 'admin-off retired-cue publishes': 0, 'admin-off stored status rows': 0} / {'user-off lesson.saved publishes': 0, 'user-off stored rows': 0, 'user-off stored rows turn2': 0})
+[pr47] row template crop -> /tmp/swarm-pr47/delta3/row-ref.png at (311,177) 860x26
+[pr47] journey reload receipts: store_rows=1 equal=True dom=True
+[pr47] docs review materials standing: {'pr11-review-follow-up.png': 37342, 'pr11-review-graduation-draft.png': 32541, 'pr11-review-lesson-injected.png': 31246, 'pr11-review-lesson-row-reloaded.png': 47737, 'pr11-review-lesson-row-written.png': 47737, 'pr11-review-lesson-written.png': 42084, 'pr11-review.mp4': 306985}
+[pr47] raw video pr47-review.webm: 31.5s
+[pr47] review video /tmp/swarm-pr47/delta3/pr11-review-delta3.mp4: 31.6s
+[pr47] copied lesson-written to the delta3 evidence set
+[pr47] copied lesson-injected to the delta3 evidence set
+[pr47] copied graduation-draft to the delta3 evidence set
+[pr47] copied row-at-save-lane2 to the delta3 evidence set
+[pr47] copied row-after-reload-lane2 to the delta3 evidence set
+[pr47] copied row-at-save-lane7 to the delta3 evidence set
+[pr47] frames check pr11-review-delta3.mp4: frames=63 best_row=0.993 hits=34 save_segments=True reload_gap=3
+[pr47] frames check pr11-review.mp4: frames=114 best_row=0.779 hits=39 save_segments=True reload_gap=3
+[pr47] REVIEW MP4 FRAMES CHECK: PASS (self 0.993 / branch 57s mp4 0.779; no-tag text verified at DOM/HTML/socket/stored/wire level per lane; no OCR available for frame text)
+[pr47] user-turn spill scan: 0 provider entries carry the tag in last_user
+[pr47] ROUND VERDICT live-ui-verified
+[pr47] summary written /tmp/swarm-pr47/delta3/round.json

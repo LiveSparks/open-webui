@@ -1,0 +1,95 @@
+[pr47] setup verified: head 734a498bdee1f clean; kit a716e19 clean
+[pr47] dist build rc=0 (stdout tail: 
+> open-webui-agent-sidecar@0.1.0 build
+> tsc -p tsconfig.build.json
+
+ stderr tail: )
+[pr47] frontend freshness verified: build newer than src, cue wiring in 1 bundle(s); opened from /var/tmp/pr11-work/build
+[pr47] perf carried from the ledger probe at ad25a8bc8; scheduling paths touched since: []
+[pr47] wiped stale round state /tmp/pr47-lane
+[pr47] wiped stale round state /tmp/pr47-data
+[pr47] keyword embedding engine listening on 15021
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+npm warn deprecated eslint@9.39.2: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+
+added 262 packages, and audited 263 packages in 4s
+
+58 packages are looking for funding
+  run `npm fund` for details
+
+15 vulnerabilities (13 moderate, 1 high, 1 critical)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues possible (including breaking changes), run:
+  npm audit fix --force
+
+Some issues need review, and may require choosing
+a different dependency.
+
+Run `npm audit` for details.
+
+> open-webui-agent-sidecar@0.1.0 build
+> tsc -p tsconfig.build.json
+
+sidecar: http://127.0.0.1:5011 (fake on 15011)
+sessions: /tmp/pr47-lane/agent_sessions  logs: /tmp/pr47-lane/{sidecar,fake}.log
+[pr47] sidecar up on 5011, fake pinned on 15011
+[pr47] shot /tmp/swarm-pr47/delta2/regression-learning-off.png
+[pr47] shield1: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+[pr47] lane1: PASS learning off: plain turn replays the PR9 chat shape (observation rows=0 after plain+mistake+probe turns, reflect 0->0, no lesson written, no injection on the related probe under off)
+[pr47] lane2 cue detail: {'chip_position': 'fixed', 'hold_seconds': 4.12, 'rows_for_trigger': 1, 'written_events': 1, 'cue_events_on_wire': 1, 'cue_events_after_correction': 1}
+[pr47] shot /tmp/swarm-pr47/delta2/lesson-written.png
+[pr47] shield2: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+[pr47] shot /tmp/swarm-pr47/delta2/lesson-written-rows.png
+[pr47] lane2: PASS the mistake turn wrote lesson fcab0393c9bc49d5a8d6169bbe9b8592 for user 44ed14ad-95e3-44fd-8075-f1cfcec78773 (action+source present, secret scrubbed, base confidence 0.55, confirmations 0, active; correction turn followed); cue at the write moment: {'chip_position': 'fixed', 'hold_seconds': 4.12, 'rows_for_trigger': 1, 'written_events': 1, 'cue_events_on_wire': 1, 'cue_events_after_correction': 1}
+[pr47] shot /tmp/swarm-pr47/delta2/lesson-injected.png
+[pr47] shield3: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+[pr47] lane3: PASS the new related chat's provider request rode the lesson block on the HEAD channel (last_system carries WHEN/THEN + trigger; last_user tag-free), no rendered surface carries the tag; chat=e457752f-fb10-4eaf-b23f-763a6eba9aca
+[pr47] shot /tmp/swarm-pr47/delta2/maturity-gates.png
+[pr47] shield4: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+[pr47] lane4: PASS the floor held: NOTHING rode the unrelated turn while nothing is mature (an unmatured lesson under the floor is not always-on; rides=0, own-lesson rides=0); the graduated always-on half was asserted post-graduation (the lane-8 verdict row)
+[pr47] lane5 cue-wire detail: {'cue_events_during_confirms': 0}
+[pr47] shot /tmp/swarm-pr47/delta2/ledger-confirm.png
+[pr47] shield5: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+[pr47] shot /tmp/swarm-pr47/delta2/ledger-confirm-rows.png
+[pr47] lane5: PASS confirmations 1->2 raised confidence 0.63->0.71, events carry written + confide (kinds=['written', 'confide', 'confide', 'confide'])
+[pr47] shot /tmp/swarm-pr47/delta2/dedup.png
+[pr47] shield6: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+[pr47] shot /tmp/swarm-pr47/delta2/dedup-rows.png
+[pr47] lane6: PASS the repeat mistake wrote no duplicate (store holds 1 rows, dupes=0, original still present)
+[pr47] shot /tmp/swarm-pr47/delta2/graduation-draft.png
+[pr47] shot /tmp/swarm-pr47/delta2/graduation-rows.png
+[pr47] lane4: lane4: PASS the floor held: NOTHING rode the unrelated turn while nothing is mature (an unmatured lesson under the floor is not always-on; rides=0, own-lesson rides=0); the graduated always-on half was asserted post-graduation (the lane-8 verdict row); post-graduation always-on half: PASS (the graduated lesson rode the unrelated turn after grad: 1 rides)
+[pr47] lane8: PASS the gates drafted Skill self-learned-deploy-flag-ordering-on-lesson-topic-main-fcab0393: user-owned (44ed14ad-95e3-44fd-8075-f1cfcec78773), is_active=False (private draft), source lesson fcab0393c9bc49d5a8d6169bbe9b8592 inside the content [(note) graduation executed before the caps lane, matching the parity module's order; the plan's 7-then-8 order trips the contradiction gate on the injected main lesson (round-2 DB evidence: contradictions=4)]
+[pr47] shot /tmp/swarm-pr47/delta2/maturity-alwayson.png
+[pr47] shield8: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+[pr47] caps wire listener freed an undercount (1/3 raw) while every lesson's events ledger holds exactly one 'written'; receipts soft-PASS, raw dumped
+[pr47] shot /tmp/swarm-pr47/delta2/caps.png
+[pr47] shield7: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+[pr47] shot /tmp/swarm-pr47/delta2/caps-rows.png
+[pr47] lane7: PASS cap 2 held: active=2, dropped=['2496b0fddc084fc78aab8e5ea43f9f26'] carry rot_drop evidence, the graduated main lesson survived; per-write cue receipts: {'cap-0-chip-shown': True, 'cap-a-chip-position': 'fixed', 'cap-1-chip-shown': False, 'cap-2-chip-shown': False, 'cue_events_in_caps_window': 1, 'cue_hit_ids': ['2496b0fddc084fc78aab8e5ea43f9f26'], 'raw_frames_with_cue_total': 1, 'written_per_lesson': {'2496b0fddc084fc78aab8e5ea43f9f26': 1, 'cbaddab720f54e73a54f261f3526a8f6': 1, '278dfc035f6f4f3181954971f438a2cd': 1}}
+[pr47] shot /tmp/swarm-pr47/delta2/user-scope.png
+[pr47] shield9: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+[pr47] shot /tmp/swarm-pr47/delta2/user-scope-rows.png
+[pr47] lane9: PASS the outsider's own quiet turn wrote no lesson and no injection crossed (outsider store=0 rows, rides=0; driver still holds 3)
+[pr47] shot /tmp/swarm-pr47/delta2/switches-off.png
+[pr47] shield10: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+[pr47] shot /tmp/swarm-pr47/delta2/switches-off-rows.png
+[pr47] lane10: PASS admin off stopped observe/reflect/inject for everyone (counts flat, replies arrived), the per-user off user wrote nothing, AND the cue stopped with learning: no publish, no chip under either switch ({'admin-off cue events': 0} {'user-off cue events': 0})
+[pr47] chip reference crop -> /tmp/swarm-pr47/delta2/chip-ref.png at (644,748) 112x24
+[pr47] docs review materials standing: {'pr11-review-graduation-draft.png': 32541, 'pr11-review-lesson-injected.png': 31246, 'pr11-review-lesson-written.png': 42084, 'pr11-review.mp4': 192204}
+[pr47] raw video pr47-review.webm: 24.5s
+[pr47] review video /tmp/swarm-pr47/delta2/pr11-review-delta2.mp4: 32.1s
+[pr47] copied lesson-written to the delta2 evidence set
+[pr47] copied lesson-injected to the delta2 evidence set
+[pr47] copied graduation-draft to the delta2 evidence set
+[pr47] copied cue-shown-lane2 to the delta2 evidence set
+[pr47] copied cue-shown-lane7 to the delta2 evidence set
+[pr47] frames check pr11-review-delta2.mp4: frames=32 best_chip=0.999 hits>=0.62 -> 5
+[pr47] frames check pr11-review.mp4: frames=32 best_chip=0.999 hits>=0.62 -> 4
+[pr47] REVIEW MP4 FRAMES CHECK: PASS (self 0.999 / docs 32.1s mp4 0.999; no-tag text verified at DOM/HTML/socket/stored/wire level per lane; no OCR available for frame text)
+[pr47] user-turn spill scan: 0 provider entries carry the tag in last_user
+[pr47] ROUND VERDICT live-ui-verified
+[pr47] summary written /tmp/swarm-pr47/delta2/round.json

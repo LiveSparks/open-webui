@@ -1,0 +1,170 @@
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+npm warn deprecated eslint@9.39.2: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+
+added 262 packages, and audited 263 packages in 3s
+
+58 packages are looking for funding
+  run `npm fund` for details
+
+4 vulnerabilities (2 moderate, 1 high, 1 critical)
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+
+> open-webui-agent-sidecar@0.1.0 build
+> tsc -p tsconfig.build.json
+
+sidecar: http://127.0.0.1:8945 (fake on 18945)
+sessions: /tmp/pr5-perf-lane/agent_sessions  logs: /tmp/pr5-perf-lane/{sidecar,fake}.log
+[perf] trunk instance up
+[perf] head instance up
+[perf] TRUNK BASELINE (first 10): {"turns": 10, "ok": 10, "failed": [], "median_ms": 56.4, "min_ms": 53.3, "max_ms": 102.3}
+[perf] round 0: trunk=56.7ms head=112.9ms (median per call)
+[perf] round 1: trunk=55.8ms head=112.7ms (median per call)
+[perf] round 2: trunk=55.0ms head=113.4ms (median per call)
+[perf] round 3: trunk=54.7ms head=113.9ms (median per call)
+[perf] round 4: trunk=54.0ms head=113.7ms (median per call)
+[perf] PERF REPORT:
+{
+  "trunk": {
+    "turns": 50,
+    "ok": 50,
+    "failed": [],
+    "median_ms": 53.8,
+    "min_ms": 50.3,
+    "max_ms": 82.8
+  },
+  "head": {
+    "turns": 50,
+    "ok": 50,
+    "failed": [],
+    "median_ms": 113.7,
+    "min_ms": 105.9,
+    "max_ms": 322.0
+  },
+  "trunk_baseline_first10": {
+    "turns": 10,
+    "ok": 10,
+    "failed": [],
+    "median_ms": 56.4,
+    "min_ms": 53.3,
+    "max_ms": 102.3
+  },
+  "route_shape": {
+    "machine_calls": 160,
+    "x_session_ids": 51,
+    "note": "the executor forwards X-Session-Id with every call; a flat set over sessions of 1 chat per turn"
+  },
+  "verdict": {
+    "trunk_median_ms": 53.8,
+    "head_median_ms": 113.7,
+    "delta_ms": 59.9,
+    "rule_head_may_not_exceed_trunk_by_more_than_150ms": true
+  },
+  "trunk_ms": [
+    58.2,
+    56.6,
+    54.8,
+    82.8,
+    56.6,
+    56.9,
+    79.3,
+    55.6,
+    54.6,
+    56.9,
+    54.5,
+    56.9,
+    52.6,
+    53.0,
+    63.6,
+    53.7,
+    51.6,
+    53.0,
+    51.4,
+    52.4,
+    55.4,
+    52.8,
+    50.5,
+    53.8,
+    51.9,
+    56.6,
+    55.2,
+    56.5,
+    53.7,
+    53.0,
+    53.5,
+    53.9,
+    56.5,
+    55.7,
+    54.0,
+    54.0,
+    52.2,
+    52.4,
+    65.8,
+    51.4,
+    50.3,
+    52.7,
+    53.1,
+    53.4,
+    51.8,
+    52.5,
+    53.0,
+    53.5,
+    52.3,
+    77.0
+  ],
+  "head_ms": [
+    304.7,
+    112.6,
+    113.2,
+    113.6,
+    117.1,
+    110.0,
+    109.3,
+    106.5,
+    117.5,
+    108.2,
+    114.7,
+    108.6,
+    123.5,
+    105.9,
+    115.8,
+    107.1,
+    111.0,
+    112.8,
+    118.6,
+    109.1,
+    112.4,
+    115.6,
+    115.8,
+    119.8,
+    114.9,
+    122.5,
+    123.8,
+    107.5,
+    106.5,
+    119.8,
+    114.4,
+    115.9,
+    111.4,
+    114.1,
+    110.7,
+    114.3,
+    108.4,
+    113.7,
+    114.8,
+    322.0,
+    122.4,
+    116.9,
+    107.4,
+    113.7,
+    109.2,
+    112.1,
+    121.4,
+    109.0,
+    109.5,
+    111.0
+  ]
+}

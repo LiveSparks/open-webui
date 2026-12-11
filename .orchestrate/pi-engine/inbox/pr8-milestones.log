@@ -1,0 +1,10 @@
+2026-10-31T21:58:38+05:30 setup: branch feat/agent-prompt-head created at 79b184a05
+2026-10-31T22:09:03+05:30 kit clone ready at /var/tmp/pr8-tests, branch agent-prompt-head-parity
+2026-10-31T22:17:13+05:30 env synced
+2026-10-31T22:19:33+05:30 backend commit: c455dc1df
+2026-10-31T22:26:46+05:30 unit lane round 1 done: 2/7 green at head; fixtures recomposing
+2026-10-31T22:57:04+05:30 unit lane: head leg 6 passed in 31.48s =========================, head c455dc1df
+2026-10-31T23:11:23+05:30 UNIT LANE GREEN: parity diff 8/8 PASS, head c455dc1df, kit commit cfb40b6
+2026-10-31T23:12:22+05:30 backend pushed: feat/agent-prompt-head at c455dc1df
+2026-10-31T23:12:25+05:30 PR opened
+2026-10-31T23:12:31+05:30 PR8 opened ready #42 against dev

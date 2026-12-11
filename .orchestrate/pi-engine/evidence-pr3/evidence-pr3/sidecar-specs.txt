@@ -1,0 +1,27 @@
+
+> open-webui-agent-sidecar@0.1.0 test
+> vitest run
+
+▲ [WARNING] Cannot find base config file "./.svelte-kit/tsconfig.json" [tsconfig.json]
+
+    ../tsconfig.json:2:12:
+      2 │   "extends": "./.svelte-kit/tsconfig.json",
+        ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+[1m[46m RUN [49m[22m [36mv4.0.16 [39m[90m/tmp/pr3-work/sidecar[39m
+
+ [32m✓[39m spec/session-eviction.spec.ts [2m([22m[2m6 tests[22m[2m)[22m[33m 846[2mms[22m[39m
+     [33m[2m✓[22m[39m never evicts a session with a running turn [33m 330[2mms[22m[39m
+     [33m[2m✓[22m[39m evicts LRU-first at the cap and refuses to evict a running session [33m 323[2mms[22m[39m
+ [32m✓[39m spec/config.spec.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m spec/http.spec.ts [2m([22m[2m7 tests[22m[2m)[22m[33m 3322[2mms[22m[39m
+     [33m[2m✓[22m[39m queues a steer into an in-flight run and answers with a done frame after abort [33m 3082[2mms[22m[39m
+ [32m✓[39m spec/session.spec.ts [2m([22m[2m5 tests[22m[2m)[22m[33m 3279[2mms[22m[39m
+     [33m[2m✓[22m[39m aborts a mid-generation run and reports the abort in the result [33m 3075[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m4 passed[39m[22m[90m (4)[39m
+[2m      Tests [22m [1m[32m21 passed[39m[22m[90m (21)[39m
+[2m   Start at [22m 19:32:16
+[2m   Duration [22m 4.25s[2m (transform 268ms, setup 0ms, import 2.45s, tests 7.45s, environment 0ms)[22m
+

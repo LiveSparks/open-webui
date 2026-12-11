@@ -1,0 +1,24 @@
+sidecar: http://127.0.0.1:8956 (fake on 18956)
+sessions: /tmp/pr9-lane-verify/trunk/agent_sessions  logs: /tmp/pr9-lane-verify/trunk/{sidecar,fake}.log
+[lane] trunk fixture booted
+[lane] lane1a PASS: trunk leg recorded at chat a0bbe1ac: internal subagent record headed by a0bbe1ac, parent reply carrying the child summary
+sidecar: http://127.0.0.1:8956 (fake on 18956)
+sessions: /tmp/pr9-lane-verify/head/agent_sessions  logs: /tmp/pr9-lane-verify/head/{sidecar,fake}.log
+[lane] head fixture booted
+[lane] lane1 PASS: stored child and result match trunk's shape through the same flow; the head sidecar pinned a child session (loaded 0 -> 2)
+[lane] shot /tmp/swarm-pr9/verify/regression-delegate.png
+[lane] lane2 PASS: the parent's next frame follows the child's summary: the parent reply carries the child summary and settles only after the child record did
+[lane] shot /tmp/swarm-pr9/verify/foreground-wait.png
+[lane] lane3 PASS: a second background dispatch errors instantly and the message names subagents.max_async; the one busy child still reported completed
+[lane] shot /tmp/swarm-pr9/verify/background-limit.png
+[lane] lane4 PASS: the child's memory write is absent from its manifest, it says the tool was not offered, and no memory row landed
+[lane] shot /tmp/swarm-pr9/verify/child-stripped.png
+[lane] lane5 PASS: the child's delegate attempt fails closed: only the parent turn and the delegation child carry the inner task, never a grandchild session
+[lane] shot /tmp/swarm-pr9/verify/child-recursion.png
+Traceback (most recent call last):
+  File "/tmp/pr9-lane-verify/run_lanes.py", line 668, in <module>
+    main()
+  File "/tmp/pr9-lane-verify/run_lanes.py", line 483, in main
+    assert len(calls6) == 2, [r.path for r in terminal.received]
+           ^^^^^^^^^^^^^^^^
+AssertionError: ['/openapi.json', '/api/config', '/skills', '/openapi.json', '/api/config', '/api/config', '/files/cwd', '/files/cwd', '/skills', '/openapi.json', '/api/config', '/files/cwd', '/api/config', '/files/cwd', '/skills', '/openapi.json', '/api/config', '/files/cwd', '/api/config', '/files/cwd', '/skills', '/openapi.json', '/api/config', '/files/cwd', '/api/config', '/files/cwd', '/openapi.json', '/api/config', '/files/view']

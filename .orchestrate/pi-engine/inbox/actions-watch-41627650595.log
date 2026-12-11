@@ -1,0 +1,3 @@
+2026-11-03T11:32:03Z poll=1 status=in_progress/ completed_jobs=2/19
+2026-11-03T11:36:11Z poll=2 status=completed/failure completed_jobs=20/19
+2026-11-03T11:38:41Z terminal status=completed conclusion=failure gating_failed=[parity-1..4,unit-box] nonblocking_failed=[wide-e2e-x11,exit-127-kit-venv-missing] green=[perf-two-leg,packaging-smoke,wheel-arm]

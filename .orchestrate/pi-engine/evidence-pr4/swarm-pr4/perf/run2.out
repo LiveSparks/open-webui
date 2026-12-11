@@ -1,0 +1,14 @@
+sidecar: http://127.0.0.1:8948 (fake on 18948)
+sessions: /tmp/swarm-pr4/perf/lane/agent_sessions  logs: /tmp/swarm-pr4/perf/lane/{sidecar,fake}.log
+Traceback (most recent call last):
+  File "/tmp/swarm-pr4/perf/probe.py", line 296, in <module>
+    main()
+  File "/tmp/swarm-pr4/perf/probe.py", line 213, in main
+    boot_stack()
+  File "/tmp/swarm-pr4/perf/probe.py", line 102, in boot_stack
+    if fake_listener_is_ours():
+       ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/swarm-pr4/perf/probe.py", line 66, in fake_listener_is_ours
+    out = subprocess.run(["fuser", f"{FAKE_PORT}/tcp"], capture_output=True, text=True).stdout.split()
+          ^^^^^^^^^^
+NameError: name 'subprocess' is not defined. Did you forget to import 'subprocess'?

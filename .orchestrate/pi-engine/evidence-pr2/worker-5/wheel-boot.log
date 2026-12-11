@@ -1,0 +1,52 @@
++ V=/var/tmp/wheel-venv/lib/python3.11/site-packages/open_webui
++ export WEBUI_STATIC_DIR=/var/tmp/wheel-venv/lib/python3.11/site-packages/open_webui/frontend
++ WEBUI_STATIC_DIR=/var/tmp/wheel-venv/lib/python3.11/site-packages/open_webui/frontend
++ export WEBUI_SECRET_KEY=whl-test
++ WEBUI_SECRET_KEY=whl-test
++ export AGENT_SIDECAR_PORT=8097
++ AGENT_SIDECAR_PORT=8097
++ export AGENT_SIDECAR_AGENT_DIR=/tmp/pr2-agentdir
++ AGENT_SIDECAR_AGENT_DIR=/tmp/pr2-agentdir
++ export AGENT_SIDECAR_MODEL=scripted/test
++ AGENT_SIDECAR_MODEL=scripted/test
++ export AGENT_SESSIONS=/tmp/pr2-agentsessions
++ AGENT_SESSIONS=/tmp/pr2-agentsessions
++ export AGENT_SIDECAR_ENTRYPOINT=/var/tmp/wheel-venv/lib/python3.11/site-packages/open_webui/sidecar/dist/index.js
++ AGENT_SIDECAR_ENTRYPOINT=/var/tmp/wheel-venv/lib/python3.11/site-packages/open_webui/sidecar/dist/index.js
++ export DATA_DIR=/tmp/swarm-pr2/worker-5/data
++ DATA_DIR=/tmp/swarm-pr2/worker-5/data
++ mkdir -p /tmp/swarm-pr2/worker-5/data
++ cd /tmp
++ exec /var/tmp/wheel-venv/bin/open-webui serve
+INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+WARNI [open_webui.env] 
+
+WARNING: CORS_ALLOW_ORIGIN IS SET TO '*' - NOT RECOMMENDED FOR PRODUCTION DEPLOYMENTS.
+
+PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+/var/tmp/wheel-venv/lib/python3.11/site-packages/pydub/utils.py:170: RuntimeWarning: Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work
+  warn("Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work", RuntimeWarning)
+/var/tmp/wheel-venv/lib/python3.11/site-packages/google/api_core/_python_version_support.py:254: FutureWarning: You are using a Python version (3.11.17) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
+  warnings.warn(message, FutureWarning)
+INFO:     Started server process [164349]
+INFO:     Waiting for application startup.
+
+ ██████╗ ██████╗ ███████╗███╗   ██╗    ██╗    ██╗███████╗██████╗ ██╗   ██╗██╗
+██╔═══██╗██╔══██╗██╔════╝████╗  ██║    ██║    ██║██╔════╝██╔══██╗██║   ██║██║
+██║   ██║██████╔╝█████╗  ██╔██╗ ██║    ██║ █╗ ██║█████╗  ██████╔╝██║   ██║██║
+██║   ██║██╔═══╝ ██╔══╝  ██║╚██╗██║    ██║███╗██║██╔══╝  ██╔══██╗██║   ██║██║
+╚██████╔╝██║     ███████╗██║ ╚████║    ╚███╔███╔╝███████╗██████╔╝╚██████╔╝██║
+ ╚═════╝ ╚═╝     ╚══════╝╚═╝  ╚═══╝     ╚══╝╚══╝ ╚══════╝╚═════╝  ╚═════╝ ╚═╝
+
+
+v0.12.3 - building the best AI user interface.
+
+https://github.com/open-webui/open-webui
+
+2026-10-27 14:09:52.198 | INFO     | open_webui.utils.logger:start_logger:224 - GLOBAL_LOG_LEVEL: INFO
+2026-10-27 14:09:52.245 | INFO     | open_webui.models.config:seed_defaults:273 - Seeded 375 new config defaults
+2026-10-27 14:09:52.248 | ERROR    | open_webui.main:initialize_runtime_config:729 - Error updating models: No module named 'sentence_transformers'
+2026-10-27 14:09:52.250 | INFO     | open_webui.main:lifespan:411 - Installing external dependencies of functions and tools...
+2026-10-27 14:09:52.255 | INFO     | open_webui.utils.plugin:install_frontmatter_requirements:462 - No requirements found in frontmatter.
+2026-10-27 14:09:52.260 | INFO     | open_webui.utils.automations:scheduler_worker_loop:80 - Scheduler worker started (timer poll interval: 1s, scheduler poll interval: 10s)

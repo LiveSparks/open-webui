@@ -1,0 +1,347 @@
+2026-10-31T16:26:19Z PR=? claim=echo wrapper-smoke-ok
+2026-10-31T16:26:30Z PR=? claim=echo wrapper-smoke-ok
+2026-10-31T16:49:36Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/pr8-tests/scripts/pr8_prompt_head_parity.py
+2026-10-31T17:00:13Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -k terminal -x --tb=long
+2026-10-31T17:00:19Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -k terminal -x --tb=long
+2026-10-31T17:00:25Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -k terminal -x --tb=long -rA
+2026-10-31T17:00:37Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -k terminal -x --tb=long -rA
+2026-10-31T17:01:19Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -k terminal -x --tb=long
+2026-10-31T17:02:20Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -k terminal -x --tb=long
+2026-10-31T17:02:54Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -k terminal -x --tb=long
+2026-10-31T17:03:29Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -k terminal -x --tb=long
+2026-10-31T17:04:17Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -k terminal -x --tb=long
+2026-10-31T17:05:16Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -k terminal -x --tb=long
+2026-10-31T17:06:59Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -k terminal -x --tb=long
+2026-10-31T17:08:40Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -k terminal -x --tb=line
+2026-10-31T17:10:11Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -k terminal -x --tb=line
+2026-10-31T17:10:46Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -k terminal -x --tb=long
+2026-10-31T17:12:15Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend /tmp/open-webui-tests/.venv/bin/python -m pytest integration/tools/test_terminal_agents_md_windows_home.py -x -k posix --tb=short
+2026-10-31T17:14:17Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log PR8_PROBE_MODEL=fake-model /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -k terminal -x --tb=line
+2026-10-31T17:14:53Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log PR8_PROBE_MODEL=fake-model /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -k terminal -x --tb=long
+2026-10-31T17:18:10Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -k terminal -x --tb=line
+2026-10-31T17:19:52Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -k terminal -x --tb=line
+2026-10-31T17:21:07Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -x --tb=short
+2026-10-31T17:21:36Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -k web_search -x --tb=long
+2026-10-31T17:22:13Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py --tb=short
+2026-10-31T17:23:00Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py --tb=short
+2026-10-31T17:25:03Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py --tb=short
+2026-10-31T17:26:31Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py --tb=short
+2026-10-31T17:27:57Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -k web_search or knowledge --tb=long
+2026-10-31T17:28:58Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -k web_search --tb=long
+2026-10-31T17:29:34Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -k web_search --tb=long
+2026-10-31T17:30:36Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/pr8-tests/scripts/pr8_prompt_head_parity.py
+2026-10-31T17:32:36Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py --tb=short
+2026-10-31T17:34:01Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -k web --tb=long
+2026-10-31T17:34:41Z PR=? claim=env TMPDIR=/var/tmp OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-work/backend PR8_PARITY_ROLE=head AGENT_SIDECAR_LANE_DIR=/tmp/agent_prompt_head-head OPENAI_FAKE_LOG=/tmp/agent_prompt_head-head/fake-requests.log /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_prompt_head.py -k web --tb=long
+2026-10-31T17:35:10Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/pr8-tests/scripts/pr8_prompt_head_parity.py
+2026-10-31T17:37:00Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/pr8-tests/scripts/pr8_prompt_head_parity.py
+2026-10-31T17:38:20Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/pr8-tests/scripts/pr8_prompt_head_parity.py
+2026-10-31T17:40:11Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/pr8-tests/scripts/pr8_prompt_head_parity.py
+2026-10-31T18:33:01Z PR=PR12 claim=uv sync --frozen --no-install-project -p 3.11
+2026-10-31T18:40:30Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py -q -x
+2026-10-31T18:42:00Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py::test_the_agent_authors_a_prompt_owned_and_private -q
+2026-10-31T18:44:26Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py -q -x
+2026-10-31T18:45:52Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py::test_the_agent_authors_a_prompt_owned_and_private -q
+2026-10-31T18:48:10Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py::test_the_agent_authors_a_prompt_owned_and_private -q
+2026-10-31T18:48:40Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py -q
+2026-10-31T18:49:18Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py::test_knowledge_writers_ride_direct_exposure integration/chat/agent_workspace.py::test_models_stay_read_only -q
+2026-10-31T18:51:38Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py::test_knowledge_writers_ride_direct_exposure -q
+2026-10-31T18:52:16Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py -q
+2026-10-31T18:52:55Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py::test_knowledge_writers_ride_direct_exposure integration/chat/agent_workspace.py::test_delete_tombstones_and_restore_keeps_history integration/chat/agent_workspace.py::test_nothing_authored_is_visible_to_another_user -q
+2026-10-31T18:53:56Z PR=PR10 claim=npm run build
+2026-10-31T18:54:09Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py -q
+2026-10-31T18:57:17Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py::test_knowledge_writers_ride_direct_exposure integration/chat/agent_workspace.py::test_delete_tombstones_and_restore_keeps_history -q
+2026-10-31T18:59:00Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py -q
+2026-10-31T18:59:38Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py::test_delete_tombstones_and_restore_keeps_history integration/chat/agent_workspace.py::test_nothing_authored_is_visible_to_another_user -q
+2026-10-31T19:00:07Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py::test_delete_tombstones_and_restore_keeps_history -q
+2026-10-31T19:00:35Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py::test_delete_tombstones_and_restore_keeps_history -q
+2026-10-31T19:01:05Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py -q
+2026-10-31T19:01:46Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py -q
+2026-10-31T19:02:19Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py -q
+2026-10-31T19:03:21Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py -q
+2026-10-31T19:04:02Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py -q
+2026-10-31T19:04:48Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py -q
+2026-10-31T19:06:04Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py -q
+2026-10-31T19:07:04Z PR=PR10 claim=true
+2026-10-31T19:07:24Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_tool_bridge.py integration/workspace integration/migrations -q
+2026-10-31T19:08:05Z PR=PR10 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest e2e/chat/agent_composer.py -q
+2026-10-31T19:11:54Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/migrations/test_lifecycle.py::test_the_first_account_on_a_new_install_is_the_admin[sqlite] -q
+2026-10-31T19:19:50Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/pr12-tests/repro_lifecycle_crash.py repro1
+2026-10-31T19:20:13Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/migrations/test_lifecycle.py -q
+2026-10-31T19:21:05Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/migrations/test_lifecycle.py::test_the_first_account_on_a_new_install_is_the_admin[sqlite] -q
+2026-10-31T19:21:43Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/pr12-tests/repro_full_seq.py
+2026-10-31T19:22:48Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/pr12-tests/repro_keep_log.py
+2026-10-31T19:22:53Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/pr12-tests/repro_keep_log.py
+2026-10-31T19:28:00Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/pr12-tests/repro_keep_log.py
+2026-10-31T19:30:09Z PR=PR10 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest e2e/chat/agent_composer.py -q -k steer or takeover or effort or terminal_selection
+2026-10-31T19:33:08Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/pr12-tests/repro_keep_log.py
+2026-10-31T19:35:51Z PR=PR12 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/pr12-tests/repro_keep_log_base.py
+2026-10-31T19:39:32Z PR=PR10 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest e2e/chat/agent_composer.py -q -k steer and running_turn
+2026-10-31T19:44:42Z PR=PR10 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest e2e/chat/agent_composer.py -q -k running_turn
+2026-10-31T19:45:07Z PR=PR10 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest e2e/chat/agent_composer.py -q -k running_turn
+2026-10-31T19:54:00Z PR=PR10 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest e2e/chat/agent_composer.py -q -k steer or takeover or groups
+2026-10-31T20:01:55Z PR=PR10 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest e2e/chat/agent_composer.py -q
+2026-10-31T20:12:44Z PR=PR10 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest e2e/chat/agent_composer.py -q -k steer
+2026-10-31T20:13:22Z PR=PR10 claim=npm run build
+2026-10-31T20:17:34Z PR=PR10 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest e2e/chat/agent_composer.py -q -k steer
+2026-10-31T20:24:29Z PR=PR10 claim=npm run build
+2026-10-31T20:28:38Z PR=PR10 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest e2e/chat/agent_composer.py -q -k steer
+2026-10-31T20:34:12Z PR=PR10 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest e2e/chat/agent_composer.py -q
+2026-10-31T20:43:12Z PR=PR10 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest e2e/chat/agent_composer.py -q
+2026-10-31T21:09:16Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/pr8-tests/scripts/pr8_prompt_head_parity.py
+2026-10-31T21:27:22Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python run_lanes.py
+2026-10-31T21:28:02Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python run_lanes.py
+2026-10-31T21:28:38Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python run_lanes.py
+2026-10-31T21:31:09Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python run_lanes.py
+2026-10-31T21:31:53Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python run_lanes.py
+2026-10-31T21:32:34Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python run_lanes.py
+2026-10-31T21:34:04Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python run_lanes.py
+2026-10-31T21:35:27Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python proto_voice.py
+2026-10-31T21:36:50Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python proto_voice.py
+2026-10-31T21:38:23Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python proto_voice.py
+2026-10-31T21:39:49Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python proto_voice.py
+2026-10-31T21:40:54Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python run_lanes.py
+2026-10-31T21:42:53Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python run_lanes.py
+2026-10-31T21:44:18Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python run_lanes.py
+2026-10-31T21:46:00Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python run_lanes.py
+2026-10-31T21:48:17Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python run_lanes.py
+2026-10-31T21:49:37Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python run_lanes.py
+2026-10-31T21:52:12Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python run_lanes.py
+2026-10-31T21:53:43Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python run_lanes.py
+2026-10-31T21:55:07Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python run_lanes.py
+2026-10-31T21:56:24Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python run_lanes.py
+2026-10-31T21:57:31Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python run_lanes.py
+2026-10-31T21:59:01Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python run_lanes.py
+2026-10-31T22:00:26Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python run_lanes.py
+2026-10-31T22:02:27Z PR=ROOT-PR42 claim=/tmp/open-webui-tests/.venv/bin/python perf_probe.py
+2026-10-31T22:06:59Z PR=ROOT-PR8-PERF claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr8/perf_probe.py.round2
+2026-10-31T22:09:35Z PR=ROOT-PR43 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr43/check_pr43.py
+2026-10-31T22:09:44Z PR=ROOT-PR43 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr43/check_pr43.py
+2026-10-31T22:18:59Z PR=ROOT-PR12 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr12/run_pr12_lanes.py
+2026-10-31T22:19:56Z PR=ROOT-PR12 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr12/run_pr12_lanes.py
+2026-10-31T22:21:05Z PR=ROOT-PR12 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr12/run_pr12_lanes.py
+2026-10-31T22:22:30Z PR=ROOT-PR12-DEBUG claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr12/debug_models.py
+2026-10-31T22:23:16Z PR=ROOT-PR12 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr12/run_pr12_lanes.py
+2026-10-31T22:23:47Z PR=ROOT-PR12-DEBUG claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr12/debug_models.py
+2026-10-31T22:25:09Z PR=ROOT-PR12 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr12/run_pr12_lanes.py
+2026-10-31T22:27:09Z PR=ROOT-PR12-DBG2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr12/debug_plain.py
+2026-10-31T22:28:21Z PR=ROOT-PR12-DBG2b claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr12/debug_plain.py
+2026-10-31T22:31:17Z PR=ROOT-PR12-DBG3 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr12/debug_both.py
+2026-10-31T22:32:58Z PR=ROOT-PR12-DBG4 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr12/debug_mock.py
+2026-10-31T22:34:10Z PR=ROOT-PR12 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr12/run_pr12_lanes.py
+2026-10-31T22:34:48Z PR=ROOT-PR12 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr12/run_pr12_lanes.py
+2026-10-31T22:37:17Z PR=ROOT-PR12-DBG5 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr12/debug_restore.py
+2026-10-31T22:41:24Z PR=ROOT-PR45-BUILD claim=bash -c cd /var/tmp/pr10-work && npm run build
+2026-10-31T22:44:11Z PR=ROOT-PR45-LANES claim=bash -c cd /var/tmp/pr10-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr10-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr10-work/backend /tmp/open-webui-tests/.venv/bin/python -m pytest e2e/chat/agent_composer.py -q -x
+2026-10-31T22:46:26Z PR=ROOT-PR45-TASKFILE claim=bash -c cd /var/tmp/pr10-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr10-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr10-work/backend /tmp/open-webui-tests/.venv/bin/python -m pytest e2e/chat/test_chat_controls_params.py::test_every_sampling_parameter_set_in_the_chat_reaches_the_provider -q
+2026-10-31T22:47:35Z PR=ROOT-PR45-TASKFILE-TRUNK claim=bash -c cd /var/tmp/pr10-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr8-trunk OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr8-trunk/backend OPEN_WEBUI_BUILD_DIR=/root/open-webui/build /tmp/open-webui-tests/.venv/bin/python -m pytest e2e/chat/test_chat_controls_params.py::test_every_sampling_parameter_set_in_the_chat_reaches_the_provider -q
+2026-10-31T22:51:13Z PR=ROOT-PR45-LANES2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr10/run_pr10_lanes.py
+2026-10-31T22:51:27Z PR=ROOT-PR45-LANES2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr10/run_pr10_lanes.py
+2026-10-31T22:52:38Z PR=ROOT-PR45-LANES2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr10/run_pr10_lanes.py
+2026-10-31T22:53:13Z PR=ROOT-PR45-LANES2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr10/run_pr10_lanes.py
+2026-10-31T22:53:22Z PR=ROOT-PR45-LANES2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr10/run_pr10_lanes.py
+2026-10-31T22:53:34Z PR=ROOT-PR45-LANES2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr10/run_pr10_lanes.py
+2026-10-31T22:55:25Z PR=ROOT-PR45-LANES2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr10/run_pr10_lanes.py
+2026-10-31T22:58:08Z PR=ROOT-PR45-LANES2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr10/run_pr10_lanes.py
+2026-10-31T22:58:16Z PR=ROOT-PR45-LANES2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr10/run_pr10_lanes.py
+2026-10-31T22:59:07Z PR=ROOT-PR45-LANES2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr10/run_pr10_lanes.py
+2026-10-31T23:01:15Z PR=ROOT-PR45-LANES2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr10/run_pr10_lanes.py
+2026-10-31T23:02:49Z PR=ROOT-PR45-DBGFAKE claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr10/debug_fake.py
+2026-10-31T23:03:05Z PR=ROOT-PR45-DBGFAKE claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr10/debug_fake.py
+2026-10-31T23:04:04Z PR=ROOT-PR45-DBGSESS claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr10/debug_session.py
+2026-10-31T23:05:27Z PR=ROOT-PR45-LANES2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr10/run_pr10_lanes.py
+2026-10-31T23:07:11Z PR=ROOT-PR45-LANES2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr10/run_pr10_lanes.py
+2026-10-31T23:09:52Z PR=ROOT-PR45-LANES2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr10/run_pr10_lanes.py
+2026-10-31T23:12:04Z PR=ROOT-PR45-VIDEO claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr10/run_pr10_lanes.py
+2026-10-31T23:13:04Z PR=ROOT-PR45-VIDEO2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr10/run_pr10_lanes.py
+2026-10-31T23:25:14Z PR=PR12-FIX claim=env OPEN_WEBUI_CHECKOUT=/var/tmp/pr12-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr12-work/backend AGENT_SIDECAR_LANE_DIR=/tmp/agent_workspace-lane /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py -k skill_delete_tombstones or uses_its_own or knowledge_delete_tombstones -rA --durations=3
+2026-10-31T23:25:54Z PR=PR12-FIX claim=env OPEN_WEBUI_CHECKOUT=/var/tmp/pr12-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr12-work/backend AGENT_SIDECAR_LANE_DIR=/tmp/agent_workspace-lane /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py -k skill_delete_tombstones or uses_its_own or knowledge_delete_tombstones -rA
+2026-10-31T23:30:07Z PR=PR12-FIX claim=env OPEN_WEBUI_CHECKOUT=/var/tmp/pr12-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr12-work/backend AGENT_SIDECAR_LANE_DIR=/tmp/agent_workspace-lane /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py -k rest_tombstone -rA
+2026-10-31T23:30:58Z PR=PR12-FIX claim=env OPEN_WEBUI_CHECKOUT=/var/tmp/pr12-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr12-work/backend AGENT_SIDECAR_LANE_DIR=/tmp/agent_workspace-lane /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py -k rest_tombstone -rA
+2026-10-31T23:31:38Z PR=PR12-FIX claim=env OPEN_WEBUI_CHECKOUT=/var/tmp/pr12-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr12-work/backend AGENT_SIDECAR_LANE_DIR=/tmp/agent_workspace-lane /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py -rA --durations=5
+2026-10-31T23:33:42Z PR=PR11 claim=bash -c cd /var/tmp/pr11-work/sidecar && npm ci --no-audit --no-fund 2>&1 | tail -3 && npm run build 2>&1 | tail -5
+2026-10-31T23:33:57Z PR=PR12-FIX claim=env OPEN_WEBUI_CHECKOUT=/var/tmp/pr12-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr12-work/backend AGENT_SIDECAR_LANE_DIR=/tmp/agent_workspace-lane /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py -k not uses_its_own -rA --durations=5
+2026-10-31T23:34:45Z PR=PR11 claim=bash -c cd /var/tmp/pr11-work/sidecar && npm run build 2>&1 | tail -8
+2026-10-31T23:35:52Z PR=PR13 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_direct_tools.py -q -x
+2026-10-31T23:37:57Z PR=PR12-FIX claim=env OPEN_WEBUI_CHECKOUT=/var/tmp/pr12-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr12-work/backend AGENT_SIDECAR_LANE_DIR=/tmp/agent_workspace-lane /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py -rA
+2026-10-31T23:38:00Z PR=PR13 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_direct_tools.py -q
+2026-10-31T23:38:39Z PR=PR12-FIX claim=env OPEN_WEBUI_CHECKOUT=/var/tmp/pr12-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr12-work/backend AGENT_SIDECAR_LANE_DIR=/tmp/agent_workspace-lane /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_tool_bridge.py integration/workspace integration/migrations -q
+2026-10-31T23:40:28Z PR=PR13 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_direct_tools.py::test_a_direct_tool_executes_through_the_browser_relay -q
+2026-10-31T23:42:10Z PR=PR11 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -x -q --timeout=900
+2026-10-31T23:43:51Z PR=PR13 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_direct_tools.py::test_a_direct_tool_executes_through_the_browser_relay -q
+2026-10-31T23:43:58Z PR=PR11 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -x -q
+2026-10-31T23:44:06Z PR=PR13 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_direct_tools.py::test_a_direct_tool_executes_through_the_browser_relay -q
+2026-10-31T23:45:09Z PR=PR12-FIX claim=env OPEN_WEBUI_CHECKOUT=/var/tmp/pr12-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr12-work/backend AGENT_SIDECAR_LANE_DIR=/tmp/agent_workspace-lane /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_tool_bridge.py integration/workspace integration/migrations -q
+2026-10-31T23:45:49Z PR=PR13 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/test_direct_connection_chat.py::test_a_streamed_reply_from_the_tab_is_stored -q
+2026-10-31T23:46:03Z PR=PR11 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -x -q
+2026-10-31T23:50:43Z PR=? claim=env OPEN_WEBUI_CHECKOUT=/var/tmp/pr12-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr12-work/backend AGENT_SIDECAR_LANE_DIR=/tmp/agent_workspace-lane /tmp/open-webui-tests/.venv/bin/python -m pytest integration/migrations/test_lifecycle.py integration/workspace/test_zz_pr12fix_old_delete_probe.py -q -k test_the_first_account_on_a_new_install_is_the_admin or test_a_restart_keeps_what_every_feature_saved or test_the_first_skill_save_starts_its_history_and_a_restart_keeps_it or test_accounts_are_added_renamed_and_deleted_after_a_restart or test_deleting_a_skill_takes_its_history_with_it
+2026-10-31T23:51:13Z PR=? claim=bash -c env OPEN_WEBUI_CHECKOUT=/var/tmp/pr12-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr12-work/backend AGENT_SIDECAR_LANE_DIR=/tmp/agent_workspace-lane /tmp/open-webui-tests/.venv/bin/python -m pytest integration/migrations/test_lifecycle.py integration/workspace/test_zz_pr12fix_old_delete_probe.py -q -k "test_the_first_account_on_a_new_install_is_the_admin or test_a_restart_keeps_what_every_feature_saved or test_the_first_skill_save_starts_its_history_and_a_restart_keeps_it or test_accounts_are_added_renamed_and_deleted_after_a_restart or test_deleting_a_skill_takes_its_history_with_it" > /var/tmp/pr12-fix-evidence/classify-base-75ce3e310.log 2>&1
+2026-10-31T23:51:44Z PR=? claim=bash -c env OPEN_WEBUI_CHECKOUT=/var/tmp/pr12-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr12-work/backend AGENT_SIDECAR_LANE_DIR=/tmp/agent_workspace-lane /tmp/open-webui-tests/.venv/bin/python -m pytest integration/migrations/test_lifecycle.py integration/workspace/test_zz_pr12fix_old_delete_probe.py -q -k "test_the_first_account_on_a_new_install_is_the_admin or test_a_restart_keeps_what_every_feature_saved or test_the_first_skill_save_starts_its_history_and_a_restart_keeps_it or test_accounts_are_added_renamed_and_deleted_after_a_restart or test_deleting_a_skill_takes_its_history_with_it" > /var/tmp/pr12-fix-evidence/classify-fixtree-round.log 2>&1
+2026-10-31T23:52:34Z PR=? claim=bash -c env OPEN_WEBUI_CHECKOUT=/var/tmp/pr12-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr12-work/backend AGENT_SIDECAR_LANE_DIR=/tmp/agent_workspace-lane /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_workspace.py integration/chat/agent_tool_bridge.py integration/workspace integration/migrations -q > /var/tmp/pr12-fix-evidence/green-regression-set2-final.log 2>&1
+2026-11-01T00:03:43Z PR=ROOT-PR44-DELTA claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr12/run_pr12_delta_lanes.py
+2026-11-01T00:03:58Z PR=PR13 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_direct_tools.py -q
+2026-11-01T00:04:28Z PR=ROOT-PR44-DELTA claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr12/run_pr12_delta_lanes.py
+2026-11-01T00:05:41Z PR=PR13 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_direct_tools.py -q
+2026-11-01T00:06:38Z PR=PR13 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_tool_bridge.py integration/chat/agent_event_bridge.py -q
+2026-11-01T00:07:03Z PR=ROOT-PR44-DELTA claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr12/run_pr12_delta_lanes.py
+2026-11-01T00:08:19Z PR=PR13 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_event_bridge.py -q
+2026-11-01T00:09:19Z PR=ROOT-PR44-DELTA claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr12/run_pr12_delta_lanes.py
+2026-11-01T00:10:03Z PR=PR13 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_event_bridge.py -q -k test_tasks_keep_their_python_path_and_the_session_its_history or test_steer_meeting_run_end_falls_through_to_a_new_turn
+2026-11-01T00:11:13Z PR=ROOT-PR44-DELTA claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr12/run_pr12_delta_lanes.py
+2026-11-01T00:16:11Z PR=PR11 claim=bash -c cd /var/tmp/pr11-work/sidecar && npm run build 2>&1 | tail -3 && cd /var/tmp/pr11-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr11-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr11-work/backend /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -x -q 2>&1 | tail -40
+2026-11-01T00:16:58Z PR=PR11 claim=env OPEN_WEBUI_LOG_DIR=/tmp/pr11-logs bash -c cd /var/tmp/pr11-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr11-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr11-work/backend /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -x -q 2>&1 | tail -25
+2026-11-01T00:17:58Z PR=PR11 claim=env OPEN_WEBUI_LOG_DIR=/tmp/pr11-logs bash -c cd /var/tmp/pr11-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr11-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr11-work/backend /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -x -q 2>&1 | tail -30
+2026-11-01T00:19:31Z PR=PR11 claim=env OPEN_WEBUI_LOG_DIR=/tmp/pr11-logs bash -c cd /var/tmp/pr11-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr11-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr11-work/backend /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -x -q 2>&1 | tail -30
+2026-11-01T00:20:04Z PR=PR11 claim=env OPEN_WEBUI_LOG_DIR=/tmp/pr11-logs bash -c cd /var/tmp/pr11-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr11-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr11-work/backend /tmp/open-webui-tests/.venv/bin/python -m pytest "integration/chat/agent_self_learning.py::test_observed_turn_is_shapeful_and_scrubbed" -q 2>&1 | grep -A 60 "def test_observed\|assert\|Error" | head -80
+2026-11-01T00:21:29Z PR=PR11 claim=env OPEN_WEBUI_LOG_DIR=/tmp/pr11-logs bash -c cd /var/tmp/pr11-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr11-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr11-work/backend /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -x -q 2>&1 | tail -25
+2026-11-01T00:22:22Z PR=PR11 claim=env OPEN_WEBUI_LOG_DIR=/tmp/pr11-logs bash -c cd /var/tmp/pr11-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr11-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr11-work/backend /tmp/open-webui-tests/.venv/bin/python -m pytest "integration/chat/agent_self_learning.py::test_reflect_job_writes_one_shaped_lesson" -q 2>&1 | grep -B5 -A10 "AssertionError\|Failed" | head -60
+2026-11-01T00:23:30Z PR=PR11 claim=env OPEN_WEBUI_LOG_DIR=/tmp/pr11-logs bash -c cd /var/tmp/pr11-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr11-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr11-work/backend /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q 2>&1 | tail -20
+2026-11-01T00:24:57Z PR=PR11 claim=env OPEN_WEBUI_LOG_DIR=/tmp/pr11-logs bash -c cd /var/tmp/pr11-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr11-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr11-work/backend /tmp/open-webui-tests/.venv/bin/python -m pytest "integration/chat/agent_self_learning.py::test_quiet_turns_skip_the_reflection_budget" "integration/chat/agent_self_learning.py::test_injection_rides_a_related_turn_and_keeps_the_floor" -q 2>&1 | grep -B8 "AssertionError\|Failed:" | head -70
+2026-11-01T00:27:14Z PR=PR11 claim=env OPEN_WEBUI_LOG_DIR=/tmp/pr11-logs bash -c cd /var/tmp/pr11-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr11-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr11-work/backend /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q --tb=short 2>&1 | grep -B3 -A6 -E "^E |FAILED" | head -90
+2026-11-01T00:31:12Z PR=PR11 claim=env OPEN_WEBUI_LOG_DIR=/tmp/pr11-logs bash -c cd /var/tmp/pr11-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr11-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr11-work/backend /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q --tb=short 2>&1 | grep -B3 -A6 -E "^E |FAILED|passed" | head -60
+2026-11-01T00:34:29Z PR=ROOT-PR46 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr13/run_pr46_round.py
+2026-11-01T00:35:18Z PR=PR11 claim=env OPEN_WEBUI_LOG_DIR=/tmp/pr11-logs bash -c cd /var/tmp/pr11-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr11-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr11-work/backend /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q --tb=short 2>&1 | grep -B3 -A6 -E "^E |FAILED|passed" | head -50
+2026-11-01T00:37:14Z PR=ROOT-PR46 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr13/run_pr46_round.py
+2026-11-01T00:39:23Z PR=PR11 claim=env OPEN_WEBUI_LOG_DIR=/tmp/pr11-logs bash -c cd /var/tmp/pr11-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr11-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr11-work/backend /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q --tb=short 2>&1 | grep -B3 -A8 -E "^E |FAILED|passed" | head -60
+2026-11-01T00:44:56Z PR=PR11 claim=env OPEN_WEBUI_LOG_DIR=/tmp/pr11-logs bash -c cd /var/tmp/pr11-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr11-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr11-work/backend /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q --tb=short 2>&1 | grep -B2 -A6 -E "^E |FAILED|passed" | head -40
+2026-11-01T00:45:54Z PR=PR11 claim=env OPEN_WEBUI_LOG_DIR=/tmp/pr11-logs bash -c cd /var/tmp/pr11-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr11-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr11-work/backend /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q -s 2>&1 | grep -E "perf:|passed|failed" | head -5
+2026-11-01T00:47:39Z PR=ROOT-PR46-DBG claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr13/debug_pr46.py
+2026-11-01T00:50:02Z PR=PR11 claim=env OPEN_WEBUI_LOG_DIR=/tmp/pr11-logs bash -c cd /var/tmp/pr11-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr11-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr11-work/backend /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_event_bridge.py integration/chat/test_chat_entrypoint.py -q 2>&1 | tail -6
+2026-11-01T00:52:52Z PR=PR11 claim=env OPEN_WEBUI_LOG_DIR=/tmp/pr11-logs-base bash -c cd /var/tmp/pr11-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr11-base OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr11-base/backend /tmp/open-webui-tests/.venv/bin/python -m pytest "integration/chat/agent_event_bridge.py::test_tasks_keep_their_python_path_and_the_session_its_history" "integration/chat/agent_event_bridge.py::test_steer_meeting_run_end_falls_through_to_a_new_turn" "integration/chat/test_chat_entrypoint.py::test_tool_servers_in_the_request_are_dropped_while_direct_integrations_is_off" -q 2>&1 | tail -6
+2026-11-01T00:56:07Z PR=ROOT-PR46 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr13/run_pr46_round.py
+2026-11-01T00:56:45Z PR=PR11 claim=env OPEN_WEBUI_LOG_DIR=/tmp/pr11-logs bash -c cd /var/tmp/pr11-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr11-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr11-work/backend /tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q -s 2>&1 | grep -E "perf:|passed|failed|FAILED" | head -6
+2026-11-01T01:09:01Z PR=ROOT-PR46-DBG2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr13/debug_pr46b.py
+2026-11-01T01:11:30Z PR=ROOT-PR47 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr11/run_pr47_lanes.py
+2026-11-01T01:12:33Z PR=ROOT-PR47 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr11/run_pr47_lanes.py
+2026-11-01T01:13:09Z PR=ROOT-PR46 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr13/run_pr46_round.py
+2026-11-01T01:18:03Z PR=ROOT-PR47 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr11/run_pr47_lanes.py
+2026-11-01T01:23:24Z PR=ROOT-PR46 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr13/run_pr46_round.py
+2026-11-01T01:24:29Z PR=ROOT-PR47 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr11/run_pr47_lanes.py
+2026-11-01T01:31:35Z PR=ROOT-PR47 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr11/run_pr47_lanes.py
+2026-11-01T01:33:39Z PR=ROOT-PR46 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr13/run_pr46_round.py
+2026-11-01T01:33:53Z PR=ROOT-PR47 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr11/run_pr47_lanes.py
+2026-11-02T05:23:35Z PR=DIAG-PR47 claim=/tmp/open-webui-tests/.venv/bin/python /tmp/diag47/diag_repro.py
+2026-11-02T05:36:08Z PR=PR11-FIX claim=npm run build
+2026-11-02T05:37:27Z PR=PR11-FIX claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -x -q --tb=short
+2026-11-02T05:38:33Z PR=PR11-FIX claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py::test_learning_on_adds_at_most_80ms_on_the_median -q -s
+2026-11-02T05:42:54Z PR=PR11-FIX claim=python3 /tmp/pr11-fix/review_journey.py
+2026-11-02T05:43:00Z PR=PR11-FIX claim=/tmp/open-webui-tests/.venv/bin/python /tmp/pr11-fix/review_journey.py
+2026-11-02T05:45:05Z PR=PR11-FIX claim=/tmp/open-webui-tests/.venv/bin/python /tmp/pr11-fix/review_journey.py
+2026-11-02T05:47:38Z PR=PR11-FIX claim=/tmp/open-webui-tests/.venv/bin/python /tmp/pr11-fix/review_journey.py
+2026-11-02T05:57:58Z PR=ROOT-PR47-DELTA claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr11/run_pr47_delta.py
+2026-11-02T06:15:20Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest e2e/chat/test_pr10_fix_width.py -q
+2026-11-02T06:18:22Z PR=? claim=npm run build
+2026-11-02T06:21:11Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest e2e/chat/test_pr10_fix_width.py -q
+2026-11-02T06:24:14Z PR=? claim=npm run build
+2026-11-02T06:27:06Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest e2e/chat/test_pr10_fix_width.py -q
+2026-11-02T06:28:18Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest e2e/chat/agent_composer.py -q
+2026-11-02T06:31:48Z PR=PR11-FIX2 claim=npm run build
+2026-11-02T06:32:55Z PR=PR11-FIX2 claim=npm run build
+2026-11-02T06:36:56Z PR=ROOT-PR45-DELTA claim=bash -c cd /var/tmp/pr10-work && npm run build > /tmp/pr10-delta-build.log 2>&1; echo BUILD_EXIT=$?; tail -4 /tmp/pr10-delta-build.log; cd /var/tmp/pr10-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr10-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr10-work/backend OPEN_WEBUI_BUILD_DIR=/var/tmp/pr10-work/build /tmp/open-webui-tests/.venv/bin/python -m pytest e2e/chat/agent_composer.py -q 2>&1 | tail -25
+2026-11-02T06:39:54Z PR=PR11-FIX2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/pr11-fix2/run_fix2.py
+2026-11-02T06:41:49Z PR=PR11-FIX2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/pr11-fix2/run_fix2.py
+2026-11-02T06:41:50Z PR=ROOT-PR45-DELTA claim=bash -c cd /var/tmp/pr10-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr10-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr10-work/backend OPEN_WEBUI_BUILD_DIR=/var/tmp/pr10-work/build /tmp/open-webui-tests/.venv/bin/python -m pytest e2e/chat/test_pr10_delta_width.py -q 2>&1 | tail -20
+2026-11-02T06:45:09Z PR=ROOT-PR45-DELTA2 claim=bash -c cd /var/tmp/pr10-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr10-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr10-work/backend OPEN_WEBUI_BUILD_DIR=/var/tmp/pr10-work/build /tmp/open-webui-tests/.venv/bin/python -m pytest 'e2e/chat/test_pr10_delta_width.py::test_delta_lane4_the_console_card_rides_the_column' -q --tb=long > /tmp/pr10-delta-w4.log 2>&1; echo EXIT=$?; grep -n 'FAILED\|assert\|Error' /tmp/pr10-delta-w4.log | tail -15; sed -n '/FAILED\|long test summary/,' /tmp/pr10-delta-w4.log | tail -60
+2026-11-02T06:45:27Z PR=PR11-FIX2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/pr11-fix2/run_fix2.py
+2026-11-02T06:46:55Z PR=ROOT-PR45-DELTA2 claim=bash -c cd /var/tmp/pr10-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr10-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr10-work/backend OPEN_WEBUI_BUILD_DIR=/var/tmp/pr10-work/build /tmp/open-webui-tests/.venv/bin/python -m pytest 'e2e/chat/test_pr10_delta_width.py::test_delta_lane4_the_console_card_rides_the_column' -q 2>&1 | tail -8
+2026-11-02T06:48:35Z PR=PR11-FIX2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/pr11-fix2/run_fix2.py
+2026-11-02T06:52:17Z PR=ROOT-PR45-DELTA2 claim=bash -c cd /var/tmp/pr10-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr10-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr10-work/backend OPEN_WEBUI_BUILD_DIR=/var/tmp/pr10-work/build /tmp/open-webui-tests/.venv/bin/python -m pytest 'e2e/chat/test_pr10_delta_width.py::test_delta_lane4_the_console_card_rides_the_column' -q 2>&1 | tail -6
+2026-11-02T06:52:33Z PR=PR11-FIX2 claim=npm run build
+2026-11-02T06:56:13Z PR=PR11-FIX2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/pr11-fix2/run_fix2.py
+2026-11-02T06:56:21Z PR=ROOT-PR45-DELTA2 claim=bash -c cd /var/tmp/pr10-tests && OPEN_WEBUI_CHECKOUT=/var/tmp/pr10-work OPEN_WEBUI_SOURCE_DIR=/var/tmp/pr10-work/backend OPEN_WEBUI_BUILD_DIR=/var/tmp/pr10-work/build /tmp/open-webui-tests/.venv/bin/python -m pytest 'e2e/chat/test_pr10_delta_width.py' -q 2>&1 | tail -6
+2026-11-02T07:00:56Z PR=ROOT-PR45-DELTA3 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr10/run_pr10_delta_lanes.py
+2026-11-02T07:12:21Z PR=? claim=PR_ID=PR10-VIDEO /tmp/open-webui-tests/.venv/bin/python /var/tmp/pr10-video/run_pr10_video.py
+2026-11-02T07:14:56Z PR=ROOT-PR47-DELTA2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr11/run_pr47_delta2.py
+2026-11-02T07:15:06Z PR=? claim=PR_ID=PR10-VIDEO /tmp/open-webui-tests/.venv/bin/python /var/tmp/pr10-video/run_pr10_video.py
+2026-11-02T07:16:16Z PR=ROOT-PR47-DELTA2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr11/run_pr47_delta2.py
+2026-11-02T07:16:58Z PR=ROOT-PR47-DELTA2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr11/run_pr47_delta2.py
+2026-11-02T07:24:39Z PR=ROOT-PR47-DELTA2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr11/run_pr47_delta2.py
+2026-11-02T07:35:14Z PR=ROOT-PR47-DELTA2-WIRE claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr11/run_pr47_delta2_wireprobe.py
+2026-11-02T07:35:50Z PR=ROOT-PR47-DELTA2-WIRE claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr11/run_pr47_delta2_wireprobe.py
+2026-11-02T07:38:27Z PR=ROOT-PR47-DELTA2-WIRE claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr11/run_pr47_delta2_wireprobe.py
+2026-11-02T08:16:56Z PR=PR11-FIX3 claim=npm run build
+2026-11-02T08:20:59Z PR=PR11-FIX3 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -x -q --timeout=1200
+2026-11-02T08:23:44Z PR=PR11-FIX3 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q
+2026-11-02T08:30:02Z PR=PR11-FIX3-DEBUG claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q -k test_the_saved_lesson or test_reflect_job_writes
+2026-11-02T08:33:49Z PR=PR11-FIX3-DEBUG2 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q -k test_the_saved_lesson
+2026-11-02T08:36:38Z PR=PR11-FIX3 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q
+2026-11-02T08:42:29Z PR=PR11-FIX3-DEBUG3 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q
+2026-11-02T08:48:02Z PR=PR11-FIX3-DEBUG4 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q
+2026-11-02T08:53:06Z PR=PR11-FIX3-DEBUG5 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q -k test_graduation_gates_draft_a_user_owned_skill or test_reflect_job_writes
+2026-11-02T08:55:13Z PR=PR11-FIX3-DEBUG6 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q
+2026-11-02T09:01:20Z PR=PR11-FIX3-DEBUG7 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q
+2026-11-02T09:05:49Z PR=PR11-FIX3 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q --durations=0
+2026-11-02T09:12:40Z PR=PR11-FIX3 claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q -s -k test_learning_on_adds
+2026-11-02T09:48:38Z PR=ROOT-PR47-DELTA3 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr11/run_pr47_delta3.py
+2026-11-02T09:59:03Z PR=ROOT-PR47-DELTA3-DBG claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr11/dbg_row_probe.py
+2026-11-02T09:59:43Z PR=ROOT-PR47-DELTA3-DBG2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr11/dbg_row_probe.py
+2026-11-02T10:02:10Z PR=ROOT-PR47-DELTA3-DBG3 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr11/dbg_row_probe.py
+2026-11-02T10:05:34Z PR=ROOT-PR47-DELTA3-DBG4 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr11/dbg_row_probe.py
+2026-11-02T10:09:22Z PR=ROOT-PR47-DELTA3-R2 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr11/run_pr47_delta3.py
+2026-11-02T10:14:30Z PR=ROOT-PR47-DELTA3-R3 claim=/tmp/open-webui-tests/.venv/bin/python /var/tmp/root-verify/pr11/run_pr47_delta3.py
+2026-11-03T06:30:58Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -k floor_gate_keeps_a_bystander or repeat_mistakes_revise -q
+2026-11-03T06:31:57Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q
+2026-11-03T06:31:59Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest unit -q
+2026-11-03T06:34:13Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q
+2026-11-03T06:36:10Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest unit/chat/test_translator_error_reporting.py unit/footprint/test_eager_payload_logging.py -q
+2026-11-03T06:37:41Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest unit/chat/test_translator_error_reporting.py::test_a_setup_failure_reports_through_the_status -q --tb=long
+2026-11-03T06:37:56Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest unit/chat/test_translator_error_reporting.py::test_a_generic_exception_in_the_stream_frames_the_failure -q --tb=long
+2026-11-03T06:38:13Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest unit/chat/test_translator_error_reporting.py::test_a_generic_exception_in_the_stream_frames_the_failure -q --tb=long -W ignore
+2026-11-03T06:38:45Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest unit/chat/test_translator_error_reporting.py -q
+2026-11-03T06:38:59Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest unit/chat/test_translator_error_reporting.py::test_an_aborted_run_closes_without_a_fabricated_error unit/chat/test_translator_error_reporting.py::test_a_stream_refusal_frames_its_detail -q --tb=long -W ignore
+2026-11-03T06:39:31Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest unit/chat/test_translator_error_reporting.py::test_a_generic_exception_in_the_stream_frames_the_failure -q --tb=long -W ignore
+2026-11-03T06:39:35Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q
+2026-11-03T06:39:41Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest unit/chat/test_translator_error_reporting.py::test_a_generic_exception_in_the_stream_frames_the_failure -q --tb=long -W ignore --log-cli-level=DEBUG
+2026-11-03T06:41:10Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest unit/chat/test_translator_error_reporting.py::test_a_generic_exception_in_the_stream_frames_the_failure -q --tb=long -W ignore
+2026-11-03T06:41:13Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest unit/chat/test_translator_error_reporting.py::test_a_generic_exception_in_the_stream_frames_the_failure -q --tb=long -W ignore
+2026-11-03T06:41:23Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest unit/chat/test_translator_error_reporting.py::test_a_generic_exception_in_the_stream_frames_the_failure -q --tb=long -W ignore
+2026-11-03T06:42:15Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py --tb=short -q -k not add_at_most
+2026-11-03T06:42:22Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest unit/chat/test_translator_error_reporting.py -q -W ignore
+2026-11-03T06:43:38Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q
+2026-11-03T06:43:42Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python - -q -W ignore
+2026-11-03T06:45:18Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python /tmp/pr14-mutation-probe.py
+2026-11-03T06:45:27Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python /tmp/pr14-mutation-probe.py
+2026-11-03T06:45:40Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest unit/chat/test_translator_error_reporting.py -q -W ignore -p /tmp/pr14-mutation-plugin -p no:cacheprovider
+2026-11-03T06:45:48Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest unit/chat/test_translator_error_reporting.py -q -W ignore -p pr14_mutation_plugin -p no:cacheprovider
+2026-11-03T06:46:08Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py --tb=long -q
+2026-11-03T06:46:13Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest unit/footprint/test_eager_payload_logging.py -q --tb=short -W ignore
+2026-11-03T06:47:24Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py --tb=long
+2026-11-03T06:47:28Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest unit/footprint/test_eager_payload_logging.py -q --tb=long -W ignore
+2026-11-03T06:49:17Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest unit/footprint/test_eager_payload_logging.py unit/config/test_compose_stack_contract.py unit/deps/test_accelerate.py unit/deps/test_av.py unit/deps/test_mcp.py unit/retrieval/test_document_ingestion.py::test_requirements_still_pin_the_rest_of_the_image_stack -q -W ignore -p no:cacheprovider
+2026-11-03T06:49:46Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q
+2026-11-03T06:50:54Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q
+2026-11-03T06:51:10Z PR=? claim=bash -c npm ci --no-audit --no-fund 2>&1 | tail -3 && npm run build 2>&1 | tail -6
+2026-11-03T06:53:09Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat/agent_self_learning.py -q
+2026-11-03T06:55:40Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pytest integration/chat -q
+2026-11-03T07:00:09Z PR=? claim=bash -c cd /var/tmp/pr14-tests && uv lock --upgrade-package mcp 2>&1 | tail -3 && uv sync --locked --frozen 2>&1 | tail -3
+2026-11-03T07:00:17Z PR=? claim=bash -c cd /var/tmp/pr14-tests && uv sync --frozen 2>&1 | tail -4 && .venv/bin/python -c "import mcp.server.mcpserver; print(\"mcpserver ok\"); import mcp; print(getattr(__import__(\"importlib.metadata\",fromlist=[\"*\"]),\"version\")(\"mcp\"))"
+2026-11-03T07:00:33Z PR=? claim=/var/tmp/pr14-tests/.venv/bin/python -m pytest integration/chat -q
+2026-11-03T07:02:22Z PR=? claim=/var/tmp/pr14-tests/.venv/bin/python -m pytest integration/chat/test_title_event_without_generation.py::test_a_second_turn_keeps_the_title_and_sends_no_new_one -q --tb=short -W ignore
+2026-11-03T07:04:07Z PR=? claim=bash -c cd /var/tmp/pr14-tests && uv export --project /var/tmp/pr14-work --format requirements.txt --no-hashes --no-emit-project -o /var/tmp/pr14-backend-reqs.txt 2>&1 | tail -2; grep -c "" /var/tmp/pr14-backend-reqs.txt; grep -v "^mcp==" /var/tmp/pr14-backend-reqs.txt > /var/tmp/pr14-backend-reqs-nomcp.txt; uv pip install -r /var/tmp/pr14-backend-reqs-nomcp.txt -p /var/tmp/pr14-tests/.venv/bin/python 2>&1 | tail -3
+2026-11-03T07:04:41Z PR=? claim=/var/tmp/pr14-tests/.venv/bin/python -m pytest integration/chat -q
+2026-11-03T07:27:35Z PR=? claim=/var/tmp/pr14-tests/.venv/bin/python -m pytest integration/chat/test_title_event_without_generation.py::test_a_second_turn_keeps_the_title_and_sends_no_new_one -q --tb=long -W ignore
+2026-11-03T07:27:54Z PR=? claim=/var/tmp/pr14-tests/.venv/bin/python -m pytest integration/chat/test_title_event_without_generation.py::test_a_second_turn_keeps_the_title_and_sends_no_new_one -q --tb=long -W ignore
+2026-11-03T07:28:46Z PR=? claim=bash -c cd /var/tmp/pr14-tests && sed -i "s/^    \"mcp\",$/    \"mcp==1.27.2\",/" pyproject.toml && grep -n "mcp" pyproject.toml | head -3 && uv lock 2>&1 | tail -2 && uv sync --frozen 2>&1 | tail -2 && .venv/bin/python -c "from mcp.server.fastmcp import Audio, FastMCP, Image; from mcp.server.fastmcp.exceptions import ToolError; from mcp.client.streamable_http import streamablehttp_client; import importlib.metadata as m; print(\"sdk\", m.version(\"mcp\"))"
+2026-11-03T07:29:00Z PR=? claim=bash -c cd /var/tmp/pr14-tests && uv pip install mcp==1.27.2 -p .venv/bin/python 2>&1 | tail -2 && .venv/bin/python -c "import typer; from mcp.server.fastmcp import Audio, FastMCP, Image; from mcp.server.fastmcp.exceptions import ToolError; from mcp.client.streamable_http import streamablehttp_client; import importlib.metadata as m; print(\"sdk\", m.version(\"mcp\"), \"boot deps ok\")"
+2026-11-03T07:29:06Z PR=? claim=bash -c cd /var/tmp/pr14-tests && uv pip install -r /var/tmp/pr14-backend-reqs-nomcp.txt -p .venv/bin/python 2>&1 | tail -2 && .venv/bin/python -c "import typer; from mcp.server.fastmcp import Audio, FastMCP, Image; from mcp.server.fastmcp.exceptions import ToolError; from mcp.client.streamable_http import streamablehttp_client; import importlib.metadata as m; print(\"sdk\", m.version(\"mcp\"), \"boot deps ok\")"
+2026-11-03T07:29:22Z PR=? claim=/var/tmp/pr14-tests/.venv/bin/python -m pytest integration/chat -q
+2026-11-03T08:01:03Z PR=? claim=bash -c 
+/tmp/open-webui-tests/.venv/bin/python -m uvicorn --version >/dev/null 2>&1 || echo "no-uvicorn?"; echo ";"
+
+2026-11-03T08:01:09Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python scripts/diag_plain_stream.py
+2026-11-03T08:21:11Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python /tmp/probe59smoke.py
+2026-11-03T11:50:43Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m pip --quiet install pytest-xdist>=3.8
+2026-11-03T11:50:51Z PR=? claim=/tmp/open-webui-tests/.venv/bin/python -m uv pip install pytest-xdist>=3.8
+2026-11-03T11:50:59Z PR=? claim=uv pip install --python /tmp/open-webui-tests/.venv/bin/python pytest-xdist>=3.8
+2026-11-03T12:45:48Z PR=? claim=uv sync --locked
+2026-11-03T12:45:54Z PR=? claim=uv pip install --python .venv/bin/python -r /var/tmp/pr14-work/backend/requirements.txt
+2026-11-03T12:46:06Z PR=? claim=/var/tmp/kit-browser-reuse/.venv/bin/python -m playwright install --with-deps chromium
+2026-11-03T13:44:41Z PR=? claim=/var/tmp/kit-browser-reuse/.venv/bin/python scripts/pr14_gate_review.py
+2026-11-03T13:44:56Z PR=? claim=/var/tmp/kit-browser-reuse/.venv/bin/python scripts/pr14_gate_review.py
+2026-11-03T13:46:09Z PR=? claim=/var/tmp/kit-browser-reuse/.venv/bin/python scripts/pr14_gate_review.py
+2026-11-03T13:46:54Z PR=? claim=/var/tmp/kit-browser-reuse/.venv/bin/python scripts/pr14_gate_review.py
+2026-11-03T13:47:39Z PR=? claim=/var/tmp/kit-browser-reuse/.venv/bin/python scripts/pr14_gate_review.py
+2026-11-03T13:48:37Z PR=? claim=/var/tmp/kit-browser-reuse/.venv/bin/python scripts/pr14_gate_review.py
+2026-11-03T13:49:37Z PR=? claim=/var/tmp/kit-browser-reuse/.venv/bin/python scripts/pr14_gate_review.py
+2026-11-03T13:50:31Z PR=? claim=/var/tmp/kit-browser-reuse/.venv/bin/python scripts/pr14_gate_review.py
+2026-11-03T13:54:32Z PR=? claim=/var/tmp/kit-browser-reuse/.venv/bin/python scripts/pr14_gate_review.py

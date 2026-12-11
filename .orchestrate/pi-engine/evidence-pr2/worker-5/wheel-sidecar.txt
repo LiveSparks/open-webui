@@ -1,0 +1,5 @@
+wheel rebuilt with the packaged-launcher fix (commit 3bcc40cac)
+open-webui serve outcome: agent sidecar started and reported healthy on 8097
+sidecar health: {"ok":true,"version":"0.1.0","pi":"1.0.4","model":"scripted/test","sessions":0}
+webui health: {"status":true} on 8080
+verdict: PASS (fresh venv, wheel-only install shape)

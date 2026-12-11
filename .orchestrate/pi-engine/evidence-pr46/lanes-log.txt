@@ -1,0 +1,11 @@
+lane1: PASS trunk native arm and head relay both finished the direct call with the tab's 200 (trunk done=True status=200; head done=True status=200)
+lane2: PASS lane 2 (call flow from a browser tab): spec-fetch browser-held key=True menu-picked=True bubble-marker=True browser dial seen with the browser-held key (browser GET dials=1) stored-done=True marker-in-turn=True
+lane3: PASS lane 3 (key boundary at the wire): every GET dial the tool fake saw carried the browser-held key (35 keyed dials, browser-origin marked); planted-key strip True; 1 CORS preflights (keyless by design); faults=none
+lane4: PASS lane 4 (built-ins refuse): the bridge lists the builtin's own schema once (schema_clean=True); the call runs the builtin, never the relay (impostor dials 0); the live turn finished with no relayed answer (True); refusal log lines=4
+lane6: PASS lane 6 (ownership per-user): the outsider's tool_servers body was dropped at the entry gate, their bridge surface is empty, their call refused, and the fake saw no extra dial (clean)
+lane7: PASS lane 7 (context per-chat): the no-selection binding carries nothing, the unscoped turn refused without a dial, and a fresh chat's menu starts unselected (aria-pressed=false); faults=none
+lane9: PASS lane 9 (many tools): the 120-op inventory listed in 11.3 ms (True); the turn answered in 361.8 ms with the relayed marker (True), done=True
+lane10: PASS lane 10 (mixed surfaces): machine=True, direct=True, bridged=True, done=True
+lane5: PASS lane 5 (relay failure): the tab was killed mid-call; mid-call=True chat=e5808108-69fc-4b27-bbfc-e094f7b078bc done=True failure-text='tool said: MCP request timed out after 60000ms'
+lane8: PASS lane 8 (streaming relay, browser python runner): bubble order ok=True; execute:python console lines=0; stored item={'present': True, 'in_order': True}; turn text='tool said: {"status":"success","stdout":"tideline-1\\ntideline-2\\n","stderr":null,"result":null}'
+lane5: PASS lane 5 support (failure translation): the two native strings agree byte-for-byte (no-session equal=True, dead-session passthrough=True); drifted key stripped=True

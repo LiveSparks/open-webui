@@ -1,0 +1,11 @@
+{
+ "direct_n": 25,
+ "bridge_n": 25,
+ "bridge_unparsed": 0,
+ "direct_baseline_first_median_ms": 12.6,
+ "direct_median_ms": 12.6,
+ "bridge_median_ms": 12.0,
+ "median_delta_ms": -0.6,
+ "rule": "bridge may not exceed the direct route by more than 100 ms per artifact on the median",
+ "verdict": "PASS"
+}

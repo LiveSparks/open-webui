@@ -1,0 +1,3 @@
+lane10: PASS the returned copy truncates at the budget while the child record keeps the full text
+lane9: PASS the sidecar kill errored the turn with nothing orphaned, and the real restart answers healthy with running 0
+HEAD LANES DONE clean

@@ -1,0 +1,47 @@
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+npm warn deprecated eslint@9.39.2: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+
+added 262 packages, and audited 263 packages in 3s
+
+58 packages are looking for funding
+  run `npm fund` for details
+
+4 vulnerabilities (2 moderate, 1 high, 1 critical)
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+
+> open-webui-agent-sidecar@0.1.0 build
+> tsc -p tsconfig.build.json
+
+sidecar: http://127.0.0.1:8944 (fake on 18944)
+sessions: /tmp/pr5-verify-lane/agent_sessions  logs: /tmp/pr5-verify-lane/{sidecar,fake}.log
+lane2 ok; calls: [('b1ef94ab-7f02-4ba9-ada5-9bbd70935e03', '/pier-a/files/read'), ('b1ef94ab-7f02-4ba9-ada5-9bbd70935e03', '/pier-a/execute')]
+lane4 ok; calls: [('b1ef94ab-7f02-4ba9-ada5-9bbd70935e03', '/pier-a/files/read'), ('b1ef94ab-7f02-4ba9-ada5-9bbd70935e03', '/pier-a/execute'), ('b1ef94ab-7f02-4ba9-ada5-9bbd70935e03', '/pier-b/files/read'), ('b1ef94ab-7f02-4ba9-ada5-9bbd70935e03', '/pier-b/execute')]
+lane6 write; calls: [('b1ef94ab-7f02-4ba9-ada5-9bbd70935e03', '/pier-a/files/read'), ('b1ef94ab-7f02-4ba9-ada5-9bbd70935e03', '/pier-a/execute'), ('b1ef94ab-7f02-4ba9-ada5-9bbd70935e03', '/pier-b/files/read'), ('b1ef94ab-7f02-4ba9-ada5-9bbd70935e03', '/pier-b/execute'), ('b1ef94ab-7f02-4ba9-ada5-9bbd70935e03', '/pier-b/files/read')]
+Traceback (most recent call last):
+  File "/tmp/pr5-lane-verify/dbg_two_machine.py", line 63, in <module>
+    expect_reply(page, "tool said:", timeout=120_000)
+  File "/tmp/open-webui-tests/utils/chat_ui.py", line 48, in expect_reply
+    expect(last_reply(page)).to_contain_text(text, timeout=timeout or REPLY_TIMEOUT_MS)
+  File "/tmp/open-webui-tests/.venv/lib/python3.12/site-packages/playwright/sync_api/_generated.py", line 19060, in to_contain_text
+    self._sync(
+  File "/tmp/open-webui-tests/.venv/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/tmp/open-webui-tests/.venv/lib/python3.12/site-packages/playwright/_impl/_assertions.py", line 201, in to_contain_text
+    await self._expect_impl(
+  File "/tmp/open-webui-tests/.venv/lib/python3.12/site-packages/playwright/_impl/_assertions.py", line 74, in _expect_impl
+    raise AssertionError(
+AssertionError: Locator expected to contain text 'tool said:'
+Actual value: Tool read done      read View Result from read     chained: ferry.txt: not found      
+Call log:
+  - LocatorAssertions.to_contain_text with timeout 120000ms
+  -   - waiting for get_by_role("main").get_by_label("Chat Conversation").locator(".chat-assistant").last
+  -     3 × locator resolved to <div class="chat-assistant w-full min-w-full svelte-1qscqw6">…</div>
+  -       - unexpected value "        "
+  -     119 × locator resolved to <div class="chat-assistant w-full min-w-full svelte-1qscqw6">…</div>
+  -         - unexpected value "Tool read done      read View Result from read     chained: ferry.txt: not found     "
+

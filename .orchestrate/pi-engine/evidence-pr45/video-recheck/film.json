@@ -1,0 +1,48 @@
+{
+ "webm": "/tmp/pr10-review-video/6b76ea5823544650a85857a9d534f215.webm",
+ "webm_seconds": 45.0,
+ "mp4": "/tmp/swarm-PR10-VIDEO/stage/pr10-review.mp4",
+ "mp4_seconds": 45.0,
+ "scene_times": {
+  "app_ready": 1.57,
+  "long_running": 2.12,
+  "steer_one_queued": 2.28,
+  "steer_two_queued": 2.53,
+  "effort_ladder_shown": 6.8,
+  "running_rows_visible": 12.93,
+  "geometry_asserted": 13.06,
+  "hold_done": 43.07,
+  "webm_dumped": 43.11
+ },
+ "geometry": [
+  "steer strip with '2 queued' visible on film",
+  "effort dropdown shown and set to high; ladder on film = ['off', 'minimal', 'low', 'medium', 'high', 'xhigh', 'max']",
+  {
+   "device": "mount_root",
+   "left": 323,
+   "right": 1219,
+   "width": 896,
+   "column_left": 307,
+   "column_right": 1235,
+   "viewport": 1500
+  },
+  {
+   "device": "background_group",
+   "left": 323,
+   "right": 1219,
+   "width": 896,
+   "column_left": 307,
+   "column_right": 1235,
+   "viewport": 1500
+  },
+  {
+   "device": "running_row",
+   "left": 323,
+   "right": 1219,
+   "width": 896,
+   "column_left": 307,
+   "column_right": 1235,
+   "viewport": 1500
+  }
+ ]
+}

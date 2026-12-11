@@ -1,0 +1,147 @@
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+npm warn deprecated eslint@9.39.2: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+
+added 262 packages, and audited 263 packages in 4s
+
+58 packages are looking for funding
+  run `npm fund` for details
+
+15 vulnerabilities (13 moderate, 1 high, 1 critical)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues possible (including breaking changes), run:
+  npm audit fix --force
+
+Some issues need review, and may require choosing
+a different dependency.
+
+Run `npm audit` for details.
+
+> open-webui-agent-sidecar@0.1.0 build
+> tsc -p tsconfig.build.json
+
+sidecar: http://127.0.0.1:5013 (fake on 15013)
+sessions: /tmp/pr46-lane/agent_sessions  logs: /tmp/pr46-lane/{sidecar,fake}.log
+[11/01/26 06:39:20] INFO     StreamableHTTP       streamable_http_manager.py:164
+                             session manager                                    
+                             started                                            
+                    INFO     HTTP Request: POST                  _client.py:1025
+                             http://127.0.0.1:40731/api/v1/confi                
+                             gs/tool_servers "HTTP/1.1 200 OK"                  
+[pr46-dbg2] saved mcp connection: 200
+                    INFO     HTTP Request: GET                   _client.py:1025
+                             http://127.0.0.1:40731/api/v1/confi                
+                             gs/tool_servers "HTTP/1.1 200 OK"                  
+[pr46-dbg2] tool_servers config: {"TOOL_SERVER_CONNECTIONS": [{"url": "http://127.0.0.1:37327/mcp", "path": "", "type": "mcp", "auth_type": "none", "forward_cookies": false, "headers": null, "key": "", "config": {"enable": true, "access_grants": []}, "info": {"id": "pier_d7e8fe", "name": "pier_d7e8fe"}}]}
+                    INFO     HTTP Request: POST                  _client.py:1025
+                             http://127.0.0.1:40731/api/chat/com                
+                             pletions "HTTP/1.1 200 OK"                         
+                    INFO     Created new          streamable_http_manager.py:330
+                             transport with                                     
+                             session ID:                                        
+                             88b2c436bae64ea386de                               
+                             a7563d78eaff                                       
+                    INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+                    INFO     HTTP Request: GET                   _client.py:1025
+                             http://127.0.0.1:40731/api/v1/chats                
+                             /5562cf8e-5eaf-46fb-8cf3-08cf3c9fdb                
+                             cc "HTTP/1.1 200 OK"                               
+                    INFO     Created new          streamable_http_manager.py:330
+                             transport with                                     
+                             session ID:                                        
+                             3b62bba7aa6845f79e93                               
+                             1aa3ab79d959                                       
+                    INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+                    INFO     Terminating session:         streamable_http.py:831
+                             3b62bba7aa6845f79e931aa3ab79                       
+                             d959                                               
+                    INFO     HTTP Request: GET                   _client.py:1025
+                             http://127.0.0.1:40731/api/v1/chats                
+                             /5562cf8e-5eaf-46fb-8cf3-08cf3c9fdb                
+                             cc "HTTP/1.1 200 OK"                               
+                    INFO     HTTP Request: GET                   _client.py:1025
+                             http://127.0.0.1:40731/api/v1/chats                
+                             /5562cf8e-5eaf-46fb-8cf3-08cf3c9fdb                
+                             cc "HTTP/1.1 200 OK"                               
+                    INFO     Terminating session:         streamable_http.py:831
+                             88b2c436bae64ea386dea7563d78                       
+                             eaff                                               
+                    INFO     HTTP Request: GET                   _client.py:1025
+                             http://127.0.0.1:40731/api/v1/chats                
+                             /5562cf8e-5eaf-46fb-8cf3-08cf3c9fdb                
+                             cc "HTTP/1.1 200 OK"                               
+[pr46-dbg2] A echo-only: (0.4s) 'tool mcp__owui__pier_d7e8fe_echo was not offered'
+                    INFO     HTTP Request: POST                  _client.py:1025
+                             http://127.0.0.1:40731/api/chat/com                
+                             pletions "HTTP/1.1 200 OK"                         
+                    INFO     Created new          streamable_http_manager.py:330
+                             transport with                                     
+                             session ID:                                        
+                             2ea15c565d104ae190b7                               
+                             7ab6dd13f9d8                                       
+                    INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+                    INFO     HTTP Request: GET                   _client.py:1025
+                             http://127.0.0.1:40731/api/v1/chats                
+                             /4b7864ac-3c67-42a6-b587-8d93fce352                
+                             4e "HTTP/1.1 200 OK"                               
+                    INFO     Created new          streamable_http_manager.py:330
+                             transport with                                     
+                             session ID:                                        
+                             c5c6009c67cc47dfa879                               
+                             69bd4125ba01                                       
+                    INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+                    INFO     Terminating session:         streamable_http.py:831
+                             c5c6009c67cc47dfa87969bd4125                       
+                             ba01                                               
+                    INFO     HTTP Request: GET                   _client.py:1025
+                             http://127.0.0.1:40731/api/v1/chats                
+                             /4b7864ac-3c67-42a6-b587-8d93fce352                
+                             4e "HTTP/1.1 200 OK"                               
+                    INFO     Terminating session:         streamable_http.py:831
+                             2ea15c565d104ae190b77ab6dd13                       
+                             f9d8                                               
+                    INFO     HTTP Request: GET                   _client.py:1025
+                             http://127.0.0.1:40731/api/v1/chats                
+                             /4b7864ac-3c67-42a6-b587-8d93fce352                
+                             4e "HTTP/1.1 200 OK"                               
+[pr46-dbg2] B mixed-shape: (0.3s) 'tool mcp__owui__pier_d7e8fe_echo was not offered'
+                    INFO     HTTP Request: POST                  _client.py:1025
+                             http://127.0.0.1:40731/api/chat/com                
+                             pletions "HTTP/1.1 200 OK"                         
+                    INFO     HTTP Request: GET                   _client.py:1025
+                             http://127.0.0.1:40731/api/v1/chats                
+                             /aa899506-915e-4eb4-a953-528aef76dc                
+                             7a "HTTP/1.1 200 OK"                               
+                    INFO     HTTP Request: GET                   _client.py:1025
+                             http://127.0.0.1:40731/api/v1/chats                
+                             /aa899506-915e-4eb4-a953-528aef76dc                
+                             7a "HTTP/1.1 200 OK"                               
+[11/01/26 06:39:21] INFO     HTTP Request: GET                   _client.py:1025
+                             http://127.0.0.1:40731/api/v1/chats                
+                             /aa899506-915e-4eb4-a953-528aef76dc                
+                             7a "HTTP/1.1 200 OK"                               
+                    INFO     HTTP Request: GET                   _client.py:1025
+                             http://127.0.0.1:40731/api/v1/chats                
+                             /aa899506-915e-4eb4-a953-528aef76dc                
+                             7a "HTTP/1.1 200 OK"                               
+[pr46-dbg2] C execute_code: (0.4s) 'tool said: {"status":"success","stdout":"","stderr":"Client session disconnected.","result":""}'
+                    INFO     StreamableHTTP       streamable_http_manager.py:168
+                             session manager                                    
+                             shutting down                                      
+Traceback (most recent call last):
+  File "/var/tmp/root-verify/pr13/debug_pr46b.py", line 181, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/var/tmp/root-verify/pr13/debug_pr46b.py", line 151, in main
+    with (LANE / "fake-requests.log").open() as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/pr46-lane/fake-requests.log'

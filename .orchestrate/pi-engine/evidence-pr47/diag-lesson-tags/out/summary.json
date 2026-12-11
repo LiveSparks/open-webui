@@ -1,0 +1,12 @@
+{
+ "head": "47950f5d83be30060a3deb0529ad1f4853b5009e",
+ "mistake_bubble_has_tag": false,
+ "correction_bubble_has_tag": true,
+ "related_bubble_has_tag": true,
+ "socket_events_counts": {
+  "mistake": 4,
+  "correction": 7,
+  "related": 8
+ },
+ "provider_rides": 1
+}

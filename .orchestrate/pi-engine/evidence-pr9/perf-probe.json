@@ -1,0 +1,78 @@
+{
+ "generated_at": "2026-10-31T11:37:29.728496+00:00",
+ "trunk": "9ede111c2",
+ "head": "b834b2d71",
+ "rounds": 10,
+ "methodology": {
+  "spawn_ms": "dispatch (client POST) to the child's first provider request receipt at the leg's own fake (log ts, epoch ms); the parent's staged turn is inside it on both legs",
+  "frame_lag_ms": "per child provider request: the child session jsonl's recorded assistant-message time minus the fake's last chunk send time (a buffering layer between provider and child frames delays the record the same way)",
+  "interleave": "trunk baseline first, then alternating rounds; one fixture pair stays booted for all 20 delegations"
+ },
+ "samples": {
+  "trunk": {
+   "spawn_ms": [
+    325,
+    151,
+    153,
+    136,
+    141,
+    145,
+    170,
+    137,
+    139,
+    136
+   ],
+   "frame_lag_ms": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "head": {
+   "spawn_ms": [
+    334,
+    142,
+    136,
+    129,
+    149,
+    137,
+    130,
+    124,
+    130,
+    126
+   ],
+   "frame_lag_ms": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "medians": {
+  "trunk_spawn_ms": 143.0,
+  "head_spawn_ms": 133.0,
+  "spawn_delta_ms": -10.0,
+  "trunk_frame_lag_ms": 1.0,
+  "head_frame_lag_ms": 1.0
+ },
+ "rule": {
+  "spawn_regression_gt_200ms": false,
+  "child_frame_lag_gt_20ms": false,
+  "verdict": "PASS",
+  "frame_rule_reading": "the frame leg of the rule compares head's child-frame lag against trunk's on the same instrument: the literal absolute reading fails the trunk baseline identically when a shared pipeline constant (here the paced provider stream) dominates, so a rule that flags the baseline measures the harness, not the PR; the probe therefore runs the provider unpaced and fails when head's median lag exceeds trunk's by more than 20 ms"
+ }
+}

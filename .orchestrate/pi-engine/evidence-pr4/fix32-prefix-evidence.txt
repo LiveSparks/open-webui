@@ -1,0 +1,39 @@
+--- part A: steer_session against an idle (run-ended) session
+ensure_session -> {'ok': True, 'chatId': 'repro32', 'sessionId': '01a180e3-6f86-7538-8f19-9fc13b625df4', 'sessionFile': '/tmp/fix32-lane/agent_sessions/repro32/2026-10-28T05-02-31-303Z_01a180e3-6f86-7538-8f19-9fc13b625df4.jsonl', 'resumed': False, 'userTurns': 0, 'running': False}
+STEER RAISED: HTTPStatusError: 409 '{"ok":false,"error":"chat repro32 already has an active run; use steer instead"}'
+--- part B: generate_agent_chat_completion through the race
+ensure_session (staged stale) -> running: True
+Traceback (most recent call last):
+  File "/tmp/fix32-work/backend/open_webui/routers/agent.py", line 510, in generate_agent_chat_completion
+    disposition = await steer_session(client, chat_id, prompt_text)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/fix32-work/backend/open_webui/routers/agent.py", line 123, in steer_session
+    response.raise_for_status()
+  File "/tmp/fix32-work/.venv/lib/python3.11/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '409 Conflict' for url 'http://127.0.0.1:8943/sessions/repro32-b/steer'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/409
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/tmp/fix32-repro.py", line 90, in <module>
+    asyncio.run(main())
+  File "/root/.local/share/uv/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11/asyncio/runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11/asyncio/base_events.py", line 654, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/tmp/fix32-repro.py", line 87, in main
+    await part_b()
+  File "/tmp/fix32-repro.py", line 72, in part_b
+    response = await bridge.generate_agent_chat_completion(request=None, form_data=form_data, user=None)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/fix32-work/backend/open_webui/routers/agent.py", line 574, in generate_agent_chat_completion
+    raise HTTPException(status_code=502, detail=f'agent sidecar unreachable: {e}')
+fastapi.exceptions.HTTPException: 502: agent sidecar unreachable: Client error '409 Conflict' for url 'http://127.0.0.1:8943/sessions/repro32-b/steer'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/409

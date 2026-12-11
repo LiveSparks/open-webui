@@ -1,0 +1,10 @@
+lane1: PASS trunk@79b184a05 plain chat authored nothing (workspace deltas {'prompts': 0, 'knowledge': 0}); driver's workspace prompts page recorded; no authoring bridge exists at trunk
+lane2: PASS the bridge wrote prompt /mooring-de0ffb68 under the driver's user id with no grants (workspace page shows it to its owner)
+lane3: PASS the agent created then edited tool moorings_tool_8f274e (owner 2475864d-163c-454f-a7d4-5c83d288ebbb, gate passed)
+lane4: PASS KB Harbour ledger f69047 user-owned+private; the note names its citing chat (moorings chat cite-64afdb) and the file rides (False)
+lane5: FAIL skill round-trip: create=tool said: {"id":"moorings-skill-8cda23","url":"/workspace/skills/edit?id=moorings-skill-8cda23"} restore=chained: {"error":"restore follows edit access; no write grant on the tombstone"}
+lane6: PASS revoked prompts family: write not offered and the registry is byte-identical (True)
+lane7: PASS model change declined; registry count 2 unchanged
+lane8: PASS function registration declined ('rogue_fn' absent from /api/v1/functions)
+lane9: PASS the outsider's workspace carries nothing of the driver's (read 404, no tombstones)
+lane10: FAIL self-use turn: chained: {"id":"a52625fc-9f4d-40bb-a6af-cc2e7f26b91c","command":"/mooring-de0ffb68","url":"/workspace/prompts/a52625fc-9f4d-40bb-a6af-cc2e7f26b91c"}

@@ -1,0 +1,11 @@
+fake port 18948 already serves a fake: kill the stale process first (ss -ltnp | grep 18948)
+Traceback (most recent call last):
+  File "/tmp/swarm-pr4/perf/probe.py", line 305, in <module>
+    main()
+  File "/tmp/swarm-pr4/perf/probe.py", line 222, in main
+    boot_stack()
+  File "/tmp/swarm-pr4/perf/probe.py", line 95, in boot_stack
+    subprocess.run(
+  File "/root/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['bash', '/tmp/open-webui-tests/agent_sidecar/boot_sidecar.sh', 'start', '/tmp/pr4-work', '8948']' returned non-zero exit status 1.

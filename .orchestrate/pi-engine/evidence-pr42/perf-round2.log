@@ -1,0 +1,132 @@
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+npm warn deprecated eslint@9.39.2: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+
+added 262 packages, and audited 263 packages in 4s
+
+58 packages are looking for funding
+  run `npm fund` for details
+
+15 vulnerabilities (13 moderate, 1 high, 1 critical)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues possible (including breaking changes), run:
+  npm audit fix --force
+
+Some issues need review, and may require choosing
+a different dependency.
+
+Run `npm audit` for details.
+
+> open-webui-agent-sidecar@0.1.0 build
+> tsc -p tsconfig.build.json
+
+sidecar: http://127.0.0.1:5008 (fake on 15008)
+sessions: /tmp/pr8-perf-trunk/agent_sessions  logs: /tmp/pr8-perf-trunk/{sidecar,fake}.log
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+npm warn deprecated eslint@9.39.2: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+
+added 262 packages, and audited 263 packages in 4s
+
+58 packages are looking for funding
+  run `npm fund` for details
+
+15 vulnerabilities (13 moderate, 1 high, 1 critical)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues possible (including breaking changes), run:
+  npm audit fix --force
+
+Some issues need review, and may require choosing
+a different dependency.
+
+Run `npm audit` for details.
+
+> open-webui-agent-sidecar@0.1.0 build
+> tsc -p tsconfig.build.json
+
+sidecar: http://127.0.0.1:5009 (fake on 15009)
+sessions: /tmp/pr8-perf-head/agent_sessions  logs: /tmp/pr8-perf-head/{sidecar,fake}.log
+[pr8-perf] both sidecars booted (trunk on 5008, head on 5009)
+[pr8-perf] baseline 0: 214.8 ms window
+[pr8-perf] baseline 1: 49.0 ms window
+[pr8-perf] baseline 2: 40.1 ms window
+[pr8-perf] baseline 3: 42.2 ms window
+[pr8-perf] baseline 4: 38.7 ms window
+[pr8-perf] baseline 5: 40.8 ms window
+[pr8-perf] baseline 6: 39.2 ms window
+[pr8-perf] baseline 7: 38.3 ms window
+[pr8-perf] baseline 8: 41.9 ms window
+[pr8-perf] baseline 9: 40.6 ms window
+[pr8-perf] turn 0 trunk: 39.5 ms window
+[pr8-perf] turn 1 head: 197.3 ms window
+[pr8-perf] turn 2 trunk: 33.5 ms window
+[pr8-perf] turn 3 head: 43.3 ms window
+[pr8-perf] turn 4 trunk: 54.4 ms window
+[pr8-perf] turn 5 head: 40.1 ms window
+[pr8-perf] turn 6 trunk: 41.1 ms window
+[pr8-perf] turn 7 head: 39.8 ms window
+[pr8-perf] turn 8 trunk: 36.6 ms window
+[pr8-perf] turn 9 head: 43.8 ms window
+[pr8-perf] turn 10 trunk: 35.2 ms window
+[pr8-perf] turn 11 head: 40.4 ms window
+[pr8-perf] turn 12 trunk: 49.9 ms window
+[pr8-perf] turn 13 head: 38.7 ms window
+[pr8-perf] turn 14 trunk: 42.8 ms window
+[pr8-perf] turn 15 head: 36.8 ms window
+[pr8-perf] turn 16 trunk: 38.8 ms window
+[pr8-perf] turn 17 head: 41.0 ms window
+[pr8-perf] turn 18 trunk: 35.3 ms window
+[pr8-perf] turn 19 head: 49.0 ms window
+[pr8-perf] turn 20 trunk: 37.3 ms window
+[pr8-perf] turn 21 head: 39.1 ms window
+[pr8-perf] turn 22 trunk: 42.9 ms window
+[pr8-perf] turn 23 head: 37.7 ms window
+[pr8-perf] turn 24 trunk: 38.7 ms window
+[pr8-perf] turn 25 head: 39.0 ms window
+[pr8-perf] turn 26 trunk: 39.3 ms window
+[pr8-perf] turn 27 head: 38.8 ms window
+[pr8-perf] turn 28 trunk: 37.6 ms window
+[pr8-perf] turn 29 head: 36.6 ms window
+[pr8-perf] turn 30 trunk: 37.4 ms window
+[pr8-perf] turn 31 head: 47.4 ms window
+[pr8-perf] turn 32 trunk: 36.8 ms window
+[pr8-perf] turn 33 head: 35.8 ms window
+[pr8-perf] turn 34 trunk: 37.4 ms window
+[pr8-perf] turn 35 head: 39.4 ms window
+[pr8-perf] turn 36 trunk: 40.7 ms window
+[pr8-perf] turn 37 head: 38.5 ms window
+[pr8-perf] turn 38 trunk: 41.9 ms window
+[pr8-perf] turn 39 head: 39.1 ms window
+[pr8-perf] turn 40 trunk: 37.9 ms window
+[pr8-perf] turn 41 head: 40.9 ms window
+[pr8-perf] turn 42 trunk: 38.5 ms window
+[pr8-perf] turn 43 head: 41.2 ms window
+[pr8-perf] turn 44 trunk: 36.1 ms window
+[pr8-perf] turn 45 head: 34.4 ms window
+[pr8-perf] turn 46 trunk: 37.5 ms window
+[pr8-perf] turn 47 head: 38.7 ms window
+[pr8-perf] turn 48 trunk: 39.1 ms window
+[pr8-perf] turn 49 head: 38.8 ms window
+[pr8-perf] {
+ "trunk_baseline_first10_ms": {
+  "median": 40.7,
+  "raw": [
+   214.8,
+   49.0,
+   40.1,
+   42.2,
+   38.7,
+   40.8,
+   39.2,
+   38.3,
+   41.9,
+   40.6
+  ]
+ },
+ "median_delta_ms": 0.6000000000000014,
+ "verdict": "PASS"
+}

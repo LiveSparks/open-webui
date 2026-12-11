@@ -1,0 +1,28 @@
+echo "2026-11-01T04:47:12+05:30 setup: branch feat/agent-self-learning created on worktree at 79b184a05"
+2026-11-01T04:54:38+05:30 setup complete: plan/ADR/issue digested, design fixed; starting backend models/lessons.py (kit cloned at /var/tmp/pr11-tests on agent-subagents-parity)
+2026-11-01T05:03:42+05:30 heavy round: npm ci in sidecar (typecheck/lint deps + dist build)
+2026-11-01T05:12:10+05:30 heavy round 1: parity unit lane agent_self_learning.py boot+run
+2026-11-01T05:16:03+05:30 heavy round 2: router mounting fixed (include at module end), rerun parity lane
+2026-11-01T05:45:00+05:30 takeover: successor resumed at 79b184a05 (no commits beyond predecessor's unstaged tree); inheritance verified — backend lesson model/router/migration + sidecar learning modules complete, tsc --noEmit and eslint both clean; current step: enable-state threading review then parity lane (agent_self_learning.py) via serial-run.sh
+2026-11-01T06:02:00+05:30 static checks: sidecar tsc --noEmit + eslint + vitest (35 passed) clean; ruff format applied to the 2 new backend files; pylint -E clean after adding the missing Request param on confirm_lesson; enable-state threading verified done in session.ts (learningRan = prepared.enabled gates observeAfterTurn)
+2026-11-01T06:05:00+05:30 heavy round 3 start: sidecar dist rebuild + full parity lane agent_self_learning.py through serial-run.sh
+2026-11-01T06:20:00+05:30 heavy round 4 start: parity lane rerun with OPEN_WEBUI_LOG_DIR kept (setup 500 diagnosis)
+2026-11-01T06:35:00+05:30 fix: learning_config made async (Config.get_namespace is async in this tree); confirm_lesson gained its Request param; preparing heavy round 5
+2026-11-01T06:36:00+05:30 heavy round 5 start: full parity lane agent_self_learning.py (kept logs)
+2026-11-01T06:52:00+05:30 fix: learning_config now returns short keys (Config.get_namespace stores dotted keys; routes read config['base_confidence'] etc.) — pylint/ruff clean; heavy round 6 start: full parity lane
+2026-11-01T07:00:00+05:30 heavy round 7 start: first parity test only, full traceback
+2026-11-01T07:12:00+05:30 fix: observation outcome now records the run's PromptResult reason, not the provider stop label; dist rebuilt; heavy round 8 start: full parity lane
+2026-11-01T07:25:00+05:30 heavy round 9: reflect test detail (test 1 passed)
+2026-11-01T07:38:00+05:30 kit fix: openai_fake reflect script now keeps the full lesson-topic-<slug> (lanes probe the slug verbatim); heavy round 10 start
+2026-11-01T07:55:00+05:30 heavy round 10 partial: 7 passed 7 failed; diagnosing failures
+2026-11-01T07:56:00+05:30 heavy round 11 start: quiet-turn + injection failures with detail
+2026-11-01T08:10:00+05:30 kit fix: injection/budget/mature parity tests now send the turns they assert on; heavy round 12 start: full module, short tracebacks
+2026-11-01T08:22:00+05:30 fixes: backend user_settings_of (pydantic UserSettings read), reflector own-lesson rule extended to duplicates, kit caps test detects rot by absence; heavy round 13 start
+2026-11-01T08:50:00+05:30 fixes: kit lane floor 0.6→0.45 + docstring corrected (keyword cosine ≈0.50, not 0.76); reflector reflectOne no longer erases a duplicate's lessonId; heavy round 14 start
+2026-11-01T09:20:00+05:30 fixes: ledger pulse no longer clobbers store confirmations nor lowers confirm-raised confidence; auto_graduate tolerates a racing duplicate Skill insert (IntegrityError); kit graduation fetches /api/v1/skills/ (307 fix); reverted my premature floor change (chroma (1+cos)/2 mapping — kit floor 0.6 was right); heavy round 15 start
+2026-11-01T09:40:00+05:30 fix: dedup guard now sees graduated lessons (a repeated mistake rejoins its lesson; no twin Skill name collision); kit detail route /api/v1/skills/id/<id>; heavy round 16 start
+2026-11-01T09:55:00+05:30 parity lane GREEN: 14/14 passed in 52s (agent_self_learning.py). perf probe recorded in order: learning-off baseline FIRST (warm-up x5, dial off), then 50 interleaved on/off turns — off median 327.2ms, on median 327.5ms, added 0.3ms median (rule 80ms). Module+function: integration/chat/agent_self_learning.py::test_learning_on_adds_at_most_80ms_on_the_median
+2026-11-01T10:05:00+05:30 heavy round 17 start: scoped regression set — agent_event_bridge.py (sidecar loop unchanged behavior) + test_chat_entrypoint.py (plain chat, main.py include)
+2026-11-01T10:20:00+05:30 heavy round 18 start: same 4 failing tests against pristine base 79b184a05 (skeptic verdict)
+2026-11-01T10:45:00+05:30 rebase done: head 47950f5d8 on origin/dev 4980b4eaf (merge-tree clean); migration graph re-pointed to single head (down_revision b3c7e5a91f02); heavy round 19 = final parity lane at the exact PR head
+2026-11-01T11:00:00+05:30 PR open: https://github.com/LiveSparks/open-webui/pull/47 (ready, base dev, head 47950f5d83be30060a3deb0529ad1f4853b5009e); final lane 14/14 green at that exact head; perf −0.4ms median (off first); kit branch agent-self-learning-parity pushed; waiting for root lanes, review

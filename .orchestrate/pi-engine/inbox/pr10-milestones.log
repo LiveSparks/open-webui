@@ -1,0 +1,30 @@
+2026-10-31T23:13:48+05:30 pr10: branch feat/agent-composer-ui created at 79b184a05 (origin/dev)
+2026-10-31T23:34:50+05:30 pr10: plan locked; blockers escalated -> ruling: micro backend flag PR feat/agent-loop-model-flag owned adjacent + static pi ladder sanctioned for effort dropdown; UI branch feat/agent-composer-ui active
+2026-10-31T23:40:19+05:30 pr10: flag PR opened https://github.com/LiveSparks/open-webui/pull/43 (feat/agent-loop-model-flag @ 5c5cc8a50, ready, base dev); ruff+pylint -E pass; not merged
+2026-10-31T23:48:18+05:30 pr10: commit 1 effort dropdown landed (545d92b79); check count matches baseline 5696, no new error locations
+2026-10-31T23:59:45+05:30 pr10: commit 2 steering-everywhere landed (fd04b52be); check 5696 = baseline, 0 new eslint
+2026-11-01T00:12:44+05:30 pr10: commit 3 running-sub-agents card + live delegation card landed (97b4ba233); check 5696 baseline, new component eslint-clean
+2026-11-01T00:22:47+05:30 pr10: commit 4 takeover banner + terminal memory landed (0d01af8da); check 5696 baseline
+2026-11-01T00:23:56+05:30 pr10: claiming heavy lock for npm build (queues behind PR12's rounds)
+2026-11-01T00:31:18+05:30 pr10: npm build done (2m9s, watched); steer shell collapse hardened for the run-end race
+2026-11-01T00:36:45+05:30 pr10: parity module e2e/chat/agent_composer.py committed on kit branch agent-composer-parity (1539bdc)
+2026-11-01T00:37:00+05:30 pr10: heavy round claim - pytest e2e/chat/agent_composer.py -q (queues behind PR12)
+2026-11-01T00:43:37+05:30 pr10: absorbed coordinator protocol correction - the 19:07 unwrapped boot was the aborted first pytest launch (its stray instance pid 451019 killed); the in-flight round (claimed 19:08:05Z) runs boot+pytest together under ONE serial-run.sh call; going forward every boot+browser/pytest round is a single wrapped call, never boot-then-claim, never a pre-warmed boot across handoff
+2026-11-01T01:00:09+05:30 pr10: heavy round claim 2 - failing subset of agent_composer (boot+pytest, one wrapped call)
+2026-11-01T01:09:32+05:30 pr10: heavy round claim 3 - steering test with diagnostics
+2026-11-01T01:14:42+05:30 pr10: heavy round claim 4 - steering diagnostics (stale helper removed)
+2026-11-01T01:15:07+05:30 pr10: heavy round claim 5 - steering diagnostics clean
+2026-11-01T01:24:00+05:30 pr10: heavy round claim 6 - steering+takeover+groups after the glob fix
+2026-11-01T01:31:55+05:30 pr10: heavy round claim 7 - full module run
+2026-11-01T01:42:44+05:30 pr10: heavy round claim 8 - steering tests after the ack-window fix (checkout rebuild NOT needed: dev change only?)
+2026-11-01T01:43:22+05:30 pr10: heavy round claim - rebuild after the ack-window fix
+2026-11-01T01:47:34+05:30 pr10: heavy round claim - steering tests on the rebuilt frontend
+2026-11-01T01:54:29+05:30 pr10: rebuild claim 2 after the currentId fix
+2026-11-01T01:58:38+05:30 pr10: heavy round claim - steering tests, rebuilt frontend
+2026-11-01T02:04:12+05:30 pr10: heavy round claim - FULL module run
+2026-11-01T02:13:12+05:30 pr10: heavy round claim - final module run after deslop
+2026-11-01T02:16:07+05:30 pr10: final module run result: 8 passed in 121.79s (0:02:01)
+2026-11-01T02:16:35+05:30 pr10: pushed feat/agent-composer-ui at da218e3ee (origin/dev unchanged at 79b184a05; merge-tree clean)
+2026-11-01T02:17:50+05:30 pr10: build artifact (pyodide lock) dropped from the branch; force-with-lease pushed at b10d33263
+2026-11-01T02:18:31+05:30 pr10: PR opened https://github.com/LiveSparks/open-webui/pull/45 (feat/agent-composer-ui @ b10d33263, READY, base dev); module 8/8; stops at code-ready
+2026-11-01T02:19:40+05:30 pr10: final check 5696 baseline; stray lane processes swept

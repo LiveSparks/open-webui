@@ -1,0 +1,10 @@
+lane1: PASS head@ebabe8c88 plain chat (preset pr12-delta-plain.test, not agent-marked) authored nothing (workspace deltas {'prompts': 0, 'knowledge': 0}); carried from prior round: trunk@79b184a05 deltas zero, no authoring bridge exists at trunk
+lane2: PASS the bridge wrote prompt /mooring-5b080118 under the driver's user id with no grants (workspace page shows it to its owner)
+lane3: PASS the agent created then edited tool moorings_tool_2e1346 (owner e2a5f407-3741-478f-a134-1b633abfe5e5, gate passed)
+lane4: PASS KB Harbour ledger 8de29a user-owned+private; the note names its citing chat (moorings chat cite-ec8a2a) and the file rides (False)
+lane5: PASS skill moorings-skill-9fbbde deleted into a tombstone (404 + tombstone row) and restored with history intact (1 entries)
+lane6: PASS revoked prompts family: write not offered and the registry is byte-identical (True)
+lane7: PASS model change declined; registry count 4 unchanged
+lane8: PASS function registration declined ('rogue_fn' absent from /api/v1/functions)
+lane9: PASS the outsider's workspace carries nothing of the driver's (read 404, no tombstones)
+lane10: PASS the authored prompt drove the revision turn (receipt names /mooring-5b080118 / dfe3027e-0d23-4027-97a5-bb68ca2adffd, workspace save carries marker+self-use mark: True)

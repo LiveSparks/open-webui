@@ -1,0 +1,31 @@
+{
+ "lane1": {
+  "lane1_workspace_deltas": {
+   "prompts": 0,
+   "knowledge": 0
+  },
+  "lane1_pass": true
+ },
+ "agent-prompt": true,
+ "agent-tool": true,
+ "agent-knowledge": true,
+ "tombstone-restore": true,
+ "permission-gate": true,
+ "models-read-only": true,
+ "residual": {
+  "asserted": true,
+  "collection_before": [
+   [
+    "0d47fa01-8f24-4504-a3b5-fe428c5d557c",
+    "3022de7b-8ce9-4144-a70e-c7a8bbc5bf22"
+   ]
+  ],
+  "purged_on_delete": true,
+  "files_after_restore": true,
+  "restore_reply": "chained: {\"kind\":\"knowledge\",\"id\":\"3022de7b-8ce9-4144-a70e-c7a8bbc5bf22\",\"name\":\"Harbour ledger 8de29a\",\"deleted_at\":nul",
+  "still_purged_after_restore": true,
+  "reindexed_back": true,
+  "reindex_status": 200
+ },
+ "perf": "carried PASS (-0.6 ms median delta <= 100 ms rule) at 75ce3e310"
+}

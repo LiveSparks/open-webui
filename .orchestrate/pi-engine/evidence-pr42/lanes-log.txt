@@ -1,0 +1,11 @@
+lane1: PASS the assembled prompt head equals trunk's across the parity fixture chats; the only diffs are the two documented rides (AGENTS.md joining the head, spoken transcript riding the turn), trunk leg pinned first
+lane2: PASS attached-file citations match trunk's on the same fixture (0 rows); the retrieval body rides the pi turn
+lane3: PASS stored-memory context rides the head; the preamble equals trunk's ([User Memory] block with the token)
+lane5: PASS a follow-up about an earlier spoken message carries the spoken transcript on the pi turn (the trunk leg pins the ride's absence, per the parity module)
+lane6: PASS the chat's active skill rides the head (skill id rootskill present)
+lane7: PASS the machine's AGENTS.md carries the machine prompt in the assembled head (rides the head, not the turn)
+lane8: PASS the parent chat's internal child cascade-deletes with it, and a fresh agent turn's assembled prompt head equals trunk's on the same toggle (ruled invariance probe)
+lane9: PASS the stream-filter toggle changed nothing: stored replies carry no filter mark, provider request count 1 equals trunk's, assembled head equal (no new pi-side work)
+lane10: PASS the model prompt template expands identically at trunk and head ({{name}}/{{location}} land in the assembled head)
+lane4: PASS realtime STT→TTS turn through the chat pipeline: the transcription relayed, the agent-loop answer spoke back, and the turn's stored chat shape matches trunk's recorded one
+HEAD LANES DONE clean

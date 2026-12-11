@@ -1,0 +1,133 @@
+[pr46] MILESTONE setup: trunk 4980b4eaf (dev tip) + head ea716056a verified clean at the claimed heads; merge-tree vs dev tip clean (tree 58d04312cbed1db7e48cbaf6ac99e5659a335066, no conflicts); claim PR_ID=ROOT-PR46 starting (sidecar 5013, fake 15013)
+[pr46] wiped stale round state /tmp/pr46-lane
+[pr46] wiped stale round state /tmp/pr46-trunk-data
+[pr46] wiped stale round state /tmp/pr46-head-data
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+npm warn deprecated eslint@9.39.2: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+
+added 262 packages, and audited 263 packages in 4s
+
+58 packages are looking for funding
+  run `npm fund` for details
+
+15 vulnerabilities (13 moderate, 1 high, 1 critical)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues possible (including breaking changes), run:
+  npm audit fix --force
+
+Some issues need review, and may require choosing
+a different dependency.
+
+Run `npm audit` for details.
+
+> open-webui-agent-sidecar@0.1.0 build
+> tsc -p tsconfig.build.json
+
+sidecar: http://127.0.0.1:5013 (fake on 15013)
+sessions: /tmp/pr46-lane/agent_sessions  logs: /tmp/pr46-lane/{sidecar,fake}.log
+[pr46] MILESTONE claim live: sidecar + fakes up; booting fresh trunk at 4980b4eaf (perf baseline FIRST)
+[pr46] trunk pre-baseline 0: relay=7.2 ms status=200
+[pr46] trunk pre-baseline 1: relay=7.9 ms status=200
+[pr46] trunk pre-baseline 2: relay=7.1 ms status=200
+[pr46] MILESTONE TRUNK BASELINE FIRST on fresh boot 4980b4eaf: pre-baseline median 7.2 ms (boundary utils/middleware.py::execute_tool_call, native direct arm)
+[pr46] MILESTONE booting fresh head at ea716056a (trunk stays up for the interleaved probe)
+[pr46] perf 00 trunk: relay=8.7 ms status=200
+[pr46] perf 00 head: relay=6.1 ms status=200
+[pr46] perf 01 trunk: relay=7.5 ms status=200
+[pr46] perf 01 head: relay=7.3 ms status=200
+[pr46] perf 02 trunk: relay=6.2 ms status=200
+[pr46] perf 02 head: relay=6.2 ms status=200
+[pr46] perf 03 trunk: relay=6.0 ms status=200
+[pr46] perf 03 head: relay=6.3 ms status=200
+[pr46] perf 04 trunk: relay=6.7 ms status=200
+[pr46] perf 04 head: relay=6.1 ms status=200
+[pr46] perf 05 trunk: relay=6.0 ms status=200
+[pr46] perf 05 head: relay=6.6 ms status=200
+[pr46] perf 06 trunk: relay=6.5 ms status=200
+[pr46] perf 06 head: relay=6.3 ms status=200
+[pr46] perf 07 trunk: relay=6.5 ms status=200
+[pr46] perf 07 head: relay=6.5 ms status=200
+[pr46] perf 08 trunk: relay=6.0 ms status=200
+[pr46] perf 08 head: relay=6.2 ms status=200
+[pr46] perf 09 trunk: relay=5.9 ms status=200
+[pr46] perf 09 head: relay=6.6 ms status=200
+[pr46] perf 10 trunk: relay=8.9 ms status=200
+[pr46] perf 10 head: relay=6.0 ms status=200
+[pr46] perf 11 trunk: relay=6.2 ms status=200
+[pr46] perf 11 head: relay=6.1 ms status=200
+[pr46] perf 12 trunk: relay=6.0 ms status=200
+[pr46] perf 12 head: relay=6.5 ms status=200
+[pr46] perf 13 trunk: relay=6.3 ms status=200
+[pr46] perf 13 head: relay=6.7 ms status=200
+[pr46] perf 14 trunk: relay=6.0 ms status=200
+[pr46] perf 14 head: relay=5.8 ms status=200
+[pr46] perf: trunk 6.4 ms vs head 6.3 ms, delta -0.1 ms -> PASS
+[pr46] MILESTONE PERF PASS: trunk baseline first (median 6.4 ms at 4980b4eaf), head median 6.3 ms, delta -0.1 ms <= 150 ms rule; boundaries named in perf-probe.json
+[pr46] shot /tmp/swarm-pr13/root/regression-direct.png
+[pr46] lane1: PASS trunk native arm and head relay both finished the direct call with the tab's 200 (trunk done=True status=200; head done=True status=200)
+[pr46] MILESTONE head boot closed after perf + lane 1; ten browser/API lanes next on a fresh head boot
+[pr46] MILESTONE trunk boot (4980b4eaf) closed; baseline + interleave trunk leg complete
+[pr46] wiped head data for the lanes boot
+[pr46] MILESTONE rebooting the head at ea716056a for the ten lanes
+[pr46] MILESTONE head lanes boot live; holder settings carry both keyed direct servers
+[pr46] lane2: PASS lane 2 (call flow from a browser tab): spec-fetch browser-held key=True menu-picked=True bubble-marker=True browser dial seen with the browser-held key (browser GET dials=1) stored-done=True marker-in-turn=True
+INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+WARNI [open_webui.env] 
+
+WARNING: CORS_ALLOW_ORIGIN IS SET TO '*' - NOT RECOMMENDED FOR PRODUCTION DEPLOYMENTS.
+
+/tmp/open-webui-tests/.venv/lib/python3.12/site-packages/google/auth/transport/grpc.py:43: FutureWarning: grpcio < 1.83.0 does not support Post-Quantum Cryptography (PQC). Support for non-PQC environments is deprecated. In April 2027, google-auth will raise its minimum requirements to enforce grpcio >= 1.83.0. For more details on Google Cloud's post-quantum security migration, visit: https://cloud.google.com/security/resources/post-quantum-cryptography
+  warnings.warn(
+WARNI [open_webui.routers.agent_direct] agent direct relay: refusing builtin name get_current_timestamp from a direct connection
+[pr46] shot /tmp/swarm-pr13/root/key-boundary.png
+[pr46] lane3: PASS lane 3 (key boundary at the wire): every GET dial the tool fake saw carried the browser-held key (35 keyed dials, browser-origin marked); planted-key strip True; 1 CORS preflights (keyless by design); faults=none
+[pr46] shot /tmp/swarm-pr13/root/builtins-refuse.png
+[pr46] lane4: PASS lane 4 (built-ins refuse): the bridge lists the builtin's own schema once (schema_clean=True); the call runs the builtin, never the relay (impostor dials 0); the live turn finished with no relayed answer (True); refusal log lines=4
+[pr46] shot /tmp/swarm-pr13/root/ownership.png
+[pr46] lane6: PASS lane 6 (ownership per-user): the outsider's tool_servers body was dropped at the entry gate, their bridge surface is empty, their call refused, and the fake saw no extra dial (clean)
+[pr46] lane7: PASS lane 7 (context per-chat): the no-selection binding carries nothing, the unscoped turn refused without a dial, and a fresh chat's menu starts unselected (aria-pressed=false); faults=none
+[pr46] shot /tmp/swarm-pr13/root/large-inventory.png
+[pr46] lane9: PASS lane 9 (many tools): the 120-op inventory listed in 11.2 ms (True); the turn answered in 363.4 ms with the relayed marker (True), done=True
+[pr46] shot /tmp/swarm-pr13/root/mixed.png
+[pr46] lane10: FAIL lane 10 (mixed surfaces): machine=False, direct=False, bridged=True, done=True
+[pr46] lane5: PASS lane 5 (relay failure): the tab was killed mid-call; mid-call=True chat=82dd0b05-975c-44b5-aa5c-ba41bcb46249 done=True failure-text='tool said: MCP request timed out after 60000ms'
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 35284)
+Traceback (most recent call last):
+  File "/root/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/root/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/root/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/root/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/http/server.py", line 442, in handle
+    self.handle_one_request()
+  File "/root/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/http/server.py", line 428, in handle_one_request
+    method()
+  File "/var/tmp/pr13-tests/harness/listener.py", line 129, in _serve
+    self.wfile.write(body)
+  File "/root/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+[pr46] lane8: PASS lane 8 (streaming relay, browser python runner): bubble order ok=True; execute:python console lines=0; stored item={'present': True, 'in_order': True}; turn text='tool said: {"status":"success","stdout":"tideline-1\\ntideline-2\\n","stderr":null,"result":null}'
+WARNI [open_webui.routers.agent_direct] agent direct relay: refusing builtin name get_current_timestamp from a direct connection
+[pr46] shot /tmp/swarm-pr13/root/native-arm-literals.png
+[pr46] lane5: PASS lane 5 support (failure translation): the two native strings agree byte-for-byte (no-session equal=True, dead-session passthrough=True); drifted key stripped=True
+[pr46] MILESTONE ROUND CLOSED at ea716056a: 11 lane lines, 1 failure(s); perf PASS (delta -0.1 ms); verdict verifier-failed
+[pr46] ROUND CLOSED
+[pr46] lane1: PASS trunk native arm and head relay both finished the direct call with the tab's 200 (trunk done=True status=200; head done=True status=200)
+lane2: PASS lane 2 (call flow from a browser tab): spec-fetch browser-held key=True menu-picked=True bubble-marker=True browser dial seen with the browser-held key (browser GET dials=1) stored-done=True marker-in-turn=True
+lane3: PASS lane 3 (key boundary at the wire): every GET dial the tool fake saw carried the browser-held key (35 keyed dials, browser-origin marked); planted-key strip True; 1 CORS preflights (keyless by design); faults=none
+lane4: PASS lane 4 (built-ins refuse): the bridge lists the builtin's own schema once (schema_clean=True); the call runs the builtin, never the relay (impostor dials 0); the live turn finished with no relayed answer (True); refusal log lines=4
+lane6: PASS lane 6 (ownership per-user): the outsider's tool_servers body was dropped at the entry gate, their bridge surface is empty, their call refused, and the fake saw no extra dial (clean)
+lane7: PASS lane 7 (context per-chat): the no-selection binding carries nothing, the unscoped turn refused without a dial, and a fresh chat's menu starts unselected (aria-pressed=false); faults=none
+lane9: PASS lane 9 (many tools): the 120-op inventory listed in 11.2 ms (True); the turn answered in 363.4 ms with the relayed marker (True), done=True
+lane10: FAIL lane 10 (mixed surfaces): machine=False, direct=False, bridged=True, done=True
+lane5: PASS lane 5 (relay failure): the tab was killed mid-call; mid-call=True chat=82dd0b05-975c-44b5-aa5c-ba41bcb46249 done=True failure-text='tool said: MCP request timed out after 60000ms'
+lane8: PASS lane 8 (streaming relay, browser python runner): bubble order ok=True; execute:python console lines=0; stored item={'present': True, 'in_order': True}; turn text='tool said: {"status":"success","stdout":"tideline-1\\ntideline-2\\n","stderr":null,"result":null}'
+lane5: PASS lane 5 support (failure translation): the two native strings agree byte-for-byte (no-session equal=True, dead-session passthrough=True); drifted key stripped=True

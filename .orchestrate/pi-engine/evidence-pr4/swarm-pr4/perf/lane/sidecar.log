@@ -1,0 +1,2 @@
+agent sidecar v0.1.0 listening on http://127.0.0.1:8948 (pi 1.0.4, model fake/fake-model, sessions /tmp/swarm-pr4/perf/lane/agent_sessions)
+agent sidecar received SIGTERM, shutting down

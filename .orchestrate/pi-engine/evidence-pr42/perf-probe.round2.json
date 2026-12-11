@@ -1,0 +1,85 @@
+{
+ "trunk_baseline_first10_ms": {
+  "median": 40.7,
+  "raw": [
+   214.8,
+   49.0,
+   40.1,
+   42.2,
+   38.7,
+   40.8,
+   39.2,
+   38.3,
+   41.9,
+   40.6
+  ]
+ },
+ "interleaved": {
+  "trunk": {
+   "median": 38.5,
+   "n": 25,
+   "raw": [
+    39.5,
+    33.5,
+    54.4,
+    41.1,
+    36.6,
+    35.2,
+    49.9,
+    42.8,
+    38.8,
+    35.3,
+    37.3,
+    42.9,
+    38.7,
+    39.3,
+    37.6,
+    37.4,
+    36.8,
+    37.4,
+    40.7,
+    41.9,
+    37.9,
+    38.5,
+    36.1,
+    37.5,
+    39.1
+   ]
+  },
+  "head": {
+   "median": 39.1,
+   "n": 25,
+   "raw": [
+    197.3,
+    43.3,
+    40.1,
+    39.8,
+    43.8,
+    40.4,
+    38.7,
+    36.8,
+    41.0,
+    49.0,
+    39.1,
+    37.7,
+    39.0,
+    38.8,
+    36.6,
+    47.4,
+    35.8,
+    39.4,
+    38.5,
+    39.1,
+    40.9,
+    41.2,
+    34.4,
+    38.7,
+    38.8
+   ]
+  }
+ },
+ "median_delta_ms": 0.6000000000000014,
+ "rule": "head may not exceed trunk by more than 50 ms per turn on the median",
+ "legs_module": "backend/open_webui/utils/middleware.py process_chat_payload + routers/agent.py generate_agent_chat_completion arms (both real code; head and trunk differ inside them)",
+ "verdict": "PASS"
+}

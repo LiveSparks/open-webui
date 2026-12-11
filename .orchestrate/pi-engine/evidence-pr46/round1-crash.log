@@ -1,0 +1,88 @@
+[pr46] MILESTONE setup: trunk 4980b4eaf (dev tip) + head ea716056a verified clean at the claimed heads; merge-tree vs dev tip clean (tree 58d04312cbed1db7e48cbaf6ac99e5659a335066, no conflicts); claim PR_ID=ROOT-PR46 starting (sidecar 5013, fake 15013)
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+npm warn deprecated eslint@9.39.2: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+
+added 262 packages, and audited 263 packages in 5s
+
+58 packages are looking for funding
+  run `npm fund` for details
+
+15 vulnerabilities (13 moderate, 1 high, 1 critical)
+
+To address all issues possible (including breaking changes), run:
+  npm audit fix --force
+
+Some issues need review, and may require choosing
+a different dependency.
+
+Run `npm audit` for details.
+
+> open-webui-agent-sidecar@0.1.0 build
+> tsc -p tsconfig.build.json
+
+sidecar: http://127.0.0.1:5013 (fake on 15013)
+sessions: /tmp/pr46-lane/agent_sessions  logs: /tmp/pr46-lane/{sidecar,fake}.log
+[pr46] MILESTONE claim live: sidecar + fakes up; booting fresh trunk at 4980b4eaf (perf baseline FIRST)
+[pr46] trunk pre-baseline 0: relay=7.1 ms status=200
+[pr46] trunk pre-baseline 1: relay=6.7 ms status=200
+[pr46] trunk pre-baseline 2: relay=7.3 ms status=200
+[pr46] MILESTONE TRUNK BASELINE FIRST on fresh boot 4980b4eaf: pre-baseline median 7.1 ms (boundary utils/middleware.py::execute_tool_call, native direct arm)
+[pr46] MILESTONE booting fresh head at ea716056a (trunk stays up for the interleaved probe)
+[pr46] perf 00 trunk: relay=7.6 ms status=200
+[pr46] perf 00 head: relay=7.0 ms status=200
+[pr46] perf 01 trunk: relay=8.8 ms status=200
+[pr46] perf 01 head: relay=7.8 ms status=200
+[pr46] perf 02 trunk: relay=6.5 ms status=200
+[pr46] perf 02 head: relay=9.0 ms status=200
+[pr46] perf 03 trunk: relay=8.8 ms status=200
+[pr46] perf 03 head: relay=6.5 ms status=200
+[pr46] perf 04 trunk: relay=8.1 ms status=200
+[pr46] perf 04 head: relay=6.4 ms status=200
+[pr46] perf 05 trunk: relay=22.4 ms status=200
+[pr46] perf 05 head: relay=6.3 ms status=200
+[pr46] perf 06 trunk: relay=6.1 ms status=200
+[pr46] perf 06 head: relay=6.3 ms status=200
+[pr46] perf 07 trunk: relay=6.3 ms status=200
+[pr46] perf 07 head: relay=9.8 ms status=200
+[pr46] perf 08 trunk: relay=6.4 ms status=200
+[pr46] perf 08 head: relay=16.8 ms status=200
+[pr46] perf 09 trunk: relay=6.1 ms status=200
+[pr46] perf 09 head: relay=6.0 ms status=200
+[pr46] perf 10 trunk: relay=6.1 ms status=200
+[pr46] perf 10 head: relay=6.8 ms status=200
+[pr46] perf 11 trunk: relay=6.0 ms status=200
+[pr46] perf 11 head: relay=6.3 ms status=200
+[pr46] perf 12 trunk: relay=6.1 ms status=200
+[pr46] perf 12 head: relay=6.7 ms status=200
+[pr46] perf 13 trunk: relay=6.3 ms status=200
+[pr46] perf 13 head: relay=6.0 ms status=200
+[pr46] perf 14 trunk: relay=6.4 ms status=200
+[pr46] perf 14 head: relay=6.2 ms status=200
+[pr46] perf: trunk 6.5 ms vs head 6.5 ms, delta 0.0 ms -> PASS
+[pr46] MILESTONE PERF PASS: trunk baseline first (median 6.5 ms at 4980b4eaf), head median 6.5 ms, delta 0.0 ms <= 150 ms rule; boundaries named in perf-probe.json
+[pr46] shot /tmp/swarm-pr13/root/regression-direct.png
+[pr46] lane1: PASS trunk native arm and head relay both finished the direct call with the tab's 200 (trunk done=True status=200; head done=True status=200)
+[pr46] MILESTONE head boot closed after perf + lane 1; ten browser/API lanes next on a fresh head boot
+[pr46] MILESTONE trunk boot (4980b4eaf) closed; baseline + interleave trunk leg complete
+[pr46] MILESTONE rebooting the head at ea716056a for the ten lanes
+Traceback (most recent call last):
+  File "/var/tmp/root-verify/pr13/run_pr46_round.py", line 1365, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/var/tmp/root-verify/pr13/run_pr46_round.py", line 1302, in main
+    stack_h, instance_h = open_instance(HEAD, base_env(), HEAD_DATA)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/tmp/root-verify/pr13/run_pr46_round.py", line 344, in open_instance
+    instance = stack.enter_context(contextlib.contextmanager(launch)(catalog, merged))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/contextlib.py", line 526, in enter_context
+    result = _enter(cm)
+             ^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "/var/tmp/pr13-tests/harness/instance.py", line 283, in launch
+    pytest.fail(f"admin signup failed: HTTP {signup.status_code} {signup.text}")
+  File "/tmp/open-webui-tests/.venv/lib/python3.12/site-packages/_pytest/outcomes.py", line 177, in fail
+    raise Failed(msg=reason, pytrace=pytrace)
+Failed: admin signup failed: HTTP 403 {"detail":"You do not have permission to access this resource. Please contact your administrator for assistance."}

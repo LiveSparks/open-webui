@@ -1,0 +1,30 @@
+{
+ "lane1": true,
+ "lane2": true,
+ "lane3": true,
+ "lane4": true,
+ "lane5": true,
+ "lane6": true,
+ "lane8": true,
+ "lane7": true,
+ "lane9": true,
+ "lane10": true,
+ "video": "/tmp/swarm-pr47/delta/pr11-review-delta.mp4",
+ "video_seconds": 35.666667,
+ "passes": 10,
+ "user_turn_spills": 0,
+ "render_guard_lanes": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "render_guard_all": true,
+ "verdict": "live-ui-verified"
+}

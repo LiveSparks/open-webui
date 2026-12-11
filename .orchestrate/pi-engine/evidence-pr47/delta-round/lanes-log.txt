@@ -1,0 +1,22 @@
+shield1: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+lane1: PASS learning off: plain turn replays the PR9 chat shape (observation rows=0 after plain+mistake+probe turns, reflect 0->0, no lesson written, no injection on the related probe under off)
+shield2: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+lane2: PASS the mistake turn wrote lesson c9e08fd345ab43958c032e4424e014e9 for user 40aa21e9-b357-40f2-9bce-6f67d1854002 (action+source present, secret scrubbed, base confidence 0.55, confirmations 0, active; correction turn followed)
+shield3: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+lane3: PASS the new related chat's provider request rode the lesson block on the HEAD channel (last_system carries WHEN/THEN + trigger; last_user tag-free), no rendered surface carries the tag; chat=45c90fda-11e4-4e4d-a36b-bfdf0da58898
+shield4: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+lane4: PASS the floor held: NOTHING rode the unrelated turn while nothing is mature (an unmatured lesson under the floor is not always-on; rides=0, own-lesson rides=0); the graduated always-on half was asserted post-graduation (the lane-8 verdict row)
+shield5: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+lane5: PASS confirmations 1->2 raised confidence 0.63->0.71, events carry written + confide (kinds=['written', 'confide', 'confide', 'confide'])
+shield6: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+lane6: PASS the repeat mistake wrote no duplicate (store holds 1 rows, dupes=0, original still present)
+lane4: lane4: PASS the floor held: NOTHING rode the unrelated turn while nothing is mature (an unmatured lesson under the floor is not always-on; rides=0, own-lesson rides=0); the graduated always-on half was asserted post-graduation (the lane-8 verdict row); post-graduation always-on half: PASS (the graduated lesson rode the unrelated turn after grad: 1 rides)
+lane8: PASS the gates drafted Skill self-learned-deploy-flag-ordering-on-lesson-topic-main-c9e08fd3: user-owned (40aa21e9-b357-40f2-9bce-6f67d1854002), is_active=False (private draft), source lesson c9e08fd345ab43958c032e4424e014e9 inside the content [(note) graduation executed before the caps lane, matching the parity module's order; the plan's 7-then-8 order trips the contradiction gate on the injected main lesson (round-2 DB evidence: contradictions=4)]
+shield8: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+shield7: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+lane7: PASS cap 2 held: active=2, dropped=['d1ed607c2ced43bcae0ddcbf0c378bd0'] carry rot_drop evidence, the graduated main lesson survived
+shield9: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+lane9: PASS the outsider's own quiet turn wrote no lesson and no injection crossed (outsider store=0 rows, rides=0; driver still holds 3)
+shield10: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+lane10: PASS admin off stopped observe/reflect/inject for everyone (counts flat, replies arrived) and the per-user off user wrote nothing
+round: live-ui-verified - lanes 10/10, render-shield ALL-CLEAN ([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]), user-turn spills=0

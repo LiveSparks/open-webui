@@ -1,0 +1,15 @@
+--- ldd on bundled node:
+	linux-vdso.so.1 (0x0000728d63cad000)
+	libdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x0000728d63c9a000)
+	libstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x0000728d63a80000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x0000728d639a0000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x0000728d63980000)
+	libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x0000728d6397b000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x0000728d63797000)
+	/lib64/ld-linux-x86-64.so.2 (0x0000728d63caf000)
+--- node runs:
+v22.23.4
+--- sidecar health:
+{"ok":true,"version":"0.1.0","pi":"1.0.4","model":"scripted/test","sessions":0}
+--- libstdc++6 present:
+ii  libstdc++6:amd64 12.2.0-14+deb12u1 amd64        GNU Standard C++ Library v3

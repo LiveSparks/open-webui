@@ -1,0 +1,1 @@
+evidence: hf image built at 3.43 GB with SPACE_ID build arg; boot log reaches sidecar healthy and /health true

@@ -1,0 +1,84 @@
+[pr47] setup verified: head ad25a8bc81781 clean; kit a716e19 clean
+[pr47] dist build rc=0 (stdout tail: 
+> open-webui-agent-sidecar@0.1.0 build
+> tsc -p tsconfig.build.json
+
+ stderr tail: )
+[pr47] wiped stale round state /tmp/pr47-lane
+[pr47] wiped stale round state /tmp/pr47-data
+[pr47] keyword embedding engine listening on 15021
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+npm warn deprecated eslint@9.39.2: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+
+added 262 packages, and audited 263 packages in 4s
+
+58 packages are looking for funding
+  run `npm fund` for details
+
+15 vulnerabilities (13 moderate, 1 high, 1 critical)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues possible (including breaking changes), run:
+  npm audit fix --force
+
+Some issues need review, and may require choosing
+a different dependency.
+
+Run `npm audit` for details.
+
+> open-webui-agent-sidecar@0.1.0 build
+> tsc -p tsconfig.build.json
+
+sidecar: http://127.0.0.1:5011 (fake on 15011)
+sessions: /tmp/pr47-lane/agent_sessions  logs: /tmp/pr47-lane/{sidecar,fake}.log
+[pr47] sidecar up on 5011, fake pinned on 15011
+[pr47] shot /tmp/swarm-pr47/delta/regression-learning-off.png
+[pr47] shield1: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+[pr47] lane1: PASS learning off: plain turn replays the PR9 chat shape (observation rows=0 after plain+mistake+probe turns, reflect 0->0, no lesson written, no injection on the related probe under off)
+[pr47] shot /tmp/swarm-pr47/delta/lesson-written.png
+[pr47] shield2: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+[pr47] shot /tmp/swarm-pr47/delta/lesson-written-rows.png
+[pr47] lane2: PASS the mistake turn wrote lesson c9e08fd345ab43958c032e4424e014e9 for user 40aa21e9-b357-40f2-9bce-6f67d1854002 (action+source present, secret scrubbed, base confidence 0.55, confirmations 0, active; correction turn followed)
+[pr47] shot /tmp/swarm-pr47/delta/lesson-injected.png
+[pr47] shield3: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+[pr47] lane3: PASS the new related chat's provider request rode the lesson block on the HEAD channel (last_system carries WHEN/THEN + trigger; last_user tag-free), no rendered surface carries the tag; chat=45c90fda-11e4-4e4d-a36b-bfdf0da58898
+[pr47] shot /tmp/swarm-pr47/delta/maturity-gates.png
+[pr47] shield4: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+[pr47] lane4: PASS the floor held: NOTHING rode the unrelated turn while nothing is mature (an unmatured lesson under the floor is not always-on; rides=0, own-lesson rides=0); the graduated always-on half was asserted post-graduation (the lane-8 verdict row)
+[pr47] shot /tmp/swarm-pr47/delta/ledger-confirm.png
+[pr47] shield5: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+[pr47] shot /tmp/swarm-pr47/delta/ledger-confirm-rows.png
+[pr47] lane5: PASS confirmations 1->2 raised confidence 0.63->0.71, events carry written + confide (kinds=['written', 'confide', 'confide', 'confide'])
+[pr47] shot /tmp/swarm-pr47/delta/dedup.png
+[pr47] shield6: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+[pr47] shot /tmp/swarm-pr47/delta/dedup-rows.png
+[pr47] lane6: PASS the repeat mistake wrote no duplicate (store holds 1 rows, dupes=0, original still present)
+[pr47] shot /tmp/swarm-pr47/delta/graduation-draft.png
+[pr47] shot /tmp/swarm-pr47/delta/graduation-rows.png
+[pr47] lane4: lane4: PASS the floor held: NOTHING rode the unrelated turn while nothing is mature (an unmatured lesson under the floor is not always-on; rides=0, own-lesson rides=0); the graduated always-on half was asserted post-graduation (the lane-8 verdict row); post-graduation always-on half: PASS (the graduated lesson rode the unrelated turn after grad: 1 rides)
+[pr47] lane8: PASS the gates drafted Skill self-learned-deploy-flag-ordering-on-lesson-topic-main-c9e08fd3: user-owned (40aa21e9-b357-40f2-9bce-6f67d1854002), is_active=False (private draft), source lesson c9e08fd345ab43958c032e4424e014e9 inside the content [(note) graduation executed before the caps lane, matching the parity module's order; the plan's 7-then-8 order trips the contradiction gate on the injected main lesson (round-2 DB evidence: contradictions=4)]
+[pr47] shot /tmp/swarm-pr47/delta/maturity-alwayson.png
+[pr47] shield8: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+[pr47] shot /tmp/swarm-pr47/delta/caps.png
+[pr47] shield7: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+[pr47] shot /tmp/swarm-pr47/delta/caps-rows.png
+[pr47] lane7: PASS cap 2 held: active=2, dropped=['d1ed607c2ced43bcae0ddcbf0c378bd0'] carry rot_drop evidence, the graduated main lesson survived
+[pr47] shot /tmp/swarm-pr47/delta/user-scope.png
+[pr47] shield9: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+[pr47] shot /tmp/swarm-pr47/delta/user-scope-rows.png
+[pr47] lane9: PASS the outsider's own quiet turn wrote no lesson and no injection crossed (outsider store=0 rows, rides=0; driver still holds 3)
+[pr47] shot /tmp/swarm-pr47/delta/switches-off.png
+[pr47] shield10: PASS (bubble+frames+stored chat tag-free): bubble_dom=clean bubble_html=clean socket_frames=clean frames_seen=5 stored_chat=clean
+[pr47] shot /tmp/swarm-pr47/delta/switches-off-rows.png
+[pr47] lane10: PASS admin off stopped observe/reflect/inject for everyone (counts flat, replies arrived) and the per-user off user wrote nothing
+[pr47] docs review materials standing: {'pr11-review-graduation-draft.png': 26337, 'pr11-review-lesson-injected.png': 9836, 'pr11-review-lesson-written.png': 46688, 'pr11-review.mp4': 300175}
+[pr47] raw video pr47-review.webm: 35.6s
+[pr47] review video /tmp/swarm-pr47/delta/pr11-review-delta.mp4: 35.7s
+[pr47] copied lesson-written to the delta evidence set
+[pr47] copied lesson-injected to the delta evidence set
+[pr47] copied graduation-draft to the delta evidence set
+[pr47] user-turn spill scan: 0 provider entries carry the tag in last_user
+[pr47] ROUND VERDICT live-ui-verified
+[pr47] summary written /tmp/swarm-pr47/delta/round.json

@@ -1,0 +1,55 @@
+[
+ {
+  "chat_id": "002dc79c-2552-401b-a35d-7de7d1bd2831",
+  "message_id": "0f145742-c93a-4fa6-a2db-424972893d08",
+  "data": {
+   "type": "chat:list",
+   "data": {
+    "chat_id": "002dc79c-2552-401b-a35d-7de7d1bd2831",
+    "folder_id": null
+   }
+  }
+ },
+ {
+  "chat_id": "002dc79c-2552-401b-a35d-7de7d1bd2831",
+  "message_id": "3cc2b15f-e0b8-4eb2-a4ca-4313592a6b71",
+  "data": {
+   "type": "chat:active",
+   "data": {
+    "active": true,
+    "folder_id": null
+   }
+  }
+ },
+ {
+  "chat_id": "002dc79c-2552-401b-a35d-7de7d1bd2831",
+  "message_id": "3cc2b15f-e0b8-4eb2-a4ca-4313592a6b71",
+  "data": {
+   "type": "chat:title",
+   "data": "wrong flag order when deploying, topic lesson-topic-main, bearer sk-faketest12345678"
+  }
+ },
+ {
+  "chat_id": "002dc79c-2552-401b-a35d-7de7d1bd2831",
+  "message_id": "3cc2b15f-e0b8-4eb2-a4ca-4313592a6b71",
+  "data": {
+   "type": "chat:completion",
+   "data": {
+    "output": [
+     {
+      "type": "message",
+      "status": "in_progress",
+      "role": "assistant",
+      "content": [
+       {
+        "type": "text",
+        "text": "echoed: wrong flag order when "
+       }
+      ],
+      "id": "msg-0"
+     }
+    ]
+   }
+  }
+ }
+]

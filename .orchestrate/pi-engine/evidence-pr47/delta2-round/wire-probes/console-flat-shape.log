@@ -1,0 +1,76 @@
+[wire-probe] probe at head 734a498bdee1fdf204b4cbaeb87a65851aa9f0d1
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+npm warn deprecated eslint@9.39.2: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+
+added 262 packages, and audited 263 packages in 4s
+
+58 packages are looking for funding
+  run `npm fund` for details
+
+15 vulnerabilities (13 moderate, 1 high, 1 critical)
+
+To address all issues possible (including breaking changes), run:
+  npm audit fix --force
+
+Some issues need review, and may require choosing
+a different dependency.
+
+Run `npm audit` for details.
+
+> open-webui-agent-sidecar@0.1.0 build
+> tsc -p tsconfig.build.json
+
+sidecar: http://127.0.0.1:5011 (fake on 15011)
+sessions: /tmp/pr47-wire-probe/agent_sessions  logs: /tmp/pr47-wire-probe/{sidecar,fake}.log
+[wire-probe] write 1: lesson=f13a8a6799274f009d8009cccdff7d4e wire_cues=0 completions_seen=0
+[wire-probe] write 2: lesson=cbef93c5683240c184fa7fe870c0efc8 wire_cues=0 completions_seen=0
+[wire-probe] write 3: lesson=ee5ddd0ecbcb45e39f1126e710c056ce wire_cues=0 completions_seen=0
+[wire-probe] write 4: lesson=ec1735ca91bc41e6ada25486f0cf9c9e wire_cues=0 completions_seen=0
+[wire-probe] RECEIPTS {
+ "lessons_written_ids": [
+  "f13a8a6799274f009d8009cccdff7d4e",
+  "cbef93c5683240c184fa7fe870c0efc8",
+  "ee5ddd0ecbcb45e39f1126e710c056ce",
+  "ec1735ca91bc41e6ada25486f0cf9c9e"
+ ],
+ "wire_cues_total": 4,
+ "write_completions_seen": 24,
+ "per_lesson_wire_hits": {
+  "f13a8a6799274f009d8009cccdff7d4e": 239,
+  "cbef93c5683240c184fa7fe870c0efc8": 239,
+  "ee5ddd0ecbcb45e39f1126e710c056ce": 239,
+  "ec1735ca91bc41e6ada25486f0cf9c9e": 239
+ },
+ "chip_present_after_probe": true,
+ "written_events_per_lesson": {
+  "f13a8a6799274f009d8009cccdff7d4e": 1,
+  "cbef93c5683240c184fa7fe870c0efc8": 1,
+  "ee5ddd0ecbcb45e39f1126e710c056ce": 1,
+  "ec1735ca91bc41e6ada25486f0cf9c9e": 1
+ },
+ "kinds": {
+  "f13a8a6799274f009d8009cccdff7d4e": [
+   "written",
+   "confide",
+   "confide",
+   "confide",
+   "confide"
+  ],
+  "cbef93c5683240c184fa7fe870c0efc8": [
+   "written",
+   "confide",
+   "confide",
+   "confide"
+  ],
+  "ee5ddd0ecbcb45e39f1126e710c056ce": [
+   "written",
+   "confide",
+   "confide"
+  ],
+  "ec1735ca91bc41e6ada25486f0cf9c9e": [
+   "written",
+   "confide"
+  ]
+ }
+}
+[wire-probe] PROBE VERDICT wire-complete-4-of-4

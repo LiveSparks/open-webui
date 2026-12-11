@@ -1,0 +1,37 @@
+{
+ "interleaved": {
+  "trunk": {
+   "median": 99.0,
+   "raw": [
+    186.5,
+    107.2,
+    83.9,
+    80.5,
+    104.2,
+    84.1,
+    97.8,
+    103.9,
+    84.8,
+    100.2
+   ]
+  },
+  "head": {
+   "median": 102.1,
+   "raw": [
+    140.3,
+    152.1,
+    83.5,
+    85.1,
+    81.7,
+    101.9,
+    108.3,
+    93.3,
+    102.3,
+    102.8
+   ]
+  }
+ },
+ "median_delta_ms": 3.1,
+ "rule": "head may not exceed trunk by more than 150 ms on the send-to-first-bubble median",
+ "verdict": "PASS"
+}

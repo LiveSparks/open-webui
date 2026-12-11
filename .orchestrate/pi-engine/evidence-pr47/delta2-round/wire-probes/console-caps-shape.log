@@ -1,0 +1,78 @@
+[wire-probe] probe at head 734a498bdee1fdf204b4cbaeb87a65851aa9f0d1
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+npm warn deprecated eslint@9.39.2: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+
+added 262 packages, and audited 263 packages in 4s
+
+58 packages are looking for funding
+  run `npm fund` for details
+
+15 vulnerabilities (13 moderate, 1 high, 1 critical)
+
+To address all issues possible (including breaking changes), run:
+  npm audit fix --force
+
+Some issues need review, and may require choosing
+a different dependency.
+
+Run `npm audit` for details.
+
+> open-webui-agent-sidecar@0.1.0 build
+> tsc -p tsconfig.build.json
+
+sidecar: http://127.0.0.1:5011 (fake on 15011)
+sessions: /tmp/pr47-wire-probe/agent_sessions  logs: /tmp/pr47-wire-probe/{sidecar,fake}.log
+[wire-probe] CAP SHAPE: max_active_lessons=2, writes to three distinct chats, listener stays on the first
+[wire-probe] write 1: lesson=5f32c13a81e34448b102daf318992904 wire_cues=0 completions_seen=0
+[wire-probe] write 2: lesson=fca00dbb0e684ecda35b77a7669924b2 wire_cues=0 completions_seen=0
+[wire-probe] write 3: lesson=2d077668371b416baafdf5b1a3eb0a68 wire_cues=0 completions_seen=0
+[wire-probe] write 4: lesson=8c8183fa429e4b688f7f79729710406d wire_cues=0 completions_seen=0
+[wire-probe] RECEIPTS {
+ "lessons_written_ids": [
+  "5f32c13a81e34448b102daf318992904",
+  "fca00dbb0e684ecda35b77a7669924b2",
+  "2d077668371b416baafdf5b1a3eb0a68",
+  "8c8183fa429e4b688f7f79729710406d"
+ ],
+ "wire_cues_total": 4,
+ "write_completions_seen": 24,
+ "per_lesson_wire_hits": {
+  "5f32c13a81e34448b102daf318992904": 239,
+  "fca00dbb0e684ecda35b77a7669924b2": 239,
+  "2d077668371b416baafdf5b1a3eb0a68": 239,
+  "8c8183fa429e4b688f7f79729710406d": 239
+ },
+ "chip_present_after_probe": false,
+ "written_events_per_lesson": {
+  "5f32c13a81e34448b102daf318992904": 1,
+  "fca00dbb0e684ecda35b77a7669924b2": 1,
+  "2d077668371b416baafdf5b1a3eb0a68": 1,
+  "8c8183fa429e4b688f7f79729710406d": 1
+ },
+ "kinds": {
+  "5f32c13a81e34448b102daf318992904": [
+   "written",
+   "confide",
+   "confide",
+   "rot_drop",
+   "confide"
+  ],
+  "fca00dbb0e684ecda35b77a7669924b2": [
+   "written",
+   "confide",
+   "confide",
+   "rot_drop",
+   "confide"
+  ],
+  "2d077668371b416baafdf5b1a3eb0a68": [
+   "written",
+   "confide",
+   "confide"
+  ],
+  "8c8183fa429e4b688f7f79729710406d": [
+   "written",
+   "confide"
+  ]
+ }
+}
+[wire-probe] PROBE VERDICT wire-complete-4-of-4

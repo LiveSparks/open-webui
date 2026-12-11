@@ -1,0 +1,2 @@
+--- trunk /health after boot: {"status":true}
+--- trunk sidecar lines: 0 (none, boot.log captured)

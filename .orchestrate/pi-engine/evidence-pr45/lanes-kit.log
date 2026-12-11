@@ -1,0 +1,17 @@
+No entry for terminal type "xterm-kitty";
+using dumb terminal settings.
+........                                                                 [100%]
+============================= slowest 12 durations =============================
+26.87s setup    e2e/chat/agent_composer.py::test_a_send_during_a_running_turn_queues_as_a_steer_note_and_lands
+17.32s call     e2e/chat/agent_composer.py::test_two_steering_sends_show_the_counter_and_both_land
+14.69s call     e2e/chat/agent_composer.py::test_the_child_chat_carries_the_takeover_banner_and_stores_the_pick
+14.46s call     e2e/chat/agent_composer.py::test_the_terminal_selection_restores_and_the_sidebar_order_holds
+12.94s call     e2e/chat/agent_composer.py::test_a_foreground_delegation_streams_the_console_card
+11.01s call     e2e/chat/agent_composer.py::test_the_running_card_groups_rows_with_pills_and_clicks_through
+10.10s call     e2e/chat/agent_composer.py::test_a_send_during_a_running_turn_queues_as_a_steer_note_and_lands
+8.57s call     e2e/chat/agent_composer.py::test_the_effort_control_is_a_dropdown_on_the_chat_and_settings_surfaces
+7.28s call     e2e/chat/agent_composer.py::test_the_effort_control_is_a_dropdown_in_the_admin_interface
+0.52s teardown e2e/chat/agent_composer.py::test_the_terminal_selection_restores_and_the_sidebar_order_holds
+0.05s setup    e2e/chat/agent_composer.py::test_two_steering_sends_show_the_counter_and_both_land
+0.05s setup    e2e/chat/agent_composer.py::test_the_child_chat_carries_the_takeover_banner_and_stores_the_pick
+8 passed in 124.17s (0:02:04)

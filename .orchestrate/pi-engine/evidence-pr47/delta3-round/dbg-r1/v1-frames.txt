@@ -1,0 +1,43 @@
+0{"sid":"NqMCtNuMF6bsK5EUAAAA","upgrades":[],"pingTimeout":20000,"pingInterval":25000,"maxPayload":16777216}
+-
+40{"sid":"dukYj3hmcn-VCXADAAAB"}
+-
+42["events",{"chat_id":"d847f1ec-3d3a-4c31-b60f-4325c66d820c","shared":true,"data":{"type":"chat:presence","data":{"users":[{"id":"549938c7-2244-4ebe-b736-7c93827ca5eb","name":"DbgLearner"}]}}}]
+-
+430[true]
+-
+42["events",{"chat_id":"d847f1ec-3d3a-4c31-b60f-4325c66d820c","data":{"type":"chat:list","data":{"chat_id":"d847f1ec-3d3a-4c31-b60f-4325c66d820c","last_read_at":1793613954,"folder_unread_counts":{}}}}]
+-
+42["events",{"chat_id":"d847f1ec-3d3a-4c31-b60f-4325c66d820c","message_id":"474c8790-25b2-4023-bba4-ea9b56d08276","user_id":"549938c7-2244-4ebe-b736-7c93827ca5eb","shared":true,"data":{"type":"chat:messages","data":{"messages":{"eecd1242-7d91-4e40-90e0-de9d9995dc21":{"id":"eecd1242-7d91-4e40-90e0-de9d9995dc21","parentId":null,"childrenIds":["474c8790-25b2-4023-bba4-ea9b56d08276"],"role":"user","content":"wrong flag order when deploying, topic lesson-topic-dbgmain, bearer sk-faketest12345678","models":["agent-self-learning.test"],"timestamp":1793613955,"user_id":"549938c7-2244-4ebe-b736-7c93827ca5eb","user":{"id":"549938c7-2244-4ebe-b736-7c93827ca5eb","name":"DbgLearner"}},"474c8790-25b2-4023-bba4-ea9b56d08276":{"id":"474c8790-25b2-4023-bba4-ea9b56d08276","parentId":"eecd1242-7d91-4e40-90e0-de9d9995dc21","childrenIds":[],"role":"assistant","content":"","done":false,"model":"agent-self-learning.test","modelIdx":null,"timestamp":1793613955,"user_id":"549938c7-2244-4ebe-b736-7c93827ca5eb"}},"currentId":"474c8790-25b2-4023-bba4-ea9b56d08276"}}}]
+-
+42["events",{"chat_id":"d847f1ec-3d3a-4c31-b60f-4325c66d820c","message_id":"eecd1242-7d91-4e40-90e0-de9d9995dc21","data":{"type":"chat:list","data":{"chat_id":"d847f1ec-3d3a-4c31-b60f-4325c66d820c","folder_id":null}}}]
+-
+42["events",{"chat_id":"d847f1ec-3d3a-4c31-b60f-4325c66d820c","message_id":"474c8790-25b2-4023-bba4-ea9b56d08276","data":{"type":"chat:active","data":{"active":true,"folder_id":null}}}]
+-
+42["events",{"chat_id":"d847f1ec-3d3a-4c31-b60f-4325c66d820c","message_id":"474c8790-25b2-4023-bba4-ea9b56d08276","user_id":"549938c7-2244-4ebe-b736-7c93827ca5eb","shared":true,"data":{"type":"chat:active","data":{"active":true,"folder_id":null}}}]
+-
+42["events",{"chat_id":"d847f1ec-3d3a-4c31-b60f-4325c66d820c","message_id":"474c8790-25b2-4023-bba4-ea9b56d08276","data":{"type":"chat:completion","data":{"output":[{"type":"message","status":"in_progress","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when d"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"d847f1ec-3d3a-4c31-b60f-4325c66d820c","message_id":"474c8790-25b2-4023-bba4-ea9b56d08276","user_id":"549938c7-2244-4ebe-b736-7c93827ca5eb","shared":true,"data":{"type":"chat:completion","data":{"output":[{"type":"message","status":"in_progress","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when d"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"d847f1ec-3d3a-4c31-b60f-4325c66d820c","message_id":"474c8790-25b2-4023-bba4-ea9b56d08276","data":{"type":"chat:completion","data":{"output":[{"type":"message","status":"in_progress","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when deploying, topic lesson-topic-dbgmain, bearer sk-faketest12345678"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"d847f1ec-3d3a-4c31-b60f-4325c66d820c","message_id":"474c8790-25b2-4023-bba4-ea9b56d08276","user_id":"549938c7-2244-4ebe-b736-7c93827ca5eb","shared":true,"data":{"type":"chat:completion","data":{"output":[{"type":"message","status":"in_progress","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when deploying, topic lesson-topic-dbgmain, bearer sk-faketest12345678"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"d847f1ec-3d3a-4c31-b60f-4325c66d820c","message_id":"474c8790-25b2-4023-bba4-ea9b56d08276","data":{"type":"chat:list","data":{"chat_id":"d847f1ec-3d3a-4c31-b60f-4325c66d820c","folder_id":null}}}]
+-
+42["events",{"chat_id":"d847f1ec-3d3a-4c31-b60f-4325c66d820c","message_id":"474c8790-25b2-4023-bba4-ea9b56d08276","data":{"type":"chat:completion","data":{"done":true,"output":[{"type":"message","status":"completed","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when deploying, topic lesson-topic-dbgmain, bearer sk-faketest12345678"}],"id":"msg-0"}],"title":"warm the dbg chat","usage":{"input_tokens":0,"output_tokens":0,"total_tokens":0}}}}]
+-
+42["events",{"chat_id":"d847f1ec-3d3a-4c31-b60f-4325c66d820c","message_id":"474c8790-25b2-4023-bba4-ea9b56d08276","user_id":"549938c7-2244-4ebe-b736-7c93827ca5eb","shared":true,"data":{"type":"chat:completion","data":{"done":true,"usage":{"input_tokens":0,"output_tokens":0,"total_tokens":0},"output":[{"type":"message","status":"completed","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when deploying, topic lesson-topic-dbgmain, bearer sk-faketest12345678"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"d847f1ec-3d3a-4c31-b60f-4325c66d820c","message_id":"474c8790-25b2-4023-bba4-ea9b56d08276","data":{"type":"chat:active","data":{"active":false,"folder_id":null}}}]
+-
+42["events",{"chat_id":"d847f1ec-3d3a-4c31-b60f-4325c66d820c","message_id":"474c8790-25b2-4023-bba4-ea9b56d08276","user_id":"549938c7-2244-4ebe-b736-7c93827ca5eb","shared":true,"data":{"type":"chat:active","data":{"active":false,"folder_id":null}}}]
+-
+42["events",{"chat_id":"d847f1ec-3d3a-4c31-b60f-4325c66d820c","data":{"type":"chat:list","data":{"chat_id":"d847f1ec-3d3a-4c31-b60f-4325c66d820c","last_read_at":1793613955,"folder_unread_counts":{}}}}]
+-
+42["events",{"chat_id":"d847f1ec-3d3a-4c31-b60f-4325c66d820c","message_id":"474c8790-25b2-4023-bba4-ea9b56d08276","data":{"type":"status","data":{"action":"lesson_saved","description":"Lesson saved: Deploy flag ordering on lesson-topic-dbgmain","lessonId":"5acf4f2b7dce4fbaa7b9334cbb84d8f9","done":true}}}]
+-
+42["events",{"chat_id":"d847f1ec-3d3a-4c31-b60f-4325c66d820c","message_id":"474c8790-25b2-4023-bba4-ea9b56d08276","user_id":"549938c7-2244-4ebe-b736-7c93827ca5eb","shared":true,"data":{"type":"status","data":{"action":"lesson_saved","description":"Lesson saved: Deploy flag ordering on lesson-topic-dbgmain","lessonId":"5acf4f2b7dce4fbaa7b9334cbb84d8f9","done":true}}}]
+-
+2

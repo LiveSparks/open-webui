@@ -1,0 +1,130 @@
+[
+ {
+  "chat_id": "e13fb09b-39d3-425a-b03c-dbbfa974fe13",
+  "message_id": "a1fbf30c-76c3-49fc-ab10-bdab692916b6",
+  "data": {
+   "type": "chat:list",
+   "data": {
+    "chat_id": "e13fb09b-39d3-425a-b03c-dbbfa974fe13",
+    "folder_id": null
+   }
+  }
+ },
+ {
+  "chat_id": "e13fb09b-39d3-425a-b03c-dbbfa974fe13",
+  "message_id": "b8ef5321-ffa0-4d25-a7b2-f8b2671246b2",
+  "data": {
+   "type": "chat:active",
+   "data": {
+    "active": true,
+    "folder_id": null
+   }
+  }
+ },
+ {
+  "chat_id": "e13fb09b-39d3-425a-b03c-dbbfa974fe13",
+  "message_id": "b8ef5321-ffa0-4d25-a7b2-f8b2671246b2",
+  "data": {
+   "type": "chat:title",
+   "data": "deploy the docs site today"
+  }
+ },
+ {
+  "chat_id": "e13fb09b-39d3-425a-b03c-dbbfa974fe13",
+  "message_id": "b8ef5321-ffa0-4d25-a7b2-f8b2671246b2",
+  "data": {
+   "type": "chat:completion",
+   "data": {
+    "output": [
+     {
+      "type": "message",
+      "status": "in_progress",
+      "role": "assistant",
+      "content": [
+       {
+        "type": "text",
+        "text": "echoed: <lesson_hints source=\"agent-lessons\" count=\"1\">\n- [14562a1e\u00b7confidence 0.55] "
+       }
+      ],
+      "id": "msg-0"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "chat_id": "e13fb09b-39d3-425a-b03c-dbbfa974fe13",
+  "message_id": "b8ef5321-ffa0-4d25-a7b2-f8b2671246b2",
+  "data": {
+   "type": "chat:completion",
+   "data": {
+    "output": [
+     {
+      "type": "message",
+      "status": "in_progress",
+      "role": "assistant",
+      "content": [
+       {
+        "type": "text",
+        "text": "echoed: <lesson_hints source=\"agent-lessons\" count=\"1\">\n- [14562a1e\u00b7confidence 0.55] WHEN deploying the wrong way for lesson-topic-main THEN put the retry flag after the deploy flag when shipping lesson-topic-main\n</lesson_hints>\n\ndeploy the docs site today"
+       }
+      ],
+      "id": "msg-0"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "chat_id": "e13fb09b-39d3-425a-b03c-dbbfa974fe13",
+  "message_id": "b8ef5321-ffa0-4d25-a7b2-f8b2671246b2",
+  "data": {
+   "type": "chat:list",
+   "data": {
+    "chat_id": "e13fb09b-39d3-425a-b03c-dbbfa974fe13",
+    "folder_id": null
+   }
+  }
+ },
+ {
+  "chat_id": "e13fb09b-39d3-425a-b03c-dbbfa974fe13",
+  "message_id": "b8ef5321-ffa0-4d25-a7b2-f8b2671246b2",
+  "data": {
+   "type": "chat:completion",
+   "data": {
+    "done": true,
+    "output": [
+     {
+      "type": "message",
+      "status": "completed",
+      "role": "assistant",
+      "content": [
+       {
+        "type": "text",
+        "text": "echoed: <lesson_hints source=\"agent-lessons\" count=\"1\">\n- [14562a1e\u00b7confidence 0.55] WHEN deploying the wrong way for lesson-topic-main THEN put the retry flag after the deploy flag when shipping lesson-topic-main\n</lesson_hints>\n\ndeploy the docs site today"
+       }
+      ],
+      "id": "msg-0"
+     }
+    ],
+    "title": "deploy the docs site today",
+    "usage": {
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "total_tokens": 0
+    }
+   }
+  }
+ },
+ {
+  "chat_id": "e13fb09b-39d3-425a-b03c-dbbfa974fe13",
+  "message_id": "b8ef5321-ffa0-4d25-a7b2-f8b2671246b2",
+  "data": {
+   "type": "chat:active",
+   "data": {
+    "active": false,
+    "folder_id": null
+   }
+  }
+ }
+]

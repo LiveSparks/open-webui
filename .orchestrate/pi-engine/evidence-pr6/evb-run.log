@@ -1,0 +1,338 @@
+No entry for terminal type "xterm-kitty";
+using dumb terminal settings.
+============================= test session starts ==============================
+platform linux -- Python 3.12.15, pytest-8.4.2, pluggy-1.6.0 -- /tmp/open-webui-tests/.venv/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.12.15', 'Platform': 'Linux-6.17.2-1-pve-x86_64-with-glibc2.41', 'Packages': {'pytest': '8.4.2', 'pluggy': '1.6.0'}, 'Plugins': {'platformdirs': '4.13.7', 'langsmith': '0.14.14', 'anyio': '4.15.1', 'asyncio': '1.4.0', 'base-url': '2.1.0', 'metadata': '3.1.1', 'allure-pytest': '2.16.0', 'split': '0.11.0', 'html': '4.2.0', 'playwright': '0.9.0'}, 'JAVA_HOME': '/usr/lib/jvm/java-21-openjdk-amd64', 'Base URL': ''}
+rootdir: /tmp/pr6-parity-handoff
+configfile: pyproject.toml
+plugins: platformdirs-4.13.7, langsmith-0.14.14, anyio-4.15.1, asyncio-1.4.0, base-url-2.1.0, metadata-3.1.1, allure-pytest-2.16.0, split-0.11.0, html-4.2.0, playwright-0.9.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 12 items
+
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py::test_scripted_chat_streams_envelope_output_items_and_persists ERROR [  8%]
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py::test_stop_flushes_a_done_frame_with_partial_content ERROR [ 16%]
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py::test_default_full_runs_the_tool_silently_with_no_card ERROR [ 25%]
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py::test_tool_call_gates_on_the_approval_card_and_the_approve_verdict_resumes ERROR [ 33%]
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py::test_the_deny_verdict_reaches_the_sidecar_and_lands_a_rejected_card ERROR [ 41%]
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py::test_send_during_generation_steers_instead_of_interrupting ERROR [ 50%]
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py::test_edit_resend_forks_the_session ERROR [ 58%]
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py::test_tasks_keep_their_python_path_and_the_session_its_history ERROR [ 66%]
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py::test_the_bridge_refuses_an_empty_chat_id_with_a_clean_400 ERROR [ 75%]
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py::test_dead_provider_lands_as_chat_message_error_with_a_done_state ERROR [ 83%]
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py::test_steer_meeting_run_end_falls_through_to_a_new_turn FAILED [ 91%]
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py::test_steer_409_with_the_session_running_again_retries_once FAILED [100%]
+
+==================================== ERRORS ====================================
+_ ERROR at setup of test_scripted_chat_streams_envelope_output_items_and_persists _
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py:168: in agent_model
+    return _publish_agent_loop_model(client)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py:146: in _publish_agent_loop_model
+    assert any(model["id"] == AGENT_MODEL_ID for model in models), (
+E   AssertionError: agent-loop.test missing from the refreshed registry: []
+E   assert False
+E    +  where False = any(<generator object _publish_agent_loop_model.<locals>.<genexpr> at 0x7f9cb4d4d7d0>)
+---------------------------- Captured stdout setup -----------------------------
+
+added 262 packages, and audited 263 packages in 3s
+
+58 packages are looking for funding
+  run `npm fund` for details
+
+4 vulnerabilities (2 moderate, 1 high, 1 critical)
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+
+> open-webui-agent-sidecar@0.1.0 build
+> tsc -p tsconfig.build.json
+
+sidecar: http://127.0.0.1:8942 (fake on 18942)
+sessions: /tmp/agent_event_bridge-lane/agent_sessions  logs: /tmp/agent_event_bridge-lane/{sidecar,fake}.log
+---------------------------- Captured stderr setup -----------------------------
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+npm warn deprecated eslint@9.39.2: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+____ ERROR at setup of test_stop_flushes_a_done_frame_with_partial_content _____
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py:168: in agent_model
+    return _publish_agent_loop_model(client)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py:146: in _publish_agent_loop_model
+    assert any(model["id"] == AGENT_MODEL_ID for model in models), (
+E   AssertionError: agent-loop.test missing from the refreshed registry: []
+E   assert False
+E    +  where False = any(<generator object _publish_agent_loop_model.<locals>.<genexpr> at 0x7f9cb4d4c1e0>)
+___ ERROR at setup of test_default_full_runs_the_tool_silently_with_no_card ____
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py:168: in agent_model
+    return _publish_agent_loop_model(client)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py:146: in _publish_agent_loop_model
+    assert any(model["id"] == AGENT_MODEL_ID for model in models), (
+E   AssertionError: agent-loop.test missing from the refreshed registry: []
+E   assert False
+E    +  where False = any(<generator object _publish_agent_loop_model.<locals>.<genexpr> at 0x7f9cb4d4e740>)
+_ ERROR at setup of test_tool_call_gates_on_the_approval_card_and_the_approve_verdict_resumes _
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py:105: in ask_instance
+    return instance_with(
+../pr6-parity-handoff/harness/fixtures.py:184: in factory
+    booted[key] = stack.enter_context(launched)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/root/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/contextlib.py:526: in enter_context
+    result = _enter(cm)
+             ^^^^^^^^^^
+/root/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+../pr6-parity-handoff/harness/fixtures.py:67: in _launch_published
+    for launched in launch(upstream, {**QUIET_TASKS, **env}):
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../pr6-parity-handoff/harness/instance.py:261: in launch
+    start()
+../pr6-parity-handoff/harness/instance.py:257: in start
+    _wait_for_health(process, base_url, log_path)
+../pr6-parity-handoff/harness/instance.py:342: in _wait_for_health
+    pytest.fail(f"backend did not become healthy within 300s:\n{tail}")
+E   Failed: backend did not become healthy within 300s:
+E   INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+E   INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+E   INFO  [alembic.runtime.migration] Running upgrade  -> 7e5b5dc7342b
+E   INFO  [alembic.runtime.migration] Running upgrade 7e5b5dc7342b -> ca81bd47c050, Add config table.
+E   INFO  [alembic.runtime.migration] Running upgrade ca81bd47c050 -> c0fbf31ca0db, Update file table
+E   INFO  [alembic.runtime.migration] Running upgrade c0fbf31ca0db -> 6a39f3d8e55c, Add knowledge table
+E   Creating knowledge table
+E   Migrating data from document table to knowledge table
+E   INFO  [alembic.runtime.migration] Running upgrade 6a39f3d8e55c -> 242a2047eae0, Update chat table
+E   Converting 'chat' column to JSON
+E   Renaming 'chat' column to 'old_chat'
+E   Adding new 'chat' column of type JSON
+E   Dropping 'old_chat' column
+E   INFO  [alembic.runtime.migration] Running upgrade 242a2047eae0 -> 1af9b942657b, Migrate tags
+E   INFO  [alembic.runtime.migration] Running upgrade 1af9b942657b -> 3ab32c4b8f59, Update tags
+E   Primary Key: {'constrained_columns': ['id'], 'name': None}
+E   Unique Constraints: [{'name': 'uq_id_user_id', 'column_names': ['id', 'user_id']}]
+E   Indexes: []
+E   Creating new primary key with 'id' and 'user_id'.
+E   Dropping unique constraint: uq_id_user_id
+E   /root/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/contextlib.py:144: SAWarning: Table '_alembic_tmp_tag' specifies columns 'id' as primary_key=True, not matching locally specified columns 'id', 'user_id'; setting the current primary key columns to 'id', 'user_id'. This warning may become an exception in a future release
+E     next(self.gen)
+E   INFO  [alembic.runtime.migration] Running upgrade 3ab32c4b8f59 -> c69f45358db4, Add folder table
+E   INFO  [alembic.runtime.migration] Running upgrade c69f45358db4 -> c29facfe716b, Update file table path
+E   INFO  [alembic.runtime.migration] Running upgrade c29facfe716b -> af906e964978, Add feedback table
+E   INFO  [alembic.runtime.migration] Running upgrade af906e964978 -> 4ace53fd72c8, Update folder table and change DateTime to BigInteger for timestamp fields
+E   INFO  [alembic.runtime.migration] Running upgrade 4ace53fd72c8 -> 922e7a387820, Add group table
+E   INFO  [alembic.runtime.migration] Running upgrade 922e7a387820 -> 57c599a3cb57, Add channel table
+E   INFO  [alembic.runtime.migration] Running upgrade 57c599a3cb57 -> 7826ab40b532, Update file table
+E   INFO  [alembic.runtime.migration] Running upgrade 7826ab40b532 -> 3781e22d8b01, Update message & channel tables
+E   INFO  [alembic.runtime.migration] Running upgrade 3781e22d8b01 -> 9f0c9cd09105, Add note table
+E   INFO  [alembic.runtime.migration] Running upgrade 9f0c9cd09105 -> d31026856c01, Update folder table data
+E   INFO  [alembic.runtime.migration] Running upgrade d31026856c01 -> 018012973d35, Add indexes
+E   INFO  [alembic.runtime.migration] Running upgrade 018012973d35 -> 3af16a1c9fb6, update user table
+E   INFO  [alembic.runtime.migration] Running upgrade 3af16a1c9fb6 -> 38d63c18f30f, Add oauth_session table
+E   INFO  [alembic.runtime.migration] Running upgrade 38d63c18f30f -> a5c220713937, Add reply_to_id column to message
+E   INFO  [alembic.runtime.migration] Running upgrade a5c220713937 -> 37f288994c47, add_group_member_table
+E   []
+E   INFO  [alembic.runtime.migration] Running upgrade 37f288994c47 -> 2f1211949ecc, Update messages and channel member table
+E   INFO  [alembic.runtime.migration] Running upgrade 2f1211949ecc -> b10670c03dd5, Update user table
+_ ERROR at setup of test_the_deny_verdict_reaches_the_sidecar_and_lands_a_rejected_card _
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py:105: in ask_instance
+    return instance_with(
+../pr6-parity-handoff/harness/fixtures.py:184: in factory
+    booted[key] = stack.enter_context(launched)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/root/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/contextlib.py:526: in enter_context
+    result = _enter(cm)
+             ^^^^^^^^^^
+/root/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+../pr6-parity-handoff/harness/fixtures.py:67: in _launch_published
+    for launched in launch(upstream, {**QUIET_TASKS, **env}):
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../pr6-parity-handoff/harness/instance.py:261: in launch
+    start()
+../pr6-parity-handoff/harness/instance.py:257: in start
+    _wait_for_health(process, base_url, log_path)
+../pr6-parity-handoff/harness/instance.py:342: in _wait_for_health
+    pytest.fail(f"backend did not become healthy within 300s:\n{tail}")
+E   Failed: backend did not become healthy within 300s:
+E   INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+E   INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+E   INFO  [alembic.runtime.migration] Running upgrade  -> 7e5b5dc7342b
+E   INFO  [alembic.runtime.migration] Running upgrade 7e5b5dc7342b -> ca81bd47c050, Add config table.
+E   INFO  [alembic.runtime.migration] Running upgrade ca81bd47c050 -> c0fbf31ca0db, Update file table
+E   INFO  [alembic.runtime.migration] Running upgrade c0fbf31ca0db -> 6a39f3d8e55c, Add knowledge table
+E   Creating knowledge table
+E   Migrating data from document table to knowledge table
+E   INFO  [alembic.runtime.migration] Running upgrade 6a39f3d8e55c -> 242a2047eae0, Update chat table
+E   Converting 'chat' column to JSON
+E   Renaming 'chat' column to 'old_chat'
+E   Adding new 'chat' column of type JSON
+E   Dropping 'old_chat' column
+E   INFO  [alembic.runtime.migration] Running upgrade 242a2047eae0 -> 1af9b942657b, Migrate tags
+E   INFO  [alembic.runtime.migration] Running upgrade 1af9b942657b -> 3ab32c4b8f59, Update tags
+E   Primary Key: {'constrained_columns': ['id'], 'name': None}
+E   Unique Constraints: [{'name': 'uq_id_user_id', 'column_names': ['id', 'user_id']}]
+E   Indexes: []
+E   Creating new primary key with 'id' and 'user_id'.
+E   Dropping unique constraint: uq_id_user_id
+E   /root/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/contextlib.py:144: SAWarning: Table '_alembic_tmp_tag' specifies columns 'id' as primary_key=True, not matching locally specified columns 'id', 'user_id'; setting the current primary key columns to 'id', 'user_id'. This warning may become an exception in a future release
+E     next(self.gen)
+E   INFO  [alembic.runtime.migration] Running upgrade 3ab32c4b8f59 -> c69f45358db4, Add folder table
+E   INFO  [alembic.runtime.migration] Running upgrade c69f45358db4 -> c29facfe716b, Update file table path
+E   INFO  [alembic.runtime.migration] Running upgrade c29facfe716b -> af906e964978, Add feedback table
+E   INFO  [alembic.runtime.migration] Running upgrade af906e964978 -> 4ace53fd72c8, Update folder table and change DateTime to BigInteger for timestamp fields
+E   INFO  [alembic.runtime.migration] Running upgrade 4ace53fd72c8 -> 922e7a387820, Add group table
+E   INFO  [alembic.runtime.migration] Running upgrade 922e7a387820 -> 57c599a3cb57, Add channel table
+E   INFO  [alembic.runtime.migration] Running upgrade 57c599a3cb57 -> 7826ab40b532, Update file table
+E   INFO  [alembic.runtime.migration] Running upgrade 7826ab40b532 -> 3781e22d8b01, Update message & channel tables
+E   INFO  [alembic.runtime.migration] Running upgrade 3781e22d8b01 -> 9f0c9cd09105, Add note table
+E   INFO  [alembic.runtime.migration] Running upgrade 9f0c9cd09105 -> d31026856c01, Update folder table data
+E   INFO  [alembic.runtime.migration] Running upgrade d31026856c01 -> 018012973d35, Add indexes
+E   INFO  [alembic.runtime.migration] Running upgrade 018012973d35 -> 3af16a1c9fb6, update user table
+E   INFO  [alembic.runtime.migration] Running upgrade 3af16a1c9fb6 -> 38d63c18f30f, Add oauth_session table
+E   INFO  [alembic.runtime.migration] Running upgrade 38d63c18f30f -> a5c220713937, Add reply_to_id column to message
+E   INFO  [alembic.runtime.migration] Running upgrade a5c220713937 -> 37f288994c47, add_group_member_table
+E   []
+E   INFO  [alembic.runtime.migration] Running upgrade 37f288994c47 -> 2f1211949ecc, Update messages and channel member table
+E   INFO  [alembic.runtime.migration] Running upgrade 2f1211949ecc -> b10670c03dd5, Update user table
+_ ERROR at setup of test_send_during_generation_steers_instead_of_interrupting _
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py:168: in agent_model
+    return _publish_agent_loop_model(client)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py:146: in _publish_agent_loop_model
+    assert any(model["id"] == AGENT_MODEL_ID for model in models), (
+E   AssertionError: agent-loop.test missing from the refreshed registry: []
+E   assert False
+E    +  where False = any(<generator object _publish_agent_loop_model.<locals>.<genexpr> at 0x7f9cb4b502b0>)
+_____________ ERROR at setup of test_edit_resend_forks_the_session _____________
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py:168: in agent_model
+    return _publish_agent_loop_model(client)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py:146: in _publish_agent_loop_model
+    assert any(model["id"] == AGENT_MODEL_ID for model in models), (
+E   AssertionError: agent-loop.test missing from the refreshed registry: []
+E   assert False
+E    +  where False = any(<generator object _publish_agent_loop_model.<locals>.<genexpr> at 0x7f9cb4d4fc60>)
+_ ERROR at setup of test_tasks_keep_their_python_path_and_the_session_its_history _
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py:412: in tasks_instance
+    return instance_with(
+../pr6-parity-handoff/harness/fixtures.py:184: in factory
+    booted[key] = stack.enter_context(launched)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/root/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/contextlib.py:526: in enter_context
+    result = _enter(cm)
+             ^^^^^^^^^^
+/root/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+../pr6-parity-handoff/harness/fixtures.py:67: in _launch_published
+    for launched in launch(upstream, {**QUIET_TASKS, **env}):
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../pr6-parity-handoff/harness/instance.py:261: in launch
+    start()
+../pr6-parity-handoff/harness/instance.py:257: in start
+    _wait_for_health(process, base_url, log_path)
+../pr6-parity-handoff/harness/instance.py:342: in _wait_for_health
+    pytest.fail(f"backend did not become healthy within 300s:\n{tail}")
+E   Failed: backend did not become healthy within 300s:
+_ ERROR at setup of test_the_bridge_refuses_an_empty_chat_id_with_a_clean_400 __
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py:168: in agent_model
+    return _publish_agent_loop_model(client)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py:146: in _publish_agent_loop_model
+    assert any(model["id"] == AGENT_MODEL_ID for model in models), (
+E   AssertionError: agent-loop.test missing from the refreshed registry: []
+E   assert False
+E    +  where False = any(<generator object _publish_agent_loop_model.<locals>.<genexpr> at 0x7f9cb427c6c0>)
+_ ERROR at setup of test_dead_provider_lands_as_chat_message_error_with_a_done_state _
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py:168: in agent_model
+    return _publish_agent_loop_model(client)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py:146: in _publish_agent_loop_model
+    assert any(model["id"] == AGENT_MODEL_ID for model in models), (
+E   AssertionError: agent-loop.test missing from the refreshed registry: []
+E   assert False
+E    +  where False = any(<generator object _publish_agent_loop_model.<locals>.<genexpr> at 0x7f9cb41f82b0>)
+=================================== FAILURES ===================================
+____________ test_steer_meeting_run_end_falls_through_to_a_new_turn ____________
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py:565: in test_steer_meeting_run_end_falls_through_to_a_new_turn
+    from open_webui.routers import agent as agent_bridge
+../pr6-work/backend/open_webui/routers/agent.py:42: in <module>
+    from open_webui.models.chats import Chats
+../pr6-work/backend/open_webui/models/chats.py:14: in <module>
+    from open_webui.env import ENABLE_ADMIN_CHAT_ACCESS
+../pr6-work/backend/open_webui/env.py:787: in <module>
+    raise SystemExit(
+E   SystemExit: WEBUI_SECRET_KEY is not set. It is a hard requirement when authentication is enabled.
+E   The supported start methods set or auto-generate it for you: use start.sh (Linux/macOS), start_windows.bat (Windows), or `open-webui serve`.
+E   If you start the backend another way (e.g. invoking uvicorn directly, which is unsupported), you must set WEBUI_SECRET_KEY yourself to a long random value.
+E   See https://docs.openwebui.com/reference/env-configuration#webui_secret_key
+__________ test_steer_409_with_the_session_running_again_retries_once __________
+../pr6-parity-handoff/integration/chat/agent_event_bridge.py:615: in test_steer_409_with_the_session_running_again_retries_once
+    from open_webui.routers import agent as agent_bridge
+../pr6-work/backend/open_webui/routers/agent.py:42: in <module>
+    from open_webui.models.chats import Chats
+../pr6-work/backend/open_webui/models/chats.py:14: in <module>
+    from open_webui.env import ENABLE_ADMIN_CHAT_ACCESS
+../pr6-work/backend/open_webui/env.py:787: in <module>
+    raise SystemExit(
+E   SystemExit: WEBUI_SECRET_KEY is not set. It is a hard requirement when authentication is enabled.
+E   The supported start methods set or auto-generate it for you: use start.sh (Linux/macOS), start_windows.bat (Windows), or `open-webui serve`.
+E   If you start the backend another way (e.g. invoking uvicorn directly, which is unsupported), you must set WEBUI_SECRET_KEY yourself to a long random value.
+E   See https://docs.openwebui.com/reference/env-configuration#webui_secret_key
+=============================== warnings summary ===============================
+integration/chat/agent_event_bridge.py::test_tool_call_gates_on_the_approval_card_and_the_approve_verdict_resumes
+  /tmp/pr6-parity-handoff/harness/preload.py:169: UserWarning: instances start the plain way: no plain thread count known for /tmp/open-webui-tests/.venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-f48b354e.so
+  Traceback (most recent call last):
+    File "<string>", line 4, in <module>
+  ModuleNotFoundError: No module named 'threadpoolctl'
+  disabled: no plain thread count known for /tmp/open-webui-tests/.venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-f48b354e.so
+  
+    warnings.warn(f"instances start the plain way: {self._state['disabled']}\n{log}")
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== SKEPTIC VERIFICATION REQUIRED =========================
+These failures are HYPOTHESES, not verdicts. Each is a regression guard and may be a
+FALSE POSITIVE. Before reporting ANY of them as a real bug, run the skeptic pass below.
+Default to doubt: assume the issue is already handled until you prove otherwise.
+
+A failure is NOT a real bug if any of these hold — check them:
+  - Layer-handled: the test exercises the behavior through a shortcut production never
+    uses (e.g. it calls a function directly, but production routes through a wrapper that
+    coerces/validates/guards the input first). Trace the REAL call path and list every
+    layer between the entrypoint and the asserted code (wrappers, middleware, schema /
+    pydantic validation, decorators, coercion).
+  - Already fixed: a recent commit addresses it (git log / blame / grep the touched code).
+  - Test artifact: direct-call bypass, cross-test state pollution, or a missing
+    service / instance / env (not a code bug).
+  - Stale assumption: the source moved or was renamed and the test's premise no longer holds.
+
+For EACH failure, produce a verdict WITH evidence:
+  real            -> reproduced THROUGH the real production path  (file:line of the repro)
+  already-handled -> the layer or commit that handles it          (file:line / commit sha)
+  test-artifact   -> why the test's path is unreachable / what service or env it needs
+
+Report ONLY the 'real' survivors as bugs; annotate the rest with their evidence.
+If you cannot reproduce a failure through the real production path, it is NOT real.
+
+Verify each before reporting it as a bug:
+  [ ] integration/chat/agent_event_bridge.py::test_steer_meeting_run_end_falls_through_to_a_new_turn
+  [ ] integration/chat/agent_event_bridge.py::test_steer_409_with_the_session_running_again_retries_once
+  (+ 10 setup error(s): read the boot log before blaming the setup.)
+==================== trace the real path; default to doubt =====================
+=========================== short test summary info ============================
+FAILED ../pr6-parity-handoff/integration/chat/agent_event_bridge.py::test_steer_meeting_run_end_falls_through_to_a_new_turn
+FAILED ../pr6-parity-handoff/integration/chat/agent_event_bridge.py::test_steer_409_with_the_session_running_again_retries_once
+ERROR ../pr6-parity-handoff/integration/chat/agent_event_bridge.py::test_scripted_chat_streams_envelope_output_items_and_persists
+ERROR ../pr6-parity-handoff/integration/chat/agent_event_bridge.py::test_stop_flushes_a_done_frame_with_partial_content
+ERROR ../pr6-parity-handoff/integration/chat/agent_event_bridge.py::test_default_full_runs_the_tool_silently_with_no_card
+ERROR ../pr6-parity-handoff/integration/chat/agent_event_bridge.py::test_tool_call_gates_on_the_approval_card_and_the_approve_verdict_resumes
+ERROR ../pr6-parity-handoff/integration/chat/agent_event_bridge.py::test_the_deny_verdict_reaches_the_sidecar_and_lands_a_rejected_card
+ERROR ../pr6-parity-handoff/integration/chat/agent_event_bridge.py::test_send_during_generation_steers_instead_of_interrupting
+ERROR ../pr6-parity-handoff/integration/chat/agent_event_bridge.py::test_edit_resend_forks_the_session
+ERROR ../pr6-parity-handoff/integration/chat/agent_event_bridge.py::test_tasks_keep_their_python_path_and_the_session_its_history
+ERROR ../pr6-parity-handoff/integration/chat/agent_event_bridge.py::test_the_bridge_refuses_an_empty_chat_id_with_a_clean_400
+ERROR ../pr6-parity-handoff/integration/chat/agent_event_bridge.py::test_dead_provider_lands_as_chat_message_error_with_a_done_state
+======== 2 failed, 1 warning, 10 errors in 107692.69s (1 day, 5:54:52) =========

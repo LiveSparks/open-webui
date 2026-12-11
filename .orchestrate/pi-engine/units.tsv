@@ -1,0 +1,16 @@
+id	track	state	branch	PR	head-sha	brief-path
+PR1	sidecar	MERGED	feat/pi-sidecar	28	c7ba48d634fe05465e04a476bdf486f1bc4f7432	briefs/pr1.md
+PR2	sidecar	MERGED	feat/pi-sidecar-packaging	30	66378f503	briefs/pr2.md
+PR3	bridge	MERGED	feat/agent-event-bridge	31	7bdf76dbdb4796b48665d70b24308b28f469d518	briefs/pr3.md
+FIX32	bridge	MERGED	fix/steer-409	34	05c108d799b36c3fe1b00e9b7899b2f60a89c495	inline brief in coordinator task
+PR4	bridge	MERGED	feat/loopback-tool-bridge	35	3ba43b984	briefs/pr4.md
+PR5	machines	MERGED	feat/agent-machines	36	dd57c1a09	briefs/pr5.md
+PR6	providers	MERGED	feat/agent-providers	37	7b01f189e	briefs/pr6.md
+PR7	code-exec	MERGED	feat/agent-code-interpreter	39	9c2a9490f	briefs/pr7.md
+PR8	prompt-head	MERGED	feat/agent-prompt-head	42	c455dc1df		
+PR9	subagents	MERGED	feat/agent-subagents	38	a5074414e	briefs/pr9.md
+PR10	ui	MERGED	feat/agent-composer-ui	45	b957a668e
+PR11	learning	MERGED	feat/agent-self-learning	47	799ce2b32
+PR12	workspace	MERGED	feat/agent-workspace	44	ebabe8c884
+PR13	direct	MERGED	feat/agent-direct-relay	46	ea716056a
+PR14	deletion	BLOCKED-ON-ALL			briefs/pr14.md

@@ -1,0 +1,15 @@
+{
+ "pr": 43,
+ "head": "5c5cc8a50e219a2b21c5adf04d0bba614cfd779e",
+ "checks": [
+  {
+   "name": "models-flag",
+   "verdict": "PASS"
+  },
+  {
+   "name": "steer-endpoints",
+   "verdict": "PASS"
+  }
+ ],
+ "verdict": "PASS"
+}

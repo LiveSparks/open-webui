@@ -1,0 +1,135 @@
+0{"sid":"BUNdYs0V90c3rwBxAAAA","upgrades":[],"pingTimeout":20000,"pingInterval":25000,"maxPayload":16777216}
+-
+40{"sid":"4aMYl3lO4QVnhB7WAAAB"}
+-
+42["events",{"chat_id":"81665cb3-6815-4b82-8a2e-084d39021419","shared":true,"data":{"type":"chat:presence","data":{"users":[{"id":"1caf6a45-8ac4-4466-9698-59774b021fa8","name":"WireProbe"}]}}}]
+-
+430[true]
+-
+42["events",{"chat_id":"81665cb3-6815-4b82-8a2e-084d39021419","data":{"type":"chat:list","data":{"chat_id":"81665cb3-6815-4b82-8a2e-084d39021419","last_read_at":1793605127,"folder_unread_counts":{}}}}]
+-
+42["events",{"chat_id":"81665cb3-6815-4b82-8a2e-084d39021419","message_id":"6fa66138-fa1e-45cc-88ae-1147ab6f3ca8","user_id":"1caf6a45-8ac4-4466-9698-59774b021fa8","shared":true,"data":{"type":"chat:messages","data":{"messages":{"98e3bdf8-c243-46fb-b8c7-8097606e0df8":{"id":"98e3bdf8-c243-46fb-b8c7-8097606e0df8","parentId":null,"childrenIds":["6fa66138-fa1e-45cc-88ae-1147ab6f3ca8"],"role":"user","content":"wrong flag order when deploying, topic lesson-topic-wireprobe-1, bearer sk-faketest12345678","models":["agent-self-learning.test"],"timestamp":1793605129,"user_id":"1caf6a45-8ac4-4466-9698-59774b021fa8","user":{"id":"1caf6a45-8ac4-4466-9698-59774b021fa8","name":"WireProbe"}},"6fa66138-fa1e-45cc-88ae-1147ab6f3ca8":{"id":"6fa66138-fa1e-45cc-88ae-1147ab6f3ca8","parentId":"98e3bdf8-c243-46fb-b8c7-8097606e0df8","childrenIds":[],"role":"assistant","content":"","done":false,"model":"agent-self-learning.test","modelIdx":null,"timestamp":1793605129,"user_id":"1caf6a45-8ac4-4466-9698-59774b021fa8"}},"currentId":"6fa66138-fa1e-45cc-88ae-1147ab6f3ca8"}}}]
+-
+42["events",{"chat_id":"81665cb3-6815-4b82-8a2e-084d39021419","message_id":"98e3bdf8-c243-46fb-b8c7-8097606e0df8","data":{"type":"chat:list","data":{"chat_id":"81665cb3-6815-4b82-8a2e-084d39021419","folder_id":null}}}]
+-
+42["events",{"chat_id":"81665cb3-6815-4b82-8a2e-084d39021419","message_id":"6fa66138-fa1e-45cc-88ae-1147ab6f3ca8","data":{"type":"chat:active","data":{"active":true,"folder_id":null}}}]
+-
+42["events",{"chat_id":"81665cb3-6815-4b82-8a2e-084d39021419","message_id":"6fa66138-fa1e-45cc-88ae-1147ab6f3ca8","user_id":"1caf6a45-8ac4-4466-9698-59774b021fa8","shared":true,"data":{"type":"chat:active","data":{"active":true,"folder_id":null}}}]
+-
+42["events",{"chat_id":"81665cb3-6815-4b82-8a2e-084d39021419","message_id":"6fa66138-fa1e-45cc-88ae-1147ab6f3ca8","data":{"type":"chat:completion","data":{"output":[{"type":"message","status":"in_progress","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when dep"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"81665cb3-6815-4b82-8a2e-084d39021419","message_id":"6fa66138-fa1e-45cc-88ae-1147ab6f3ca8","user_id":"1caf6a45-8ac4-4466-9698-59774b021fa8","shared":true,"data":{"type":"chat:completion","data":{"output":[{"type":"message","status":"in_progress","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when dep"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"81665cb3-6815-4b82-8a2e-084d39021419","message_id":"6fa66138-fa1e-45cc-88ae-1147ab6f3ca8","data":{"type":"chat:completion","data":{"output":[{"type":"message","status":"in_progress","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when deploying, topic lesson-topic-wireprobe-1, bearer sk-faketest12345678"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"81665cb3-6815-4b82-8a2e-084d39021419","message_id":"6fa66138-fa1e-45cc-88ae-1147ab6f3ca8","user_id":"1caf6a45-8ac4-4466-9698-59774b021fa8","shared":true,"data":{"type":"chat:completion","data":{"output":[{"type":"message","status":"in_progress","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when deploying, topic lesson-topic-wireprobe-1, bearer sk-faketest12345678"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"81665cb3-6815-4b82-8a2e-084d39021419","message_id":"6fa66138-fa1e-45cc-88ae-1147ab6f3ca8","data":{"type":"chat:list","data":{"chat_id":"81665cb3-6815-4b82-8a2e-084d39021419","folder_id":null}}}]
+-
+42["events",{"chat_id":"81665cb3-6815-4b82-8a2e-084d39021419","message_id":"6fa66138-fa1e-45cc-88ae-1147ab6f3ca8","data":{"type":"chat:completion","data":{"done":true,"output":[{"type":"message","status":"completed","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when deploying, topic lesson-topic-wireprobe-1, bearer sk-faketest12345678"}],"id":"msg-0"}],"title":"wire probe warm turn","usage":{"input_tokens":0,"output_tokens":0,"total_tokens":0}}}}]
+-
+42["events",{"chat_id":"81665cb3-6815-4b82-8a2e-084d39021419","message_id":"6fa66138-fa1e-45cc-88ae-1147ab6f3ca8","user_id":"1caf6a45-8ac4-4466-9698-59774b021fa8","shared":true,"data":{"type":"chat:completion","data":{"done":true,"usage":{"input_tokens":0,"output_tokens":0,"total_tokens":0},"output":[{"type":"message","status":"completed","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when deploying, topic lesson-topic-wireprobe-1, bearer sk-faketest12345678"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"81665cb3-6815-4b82-8a2e-084d39021419","message_id":"6fa66138-fa1e-45cc-88ae-1147ab6f3ca8","data":{"type":"chat:active","data":{"active":false,"folder_id":null}}}]
+-
+42["events",{"chat_id":"81665cb3-6815-4b82-8a2e-084d39021419","message_id":"6fa66138-fa1e-45cc-88ae-1147ab6f3ca8","user_id":"1caf6a45-8ac4-4466-9698-59774b021fa8","shared":true,"data":{"type":"chat:active","data":{"active":false,"folder_id":null}}}]
+-
+42["events",{"chat_id":"81665cb3-6815-4b82-8a2e-084d39021419","data":{"type":"chat:list","data":{"chat_id":"81665cb3-6815-4b82-8a2e-084d39021419","last_read_at":1793605129,"folder_unread_counts":{}}}}]
+-
+42["events",{"chat_id":"81665cb3-6815-4b82-8a2e-084d39021419","data":{"type":"chat:lesson:saved","data":{"lessonId":"5f32c13a81e34448b102daf318992904","topic":"deploy-flag-ordering-on-lesson-topic-wireprobe-1"}}}]
+-
+42["events",{"chat_id":"9ec599a6-a7c1-4ef9-bdb5-16ee2306bce5","message_id":"f9e3864e-47c0-4e1b-9c90-7478ff975b94","data":{"type":"chat:list","data":{"chat_id":"9ec599a6-a7c1-4ef9-bdb5-16ee2306bce5","folder_id":null}}}]
+-
+42["events",{"chat_id":"9ec599a6-a7c1-4ef9-bdb5-16ee2306bce5","message_id":"0f7d2374-c0d4-46dd-8ecd-19def30cb637","data":{"type":"chat:active","data":{"active":true,"folder_id":null}}}]
+-
+42["events",{"chat_id":"9ec599a6-a7c1-4ef9-bdb5-16ee2306bce5","message_id":"0f7d2374-c0d4-46dd-8ecd-19def30cb637","data":{"type":"chat:title","data":"wire probe warm turn 2"}}]
+-
+42["events",{"chat_id":"9ec599a6-a7c1-4ef9-bdb5-16ee2306bce5","message_id":"0f7d2374-c0d4-46dd-8ecd-19def30cb637","data":{"type":"chat:completion","data":{"output":[{"type":"message","status":"in_progress","role":"assistant","content":[{"type":"text","text":"echoed: wi"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"9ec599a6-a7c1-4ef9-bdb5-16ee2306bce5","message_id":"0f7d2374-c0d4-46dd-8ecd-19def30cb637","data":{"type":"chat:completion","data":{"output":[{"type":"message","status":"in_progress","role":"assistant","content":[{"type":"text","text":"echoed: wire probe warm turn 2"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"9ec599a6-a7c1-4ef9-bdb5-16ee2306bce5","message_id":"0f7d2374-c0d4-46dd-8ecd-19def30cb637","data":{"type":"chat:list","data":{"chat_id":"9ec599a6-a7c1-4ef9-bdb5-16ee2306bce5","folder_id":null}}}]
+-
+42["events",{"chat_id":"9ec599a6-a7c1-4ef9-bdb5-16ee2306bce5","message_id":"0f7d2374-c0d4-46dd-8ecd-19def30cb637","data":{"type":"chat:completion","data":{"done":true,"output":[{"type":"message","status":"completed","role":"assistant","content":[{"type":"text","text":"echoed: wire probe warm turn 2"}],"id":"msg-0"}],"title":"wire probe warm turn 2","usage":{"input_tokens":0,"output_tokens":0,"total_tokens":0}}}}]
+-
+42["events",{"chat_id":"9ec599a6-a7c1-4ef9-bdb5-16ee2306bce5","message_id":"0f7d2374-c0d4-46dd-8ecd-19def30cb637","data":{"type":"chat:active","data":{"active":false,"folder_id":null}}}]
+-
+42["events",{"chat_id":"9ec599a6-a7c1-4ef9-bdb5-16ee2306bce5","message_id":"9f0b49eb-fdf9-4bdf-8822-ace2bcaebfd1","data":{"type":"chat:list","data":{"chat_id":"9ec599a6-a7c1-4ef9-bdb5-16ee2306bce5","folder_id":null}}}]
+-
+42["events",{"chat_id":"9ec599a6-a7c1-4ef9-bdb5-16ee2306bce5","message_id":"ef12fad4-5194-4b03-a578-9282b67351f1","data":{"type":"chat:active","data":{"active":true,"folder_id":null}}}]
+-
+42["events",{"chat_id":"9ec599a6-a7c1-4ef9-bdb5-16ee2306bce5","message_id":"ef12fad4-5194-4b03-a578-9282b67351f1","data":{"type":"chat:completion","data":{"output":[{"type":"message","status":"in_progress","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when dep"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"9ec599a6-a7c1-4ef9-bdb5-16ee2306bce5","message_id":"ef12fad4-5194-4b03-a578-9282b67351f1","data":{"type":"chat:completion","data":{"output":[{"type":"message","status":"in_progress","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when deploying, topic lesson-topic-wireprobe-2, bearer sk-faketest12345678"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"9ec599a6-a7c1-4ef9-bdb5-16ee2306bce5","message_id":"ef12fad4-5194-4b03-a578-9282b67351f1","data":{"type":"chat:list","data":{"chat_id":"9ec599a6-a7c1-4ef9-bdb5-16ee2306bce5","folder_id":null}}}]
+-
+42["events",{"chat_id":"9ec599a6-a7c1-4ef9-bdb5-16ee2306bce5","message_id":"ef12fad4-5194-4b03-a578-9282b67351f1","data":{"type":"chat:completion","data":{"done":true,"output":[{"type":"message","status":"completed","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when deploying, topic lesson-topic-wireprobe-2, bearer sk-faketest12345678"}],"id":"msg-0"}],"title":"wire probe warm turn 2","usage":{"input_tokens":0,"output_tokens":0,"total_tokens":0}}}}]
+-
+42["events",{"chat_id":"9ec599a6-a7c1-4ef9-bdb5-16ee2306bce5","message_id":"ef12fad4-5194-4b03-a578-9282b67351f1","data":{"type":"chat:active","data":{"active":false,"folder_id":null}}}]
+-
+42["events",{"chat_id":"9ec599a6-a7c1-4ef9-bdb5-16ee2306bce5","data":{"type":"chat:lesson:saved","data":{"lessonId":"fca00dbb0e684ecda35b77a7669924b2","topic":"deploy-flag-ordering-on-lesson-topic-wireprobe-2"}}}]
+-
+42["events",{"chat_id":"30796bd8-a37b-4e51-a5d2-975b1525249b","message_id":"d9fd17c5-0991-4010-97df-60067c8e6c8c","data":{"type":"chat:list","data":{"chat_id":"30796bd8-a37b-4e51-a5d2-975b1525249b","folder_id":null}}}]
+-
+42["events",{"chat_id":"30796bd8-a37b-4e51-a5d2-975b1525249b","message_id":"fcbfde8f-6bdc-4956-9ea5-20b66f70dfa2","data":{"type":"chat:active","data":{"active":true,"folder_id":null}}}]
+-
+42["events",{"chat_id":"30796bd8-a37b-4e51-a5d2-975b1525249b","message_id":"fcbfde8f-6bdc-4956-9ea5-20b66f70dfa2","data":{"type":"chat:title","data":"wire probe warm turn 3"}}]
+-
+42["events",{"chat_id":"30796bd8-a37b-4e51-a5d2-975b1525249b","message_id":"fcbfde8f-6bdc-4956-9ea5-20b66f70dfa2","data":{"type":"chat:completion","data":{"output":[{"type":"message","status":"in_progress","role":"assistant","content":[{"type":"text","text":"echoed: wi"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"30796bd8-a37b-4e51-a5d2-975b1525249b","message_id":"fcbfde8f-6bdc-4956-9ea5-20b66f70dfa2","data":{"type":"chat:completion","data":{"output":[{"type":"message","status":"in_progress","role":"assistant","content":[{"type":"text","text":"echoed: wire probe warm turn 3"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"30796bd8-a37b-4e51-a5d2-975b1525249b","message_id":"fcbfde8f-6bdc-4956-9ea5-20b66f70dfa2","data":{"type":"chat:list","data":{"chat_id":"30796bd8-a37b-4e51-a5d2-975b1525249b","folder_id":null}}}]
+-
+42["events",{"chat_id":"30796bd8-a37b-4e51-a5d2-975b1525249b","message_id":"fcbfde8f-6bdc-4956-9ea5-20b66f70dfa2","data":{"type":"chat:completion","data":{"done":true,"output":[{"type":"message","status":"completed","role":"assistant","content":[{"type":"text","text":"echoed: wire probe warm turn 3"}],"id":"msg-0"}],"title":"wire probe warm turn 3","usage":{"input_tokens":0,"output_tokens":0,"total_tokens":0}}}}]
+-
+42["events",{"chat_id":"30796bd8-a37b-4e51-a5d2-975b1525249b","message_id":"fcbfde8f-6bdc-4956-9ea5-20b66f70dfa2","data":{"type":"chat:active","data":{"active":false,"folder_id":null}}}]
+-
+42["events",{"chat_id":"30796bd8-a37b-4e51-a5d2-975b1525249b","message_id":"24b278a0-6277-4b39-8701-1e1ce5a8f83e","data":{"type":"chat:list","data":{"chat_id":"30796bd8-a37b-4e51-a5d2-975b1525249b","folder_id":null}}}]
+-
+42["events",{"chat_id":"30796bd8-a37b-4e51-a5d2-975b1525249b","message_id":"fc5d86db-4cb4-4e31-9f43-c185c3a7ad61","data":{"type":"chat:active","data":{"active":true,"folder_id":null}}}]
+-
+42["events",{"chat_id":"30796bd8-a37b-4e51-a5d2-975b1525249b","message_id":"fc5d86db-4cb4-4e31-9f43-c185c3a7ad61","data":{"type":"chat:completion","data":{"output":[{"type":"message","status":"in_progress","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when dep"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"30796bd8-a37b-4e51-a5d2-975b1525249b","message_id":"fc5d86db-4cb4-4e31-9f43-c185c3a7ad61","data":{"type":"chat:completion","data":{"output":[{"type":"message","status":"in_progress","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when deploying, topic lesson-topic-wireprobe-3, bearer sk-faketest12345678"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"30796bd8-a37b-4e51-a5d2-975b1525249b","message_id":"fc5d86db-4cb4-4e31-9f43-c185c3a7ad61","data":{"type":"chat:list","data":{"chat_id":"30796bd8-a37b-4e51-a5d2-975b1525249b","folder_id":null}}}]
+-
+42["events",{"chat_id":"30796bd8-a37b-4e51-a5d2-975b1525249b","message_id":"fc5d86db-4cb4-4e31-9f43-c185c3a7ad61","data":{"type":"chat:completion","data":{"done":true,"output":[{"type":"message","status":"completed","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when deploying, topic lesson-topic-wireprobe-3, bearer sk-faketest12345678"}],"id":"msg-0"}],"title":"wire probe warm turn 3","usage":{"input_tokens":0,"output_tokens":0,"total_tokens":0}}}}]
+-
+42["events",{"chat_id":"30796bd8-a37b-4e51-a5d2-975b1525249b","message_id":"fc5d86db-4cb4-4e31-9f43-c185c3a7ad61","data":{"type":"chat:active","data":{"active":false,"folder_id":null}}}]
+-
+42["events",{"chat_id":"30796bd8-a37b-4e51-a5d2-975b1525249b","data":{"type":"chat:lesson:saved","data":{"lessonId":"2d077668371b416baafdf5b1a3eb0a68","topic":"deploy-flag-ordering-on-lesson-topic-wireprobe-3"}}}]
+-
+42["events",{"chat_id":"2f4e5f29-2ad5-4ec6-8a31-cedee8f1050e","message_id":"8413307d-84b8-4c73-8886-72ea8b662b92","data":{"type":"chat:list","data":{"chat_id":"2f4e5f29-2ad5-4ec6-8a31-cedee8f1050e","folder_id":null}}}]
+-
+42["events",{"chat_id":"2f4e5f29-2ad5-4ec6-8a31-cedee8f1050e","message_id":"43fbeeff-6aef-4877-934d-f4852a6a6659","data":{"type":"chat:active","data":{"active":true,"folder_id":null}}}]
+-
+42["events",{"chat_id":"2f4e5f29-2ad5-4ec6-8a31-cedee8f1050e","message_id":"43fbeeff-6aef-4877-934d-f4852a6a6659","data":{"type":"chat:title","data":"wire probe warm turn 4"}}]
+-
+42["events",{"chat_id":"2f4e5f29-2ad5-4ec6-8a31-cedee8f1050e","message_id":"43fbeeff-6aef-4877-934d-f4852a6a6659","data":{"type":"chat:completion","data":{"output":[{"type":"message","status":"in_progress","role":"assistant","content":[{"type":"text","text":"echoed: wi"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"2f4e5f29-2ad5-4ec6-8a31-cedee8f1050e","message_id":"43fbeeff-6aef-4877-934d-f4852a6a6659","data":{"type":"chat:completion","data":{"output":[{"type":"message","status":"in_progress","role":"assistant","content":[{"type":"text","text":"echoed: wire probe warm turn 4"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"2f4e5f29-2ad5-4ec6-8a31-cedee8f1050e","message_id":"43fbeeff-6aef-4877-934d-f4852a6a6659","data":{"type":"chat:list","data":{"chat_id":"2f4e5f29-2ad5-4ec6-8a31-cedee8f1050e","folder_id":null}}}]
+-
+42["events",{"chat_id":"2f4e5f29-2ad5-4ec6-8a31-cedee8f1050e","message_id":"43fbeeff-6aef-4877-934d-f4852a6a6659","data":{"type":"chat:completion","data":{"done":true,"output":[{"type":"message","status":"completed","role":"assistant","content":[{"type":"text","text":"echoed: wire probe warm turn 4"}],"id":"msg-0"}],"title":"wire probe warm turn 4","usage":{"input_tokens":0,"output_tokens":0,"total_tokens":0}}}}]
+-
+42["events",{"chat_id":"2f4e5f29-2ad5-4ec6-8a31-cedee8f1050e","message_id":"43fbeeff-6aef-4877-934d-f4852a6a6659","data":{"type":"chat:active","data":{"active":false,"folder_id":null}}}]
+-
+42["events",{"chat_id":"2f4e5f29-2ad5-4ec6-8a31-cedee8f1050e","message_id":"ed2a6deb-0144-470f-904a-6ca0cb2fadf2","data":{"type":"chat:list","data":{"chat_id":"2f4e5f29-2ad5-4ec6-8a31-cedee8f1050e","folder_id":null}}}]
+-
+42["events",{"chat_id":"2f4e5f29-2ad5-4ec6-8a31-cedee8f1050e","message_id":"cc820512-bcd9-4330-8859-ba8cfa86ec47","data":{"type":"chat:active","data":{"active":true,"folder_id":null}}}]
+-
+42["events",{"chat_id":"2f4e5f29-2ad5-4ec6-8a31-cedee8f1050e","message_id":"cc820512-bcd9-4330-8859-ba8cfa86ec47","data":{"type":"chat:completion","data":{"output":[{"type":"message","status":"in_progress","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when dep"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"2f4e5f29-2ad5-4ec6-8a31-cedee8f1050e","message_id":"cc820512-bcd9-4330-8859-ba8cfa86ec47","data":{"type":"chat:completion","data":{"output":[{"type":"message","status":"in_progress","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when deploying, topic lesson-topic-wireprobe-4, bearer sk-faketest12345678"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"2f4e5f29-2ad5-4ec6-8a31-cedee8f1050e","message_id":"cc820512-bcd9-4330-8859-ba8cfa86ec47","data":{"type":"chat:list","data":{"chat_id":"2f4e5f29-2ad5-4ec6-8a31-cedee8f1050e","folder_id":null}}}]
+-
+42["events",{"chat_id":"2f4e5f29-2ad5-4ec6-8a31-cedee8f1050e","message_id":"cc820512-bcd9-4330-8859-ba8cfa86ec47","data":{"type":"chat:completion","data":{"done":true,"output":[{"type":"message","status":"completed","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when deploying, topic lesson-topic-wireprobe-4, bearer sk-faketest12345678"}],"id":"msg-0"}],"title":"wire probe warm turn 4","usage":{"input_tokens":0,"output_tokens":0,"total_tokens":0}}}}]
+-
+42["events",{"chat_id":"2f4e5f29-2ad5-4ec6-8a31-cedee8f1050e","message_id":"cc820512-bcd9-4330-8859-ba8cfa86ec47","data":{"type":"chat:active","data":{"active":false,"folder_id":null}}}]
+-
+42["events",{"chat_id":"2f4e5f29-2ad5-4ec6-8a31-cedee8f1050e","data":{"type":"chat:lesson:saved","data":{"lessonId":"8c8183fa429e4b688f7f79729710406d","topic":"deploy-flag-ordering-on-lesson-topic-wireprobe-4"}}}]

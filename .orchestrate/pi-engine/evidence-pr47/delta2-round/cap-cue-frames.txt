@@ -1,0 +1,1 @@
+42["events",{"chat_id":"8b0c411f-728b-4624-843d-ffcd4f594fdf","data":{"type":"chat:lesson:saved","data":{"lessonId":"2496b0fddc084fc78aab8e5ea43f9f26","topic":"deploy-flag-ordering-on-lesson-topic-cap-a"}}}]

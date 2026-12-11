@@ -1,0 +1,17 @@
+sidecar: http://127.0.0.1:8956 (fake on 18956)
+sessions: /tmp/pr9-lane-verify/head/agent_sessions  logs: /tmp/pr9-lane-verify/head/{sidecar,fake}.log
+[lane] head fixture booted
+[lane] lane6 PASS: the child kept its pinned machine across turns: two tool rounds ran on the pinned terminal only, and the child's answers came back through it
+[lane] shot /tmp/swarm-pr9/verify/machine-pinned.png
+[lane] lane7 PASS: the deleted machine made the child's next tool rounds fail closed with the refusal reason, nothing reached the dead machine, and the reason surfaced through the pending flow
+[lane] shot /tmp/swarm-pr9/verify/child-machine-gone.png
+[lane] lane8 PASS: stopping the parent mid-generation cancelled nothing: the child still ran, finished, and enqueued its report
+[lane] shot /tmp/swarm-pr9/verify/stop-no-cancel.png
+[lane] VIOLATIONS: RUN ABORTED: AssertionError: (137, 3780)
+Traceback (most recent call last):
+  File "/tmp/pr9-lane-verify/run_lanes610.py", line 534, in <module>
+    main()
+  File "/tmp/pr9-lane-verify/run_lanes610.py", line 443, in main
+    assert len(head10.rstrip()) <= 128 + 2 and len(child_text10) > 128, (len(head10.rstrip()), len(child_text10))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (137, 3780)

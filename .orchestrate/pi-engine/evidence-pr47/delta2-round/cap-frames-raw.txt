@@ -1,0 +1,39 @@
+0{"sid":"8mjkkIuUxmV86C9FAAAk","upgrades":[],"pingTimeout":20000,"pingInterval":25000,"maxPayload":16777216}
+-
+40{"sid":"UYzI6lo-OEUzXTxMAAAl"}
+-
+42["events",{"chat_id":"8b0c411f-728b-4624-843d-ffcd4f594fdf","shared":true,"data":{"type":"chat:presence","data":{"users":[{"id":"44ed14ad-95e3-44fd-8075-f1cfcec78773","name":"Learner"}]}}}]
+-
+430[true]
+-
+42["events",{"chat_id":"8b0c411f-728b-4624-843d-ffcd4f594fdf","data":{"type":"chat:list","data":{"chat_id":"8b0c411f-728b-4624-843d-ffcd4f594fdf","last_read_at":1793604360}}}]
+-
+42["events",{"chat_id":"8b0c411f-728b-4624-843d-ffcd4f594fdf","message_id":"76dd42c4-bdc7-40dc-9db4-acb9132f32cd","user_id":"44ed14ad-95e3-44fd-8075-f1cfcec78773","shared":true,"data":{"type":"chat:messages","data":{"messages":{"07c92901-b09d-48f9-ac52-069c07a1965e":{"id":"07c92901-b09d-48f9-ac52-069c07a1965e","parentId":null,"childrenIds":["76dd42c4-bdc7-40dc-9db4-acb9132f32cd"],"role":"user","content":"wrong flag order when deploying, topic lesson-topic-cap-a, bearer sk-faketest12345678","models":["agent-self-learning.test"],"timestamp":1793604361,"user_id":"44ed14ad-95e3-44fd-8075-f1cfcec78773","user":{"id":"44ed14ad-95e3-44fd-8075-f1cfcec78773","name":"Learner"}},"76dd42c4-bdc7-40dc-9db4-acb9132f32cd":{"id":"76dd42c4-bdc7-40dc-9db4-acb9132f32cd","parentId":"07c92901-b09d-48f9-ac52-069c07a1965e","childrenIds":[],"role":"assistant","content":"","done":false,"model":"agent-self-learning.test","modelIdx":null,"timestamp":1793604361,"user_id":"44ed14ad-95e3-44fd-8075-f1cfcec78773"}},"currentId":"76dd42c4-bdc7-40dc-9db4-acb9132f32cd"}}}]
+-
+42["events",{"chat_id":"8b0c411f-728b-4624-843d-ffcd4f594fdf","message_id":"07c92901-b09d-48f9-ac52-069c07a1965e","data":{"type":"chat:list","data":{"chat_id":"8b0c411f-728b-4624-843d-ffcd4f594fdf","folder_id":null}}}]
+-
+42["events",{"chat_id":"8b0c411f-728b-4624-843d-ffcd4f594fdf","message_id":"76dd42c4-bdc7-40dc-9db4-acb9132f32cd","data":{"type":"chat:active","data":{"active":true,"folder_id":null}}}]
+-
+42["events",{"chat_id":"8b0c411f-728b-4624-843d-ffcd4f594fdf","message_id":"76dd42c4-bdc7-40dc-9db4-acb9132f32cd","user_id":"44ed14ad-95e3-44fd-8075-f1cfcec78773","shared":true,"data":{"type":"chat:active","data":{"active":true,"folder_id":null}}}]
+-
+42["events",{"chat_id":"8b0c411f-728b-4624-843d-ffcd4f594fdf","message_id":"76dd42c4-bdc7-40dc-9db4-acb9132f32cd","data":{"type":"chat:completion","data":{"output":[{"type":"message","status":"in_progress","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when d"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"8b0c411f-728b-4624-843d-ffcd4f594fdf","message_id":"76dd42c4-bdc7-40dc-9db4-acb9132f32cd","user_id":"44ed14ad-95e3-44fd-8075-f1cfcec78773","shared":true,"data":{"type":"chat:completion","data":{"output":[{"type":"message","status":"in_progress","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when d"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"8b0c411f-728b-4624-843d-ffcd4f594fdf","message_id":"76dd42c4-bdc7-40dc-9db4-acb9132f32cd","data":{"type":"chat:completion","data":{"output":[{"type":"message","status":"in_progress","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when deploying, topic lesson-topic-cap-a, bearer sk-faketest12345678"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"8b0c411f-728b-4624-843d-ffcd4f594fdf","message_id":"76dd42c4-bdc7-40dc-9db4-acb9132f32cd","user_id":"44ed14ad-95e3-44fd-8075-f1cfcec78773","shared":true,"data":{"type":"chat:completion","data":{"output":[{"type":"message","status":"in_progress","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when deploying, topic lesson-topic-cap-a, bearer sk-faketest12345678"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"8b0c411f-728b-4624-843d-ffcd4f594fdf","message_id":"76dd42c4-bdc7-40dc-9db4-acb9132f32cd","data":{"type":"chat:list","data":{"chat_id":"8b0c411f-728b-4624-843d-ffcd4f594fdf","folder_id":null}}}]
+-
+42["events",{"chat_id":"8b0c411f-728b-4624-843d-ffcd4f594fdf","message_id":"76dd42c4-bdc7-40dc-9db4-acb9132f32cd","data":{"type":"chat:completion","data":{"done":true,"output":[{"type":"message","status":"completed","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when deploying, topic lesson-topic-cap-a, bearer sk-faketest12345678"}],"id":"msg-0"}],"title":"plain warm for lesson-topic-cap-a","usage":{"input_tokens":0,"output_tokens":0,"total_tokens":0}}}}]
+-
+42["events",{"chat_id":"8b0c411f-728b-4624-843d-ffcd4f594fdf","message_id":"76dd42c4-bdc7-40dc-9db4-acb9132f32cd","user_id":"44ed14ad-95e3-44fd-8075-f1cfcec78773","shared":true,"data":{"type":"chat:completion","data":{"done":true,"usage":{"input_tokens":0,"output_tokens":0,"total_tokens":0},"output":[{"type":"message","status":"completed","role":"assistant","content":[{"type":"text","text":"echoed: wrong flag order when deploying, topic lesson-topic-cap-a, bearer sk-faketest12345678"}],"id":"msg-0"}]}}}]
+-
+42["events",{"chat_id":"8b0c411f-728b-4624-843d-ffcd4f594fdf","message_id":"76dd42c4-bdc7-40dc-9db4-acb9132f32cd","data":{"type":"chat:active","data":{"active":false,"folder_id":null}}}]
+-
+42["events",{"chat_id":"8b0c411f-728b-4624-843d-ffcd4f594fdf","message_id":"76dd42c4-bdc7-40dc-9db4-acb9132f32cd","user_id":"44ed14ad-95e3-44fd-8075-f1cfcec78773","shared":true,"data":{"type":"chat:active","data":{"active":false,"folder_id":null}}}]
+-
+42["events",{"chat_id":"8b0c411f-728b-4624-843d-ffcd4f594fdf","data":{"type":"chat:list","data":{"chat_id":"8b0c411f-728b-4624-843d-ffcd4f594fdf","last_read_at":1793604362,"folder_unread_counts":{}}}}]
+-
+42["events",{"chat_id":"8b0c411f-728b-4624-843d-ffcd4f594fdf","data":{"type":"chat:lesson:saved","data":{"lessonId":"2496b0fddc084fc78aab8e5ea43f9f26","topic":"deploy-flag-ordering-on-lesson-topic-cap-a"}}}]

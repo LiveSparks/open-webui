@@ -1,0 +1,11 @@
+lane1: PASS learning off: plain turn replays the PR9 chat shape (observation rows=0 after plain+mistake+probe turns, reflect 0->0, no lesson written, no injection on the related probe under off)
+lane2: PASS the mistake turn wrote lesson fc53adf1b3ba478f820bcfccf9567a99 for user c1e891d3-e4c0-4431-a889-f3f77c62af21 (action+source present, secret scrubbed, base confidence 0.55, confirmations 0, active; correction turn followed)
+lane3: PASS the new related chat's provider request rode the lesson head (lesson_hints with WHEN/THEN and the lesson trigger; chat=e5dc0564-4b50-42de-bbc2-8445a343930e)
+lane4: PASS the floor held: NOTHING rode the unrelated turn while nothing is mature (an unmatured lesson under the floor is not always-on; rides=0, own-lesson rides=0); the graduated always-on half was asserted post-graduation (the lane-8 verdict row)
+lane5: PASS confirmations 1->2 raised confidence 0.63->0.71, events carry written + confide (kinds=['written', 'confide', 'confide', 'confide'])
+lane6: PASS the repeat mistake wrote no duplicate (store holds 1 rows, dupes=0, original still present)
+lane4: lane4: PASS the floor held: NOTHING rode the unrelated turn while nothing is mature (an unmatured lesson under the floor is not always-on; rides=0, own-lesson rides=0); the graduated always-on half was asserted post-graduation (the lane-8 verdict row); post-graduation always-on half: PASS (the graduated lesson rode the unrelated turn after grad: 1 rides)
+lane8: PASS the gates drafted Skill self-learned-deploy-flag-ordering-on-lesson-topic-main-fc53adf1: user-owned (c1e891d3-e4c0-4431-a889-f3f77c62af21), is_active=False (private draft), source lesson fc53adf1b3ba478f820bcfccf9567a99 inside the content [(note) graduation executed before the caps lane, matching the parity module's order; the plan's 7-then-8 order trips the contradiction gate on the injected main lesson (round-2 DB evidence: contradictions=4)]
+lane7: PASS cap 2 held: active=2, dropped=['70fae3da78d24d43b00b64f685a6b9c2'] carry rot_drop evidence, the graduated main lesson survived
+lane9: PASS the outsider's own quiet turn wrote no lesson and no injection crossed (outsider store=0 rows, rides=0; driver still holds 3)
+lane10: PASS admin off stopped observe/reflect/inject for everyone (counts flat, replies arrived) and the per-user off user wrote nothing
